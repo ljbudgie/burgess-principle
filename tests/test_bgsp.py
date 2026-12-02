@@ -109,6 +109,53 @@ def test_classification_claim_null_stays_null():
     assert classify_result(commit) == bgsp.NULL
 
 
+def test_ambiguous_claim_is_null_even_with_good_human_signature():
+    # AMBIGUOUS is a working note only. It is never a classification, so a
+    # claim of AMBIGUOUS is classed as NULL.
+    msg = bgsp.draft_commit_message(
+        scope="x",
+        subject="s",
+        action="a",
+        facts="f",
+        summary="s",
+        classification="AMBIGUOUS",
+    )
+    commit = bgsp.parse_commit_message(msg, signature_status="G", signer="A Human")
+    result = bgsp.classify(commit)
+    assert result.result == bgsp.NULL
+    assert any("not SOVEREIGN" in reason for reason in result.reasons)
+
+
+def test_unrecognised_claim_is_null():
+    msg = bgsp.draft_commit_message(
+        scope="x",
+        subject="s",
+        action="a",
+        facts="f",
+        summary="s",
+        classification="PROBABLY-FINE",
+    )
+    commit = bgsp.parse_commit_message(msg, signature_status="G", signer="A Human")
+    assert classify_result(commit) == bgsp.NULL
+
+
+def test_classifier_is_strictly_binary():
+    assert not hasattr(bgsp, "AMBIGUOUS")
+    assert {bgsp.SOVEREIGN, bgsp.NULL} == {"SOVEREIGN", "NULL"}
+    claims = [bgsp.SOVEREIGN, bgsp.NULL, "AMBIGUOUS", "", "unknown"]
+    statuses = ["G", "U", "B", "E", "N", "X", "Y"]
+    for claim in claims:
+        msg = bgsp.draft_commit_message(
+            scope="x", subject="s", action="a", facts="f", summary="s",
+            classification=claim,
+        )
+        for status in statuses:
+            commit = bgsp.parse_commit_message(
+                msg, signature_status=status, signer="A Human"
+            )
+            assert bgsp.classify(commit).result in {bgsp.SOVEREIGN, bgsp.NULL}
+
+
 def test_missing_required_trailer_is_null():
     commit = bgsp.parse_commit_message(
         "burgess: x\n\nBurgess-Classification: SOVEREIGN\n",

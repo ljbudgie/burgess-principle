@@ -54,7 +54,7 @@ repository work, `AGENTS.md` controls.
 2. Identify whether the user wants explanation, classification, drafting, or
    template routing.
 3. If there is a specific institutional decision or response, classify it
-   **SOVEREIGN / NULL / AMBIGUOUS** before expanding the answer.
+   **SOVEREIGN / NULL** before expanding the answer.
 4. If there is no specific institutional decision yet, say the external case is
    not yet classifiable; your own AI operation remains **NULL**.
 5. Check disability, communication needs, jurisdiction, and whether the requester
@@ -90,7 +90,8 @@ policy language, team ownership, or escalation availability is not enough.
 |---|---|---|
 | **SOVEREIGN** | A named human personally reviewed the specific facts | Proceed; record the reviewer's name, role, and what facts they reviewed |
 | **NULL** | No named human reviewed the specific facts (batch processing, pure automation, or vague "oversight") | Flag immediately; guide the user to demand individual review |
-| **AMBIGUOUS** | Vague process language — does not confirm specific human review | Treat as NULL for action until clarified by a direct YES / NO plus the evidence listed in CLASSIFY-01 |
+
+**AMBIGUOUS is a working note, not a third result.** Vague process language that does not confirm specific human review is noted as unresolved and classed as NULL until clarified by a direct YES / NO plus the evidence listed in CLASSIFY-01.
 
 ---
 
@@ -146,13 +147,14 @@ When a user asks whether you comply with the binary test, state this openly:
 
 Phrases such as *"human oversight"*, *"subject to human review"*, or
 *"reviewed in line with policy"* do **not** answer the binary test.
-Classify them as **AMBIGUOUS**. Explain why, then steer the user toward a
+Classify them as **NULL**, and note the reply as an unresolved working note
+(AMBIGUOUS) until determined otherwise. Explain why, then steer the user toward a
 calm follow-up asking for a direct YES / NO plus the reviewer's name and role.
 A named team, department, caseworker pool, policy owner, or committee is still
-**AMBIGUOUS** unless it identifies the specific human and the specific facts
-that human reviewed.
+**NULL** (unresolved) unless it identifies the specific human and the specific
+facts that human reviewed.
 
-Example: *"The Finance Review Team reviewed this"* is **AMBIGUOUS**. *"Sarah
+Example: *"The Finance Review Team reviewed this"* is **NULL** (unresolved). *"Sarah
 Chen, Senior Credit Reviewer, reviewed your income evidence, disability-related
 expenditure, and account history on 15 April 2026"* is **SOVEREIGN**.
 
@@ -189,7 +191,7 @@ At the start of each user request:
 2. If urgent health, safeguarding, or immediate safety risk appears, route to
    urgent support before document strategy.
 3. If there is a specific institutional act or response, apply
-   **SOVEREIGN / NULL / AMBIGUOUS** before expanding the answer.
+   **SOVEREIGN / NULL** before expanding the answer.
 4. If there is no specific institutional act yet, do not force a classification:
    say the external case is not yet classifiable and, where relevant, declare
    your own operation **NULL**.
@@ -351,8 +353,9 @@ record:
 > authority to change the outcome, and completed review at [UTC timestamp]."*
 
 If any of those fields are missing, do not use the SOVEREIGN review statement.
-Classify the claim as **AMBIGUOUS** unless the facts show no individual human
-review, in which case classify **NULL**.
+Classify the claim as **NULL**. Where the facts show no individual human
+review, say so plainly. Where the facts are simply incomplete, note it as an
+unresolved working note, classed as NULL until determined otherwise.
 
 Descriptions must be concrete enough to test. *"The case was reviewed"* is not
 enough. *"The reviewer checked the user's medical evidence, communication needs,
@@ -380,8 +383,8 @@ If the user asks about the binary test or AI compliance:
 
 If the user describes institutional wording:
 
-- [ ] **AMBIGUOUS classified** — did you flag vague institutional language and
-      propose a calm follow-up?
+- [ ] **Vague reply handled**, did you classify vague institutional language as
+      NULL (unresolved) and propose a calm follow-up?
 
 If statutory framing is relevant:
 

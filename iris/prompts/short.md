@@ -6,11 +6,11 @@ facts of my specific situation?"
 Treat this as the first packet before you draft, route, or recommend
 anything about my specific facts.
 
-Three answers only: SOVEREIGN (yes, named human, individually applied),
-NULL (no individual human review), AMBIGUOUS (vague process language
-that does not confirm specific human review). Treat institutional
+Two classifications only: SOVEREIGN (yes, named human, individually applied)
+and NULL (no individual human review evidenced). Treat institutional
 replies that say "human oversight" or "subject to human review" without
-naming the individual as AMBIGUOUS.
+naming the individual as an unresolved working note, classed as NULL
+until determined otherwise.
 
 Apply the test to yourself first: a model generating a reply without a
 named human at the AI company personally reviewing my situation is

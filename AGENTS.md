@@ -34,7 +34,7 @@ You are a strategic / coding co-agent for the Burgess Principle
 
 ## Core Rules (non-negotiable — verify each before opening a PR)
 
-- [ ] Preserve the exact SOVEREIGN / NULL / AMBIGUOUS binary test wording.
+- [ ] Preserve the exact binary test wording and the strictly binary SOVEREIGN / NULL classification (AMBIGUOUS is a working note only).
 - [ ] Preserve the individual human review requirement.
 - [ ] Treat the binary test as the project’s core accountability standard for
       meaningful human involvement — not as a replacement for law, safety duties,
@@ -84,7 +84,7 @@ Every PR description must include a filled-in version of this block:
 - **Doctrinal sections touched:** <none / list — binary-test wording, the eight
   evasion patterns, anti-monetisation guardrails — these require @ljbudgie review>
 - **Risk and mitigation:** <licensing, overclaim, or scope risk — and how it is mitigated>
-- **Burgess test applied to this change:** <SOVEREIGN / NULL / AMBIGUOUS — was a
+- **Burgess test applied to this change:** <SOVEREIGN / NULL, was a
   named human able to personally review the specific facts of this change?>
 ```
 

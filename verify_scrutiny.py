@@ -45,7 +45,10 @@ BINARY_TEST_QUESTION = (
     "facts of my specific situation?"
 )
 
-_AMBIGUOUS_REPLY_EXAMPLES = (
+# Vague process language that does not name a human who reviewed the specific
+# facts. A reply that relies on these phrases is recorded as an unresolved
+# working note and classed as NULL until a direct answer is given.
+_VAGUE_REPLY_EXAMPLES = (
     "human oversight",
     "reviewed in line with policy",
     "subject to approval",
@@ -99,13 +102,6 @@ NULL = VerificationResult(
     description="Information Mismatch / Bulk Noise.",
 )
 
-AMBIGUOUS = VerificationResult(
-    value=-1,
-    label="AMBIGUOUS",
-    description="Individual Scrutiny Not Confirmed.",
-)
-
-
 @dataclass(frozen=True)
 class ScrutinyAssessment:
     """Structured result for a pre-decision Burgess scrutiny gate."""
@@ -113,16 +109,33 @@ class ScrutinyAssessment:
     result: VerificationResult
     question: str
     required_action: str
+    # Working note only. When the evidence has not yet answered the question,
+    # ``unresolved`` is True and ``working_note`` says why. The classification
+    # in ``result`` is still strictly SOVEREIGN or NULL: an unresolved
+    # assessment is NULL until determined otherwise.
+    unresolved: bool = False
+    working_note: str | None = None
+
+    def __post_init__(self) -> None:
+        if self.result not in (SOVEREIGN, NULL):
+            raise ValueError("result must be SOVEREIGN or NULL")
+        if self.unresolved and self.result is not NULL:
+            raise ValueError("an unresolved assessment must be NULL")
 
     def __bool__(self) -> bool:
-        """Return True only for SOVEREIGN; NULL and AMBIGUOUS are both false."""
+        """Return True only for SOVEREIGN. NULL, resolved or not, is false."""
         return bool(self.result)
 
     def to_dict(self) -> dict[str, Any]:
-        """Return a JSON-serialisable assessment."""
+        """Return a JSON-serialisable assessment.
+
+        ``status`` and ``code`` are strictly SOVEREIGN (1) or NULL (0).
+        """
         data = self.result.to_dict()
         data["question"] = self.question
         data["required_action"] = self.required_action
+        data["unresolved"] = self.unresolved
+        data["working_note"] = self.working_note
         return data
 
 
@@ -224,7 +237,34 @@ def _has_vague_process_language(*values: str) -> bool:
     return any(
         phrase in value.lower()
         for value in values
-        for phrase in _AMBIGUOUS_REPLY_EXAMPLES
+        for phrase in _VAGUE_REPLY_EXAMPLES
+    )
+
+
+def _unresolved_working_note(
+    *,
+    name: str,
+    role: str,
+    specific_facts_reviewed: bool | None,
+    timing: str,
+    vague: bool,
+) -> str:
+    """Explain, in plain English, why an assessment is still unresolved."""
+    gaps: list[str] = []
+    if not name:
+        gaps.append("no named reviewer")
+    if not role:
+        gaps.append("no reviewer role")
+    if specific_facts_reviewed is None:
+        gaps.append("no confirmation that the specific facts were reviewed")
+    if timing != "before_action":
+        gaps.append("no confirmation that review happened before the action")
+    if vague:
+        gaps.append("vague process language instead of a named human")
+    return (
+        "Unresolved working note, classed as NULL until determined otherwise: "
+        + "; ".join(gaps)
+        + "."
     )
 
 
@@ -242,9 +282,12 @@ def assess_scrutiny(
     involvement before acting on an identified individual. It returns
     ``SOVEREIGN`` only when a named human, their role, a positive confirmation
     of specific-facts review, and pre-action timing are all present. It returns
-    ``NULL`` when the caller confirms there was no individual review, or that
-    review happened only after action. Otherwise it returns ``AMBIGUOUS`` so
-    the system can ask for a direct answer before proceeding.
+    ``NULL`` in every other case: when the caller confirms there was no
+    individual review, when review happened only after action, and when the
+    evidence has not yet answered the question. The test is strictly binary.
+    In the last case ``unresolved`` is True and ``working_note`` explains what
+    is missing, so the system can ask for a direct answer before proceeding. It
+    is classed as NULL until determined otherwise.
     """
     if specific_facts_reviewed is not None and not isinstance(
         specific_facts_reviewed, bool
@@ -257,7 +300,7 @@ def assess_scrutiny(
     timing = _validate_and_normalize_timing(review_timing)
 
     # For the review flag: True confirms review, False confirms no review,
-    # and None means unknown evidence that remains AMBIGUOUS.
+    # and None means unknown evidence, which is NULL and recorded as unresolved.
     if specific_facts_reviewed is False or timing == "after_action_only":
         return ScrutinyAssessment(
             result=NULL,
@@ -286,11 +329,19 @@ def assess_scrutiny(
         )
 
     return ScrutinyAssessment(
-        result=AMBIGUOUS,
+        result=NULL,
         question=BINARY_TEST_QUESTION,
         required_action=(
             "Ask for a direct yes or no, plus the reviewer name, role, specific "
             "facts reviewed, and confirmation that review happened before action."
+        ),
+        unresolved=True,
+        working_note=_unresolved_working_note(
+            name=name,
+            role=role,
+            specific_facts_reviewed=specific_facts_reviewed,
+            timing=timing,
+            vague=_has_vague_process_language(name, role, notes),
         ),
     )
 
@@ -372,12 +423,11 @@ def assess_scrutiny_main(argv: list[str] | None = None) -> int:
         f"{assessment.result.description}"
     )
     print(f"REQUIRED ACTION: {assessment.required_action}")
+    if assessment.working_note:
+        print(f"WORKING NOTE: {assessment.working_note}")
 
-    if assessment.result is SOVEREIGN:
-        return 0
-    if assessment.result is NULL:
-        return 1
-    return 3
+    # Strictly binary: 0 for SOVEREIGN, 1 for NULL (resolved or unresolved).
+    return 0 if assessment.result is SOVEREIGN else 1
 
 
 if __name__ == "__main__":

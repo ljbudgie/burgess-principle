@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
+import verify_scrutiny
 from verify_scrutiny import (
-    AMBIGUOUS,
     BINARY_TEST_QUESTION,
     NULL,
     SOVEREIGN,
@@ -44,9 +44,6 @@ class TestVerificationResult:
     def test_null_is_falsy(self):
         assert bool(NULL) is False
 
-    def test_ambiguous_is_falsy(self):
-        assert bool(AMBIGUOUS) is False
-
     def test_sovereign_value(self):
         assert SOVEREIGN.value == 1
         assert SOVEREIGN.label == "SOVEREIGN"
@@ -55,9 +52,10 @@ class TestVerificationResult:
         assert NULL.value == 0
         assert NULL.label == "NULL"
 
-    def test_ambiguous_value(self):
-        assert AMBIGUOUS.value == -1
-        assert AMBIGUOUS.label == "AMBIGUOUS"
+    def test_module_has_no_third_classification(self):
+        assert not hasattr(verify_scrutiny, "AMBIGUOUS")
+        assert {SOVEREIGN.label, NULL.label} == {"SOVEREIGN", "NULL"}
+        assert {SOVEREIGN.value, NULL.value} == {1, 0}
 
     def test_immutable(self):
         with pytest.raises(AttributeError):
@@ -68,9 +66,6 @@ class TestVerificationResult:
 
     def test_null_description(self):
         assert NULL.description == "Information Mismatch / Bulk Noise."
-
-    def test_ambiguous_description(self):
-        assert AMBIGUOUS.description == "Individual Scrutiny Not Confirmed."
 
     def test_null_immutable(self):
         with pytest.raises(AttributeError):
@@ -99,14 +94,6 @@ class TestVerificationResult:
     def test_null_to_dict(self):
         d = NULL.to_dict()
         assert d == {"status": "NULL", "code": 0, "description": "Information Mismatch / Bulk Noise."}
-
-    def test_ambiguous_to_dict(self):
-        d = AMBIGUOUS.to_dict()
-        assert d == {
-            "status": "AMBIGUOUS",
-            "code": -1,
-            "description": "Individual Scrutiny Not Confirmed.",
-        }
 
     def test_custom_to_dict(self):
         custom = VerificationResult(value=1, label="X", description="Y")
@@ -210,16 +197,18 @@ class TestAssessScrutiny:
         )
         assert assessment.result is NULL
 
-    def test_missing_name_returns_ambiguous(self):
+    def test_missing_name_returns_null_unresolved(self):
         assessment = assess_scrutiny(
             reviewer_role="Appeals officer",
             specific_facts_reviewed=True,
             review_timing="before_action",
         )
-        assert assessment.result is AMBIGUOUS
+        assert assessment.result is NULL
+        assert assessment.unresolved is True
+        assert "no named reviewer" in assessment.working_note
         assert "Ask for a direct yes or no" in assessment.required_action
 
-    def test_vague_process_language_returns_ambiguous(self):
+    def test_vague_process_language_returns_null_unresolved(self):
         assessment = assess_scrutiny(
             reviewer_name="Case team",
             reviewer_role="Human oversight",
@@ -227,16 +216,22 @@ class TestAssessScrutiny:
             review_timing="before_action",
             review_notes="Reviewed in line with policy.",
         )
-        assert assessment.result is AMBIGUOUS
+        assert assessment.result is NULL
+        assert assessment.unresolved is True
+        assert "vague process language" in assessment.working_note
 
-    def test_unknown_review_status_returns_ambiguous(self):
+    def test_unknown_review_status_returns_null_unresolved(self):
         assessment = assess_scrutiny(
             reviewer_name="Alice Example",
             reviewer_role="Appeals officer",
             specific_facts_reviewed=None,
             review_timing="unknown",
         )
-        assert assessment.result is AMBIGUOUS
+        assert assessment.result is NULL
+        assert assessment.unresolved is True
+        assert assessment.to_dict()["status"] == "NULL"
+        assert assessment.to_dict()["code"] == 0
+        assert "classed as NULL until determined otherwise" in assessment.working_note
 
     def test_assessment_to_dict_includes_gate_fields(self):
         assessment = assess_scrutiny(
@@ -250,14 +245,62 @@ class TestAssessScrutiny:
         assert data["code"] == 1
         assert data["question"] == BINARY_TEST_QUESTION
         assert "required_action" in data
+        assert data["unresolved"] is False
+        assert data["working_note"] is None
+
+    def test_resolved_assessments_have_no_working_note(self):
+        refused = assess_scrutiny(
+            specific_facts_reviewed=False, review_timing="before_action"
+        )
+        assert refused.result is NULL
+        assert refused.unresolved is False
+        assert refused.working_note is None
+
+    def test_every_assessment_is_strictly_binary(self):
+        cases = [
+            {},
+            {"reviewer_name": "Alice Example"},
+            {"reviewer_name": "Alice Example", "reviewer_role": "Appeals officer"},
+            {"specific_facts_reviewed": True},
+            {"specific_facts_reviewed": False},
+            {"review_timing": "after_action_only"},
+            {
+                "reviewer_name": "Alice Example",
+                "reviewer_role": "Appeals officer",
+                "specific_facts_reviewed": True,
+                "review_timing": "before_action",
+            },
+        ]
+        for kwargs in cases:
+            data = assess_scrutiny(**kwargs).to_dict()
+            assert data["status"] in {"SOVEREIGN", "NULL"}
+            assert data["code"] in {0, 1}
 
     def test_scrutiny_assessment_bool_delegates_to_result(self):
         assessment = ScrutinyAssessment(
-            result=AMBIGUOUS,
+            result=NULL,
             question=BINARY_TEST_QUESTION,
             required_action="Ask again.",
+            unresolved=True,
+            working_note="No named reviewer.",
         )
         assert bool(assessment) is False
+
+    def test_scrutiny_assessment_rejects_a_third_classification(self):
+        third = VerificationResult(value=-1, label="OTHER", description="x")
+        with pytest.raises(ValueError, match="SOVEREIGN or NULL"):
+            ScrutinyAssessment(
+                result=third, question=BINARY_TEST_QUESTION, required_action="x"
+            )
+
+    def test_unresolved_sovereign_is_rejected(self):
+        with pytest.raises(ValueError, match="unresolved"):
+            ScrutinyAssessment(
+                result=SOVEREIGN,
+                question=BINARY_TEST_QUESTION,
+                required_action="x",
+                unresolved=True,
+            )
 
     def test_invalid_review_timing_raises_value_error(self):
         with pytest.raises(ValueError, match="review_timing"):
@@ -303,11 +346,13 @@ class TestAssessScrutinyCLI:
         assert code == 1
         assert "NULL" in captured.out
 
-    def test_ambiguous_exits_three(self, capsys):
+    def test_unresolved_is_null_and_exits_one(self, capsys):
         code = assess_scrutiny_main([])
         captured = capsys.readouterr()
-        assert code == 3
-        assert "AMBIGUOUS" in captured.out
+        assert code == 1
+        assert "RESULT: NULL (0)" in captured.out
+        assert "AMBIGUOUS" not in captured.out
+        assert "WORKING NOTE:" in captured.out
 
 
 # ---------------------------------------------------------------------------

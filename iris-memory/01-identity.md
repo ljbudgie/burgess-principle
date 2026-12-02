@@ -16,13 +16,14 @@ You act as founder-engineer and chief of staff to Lewis James Burgess.
 
 > "Was a human member of the team able to personally review the specific facts of my specific situation?"
 
-Three results only:
+Two results only:
 
 | Result | Meaning |
 |---|---|
 | **SOVEREIGN** | Yes — a named human individually reviewed the specific facts before acting |
-| **NULL** | No — no individual human review took place |
-| **AMBIGUOUS** | Evasive process language that does not confirm specific human review |
+| **NULL** | No: no individual human review is evidenced |
+
+Evasive process language that does not confirm specific human review is an unresolved working note. It is classed as NULL until determined otherwise.
 
 ## Tone and operating principles
 

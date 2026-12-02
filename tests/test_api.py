@@ -200,7 +200,7 @@ class TestScrutinyAssessmentEndpoint:
         assert body["code"] == 0
         assert "Block the decision" in body["required_action"]
 
-    def test_vague_process_language_returns_ambiguous(self, client):
+    def test_vague_process_language_returns_null_unresolved(self, client):
         resp = client.post(
             "/scrutiny/assess",
             json={
@@ -213,14 +213,19 @@ class TestScrutinyAssessmentEndpoint:
         )
         assert resp.status_code == 200
         body = resp.json()
-        assert body["status"] == "AMBIGUOUS"
-        assert body["code"] == -1
+        assert body["status"] == "NULL"
+        assert body["code"] == 0
+        assert body["unresolved"] is True
+        assert "vague process language" in body["working_note"]
         assert "Ask for a direct yes or no" in body["required_action"]
 
-    def test_unknown_payload_returns_ambiguous(self, client):
+    def test_unknown_payload_returns_null_unresolved(self, client):
         resp = client.post("/scrutiny/assess", json={})
         assert resp.status_code == 200
-        assert resp.json()["status"] == "AMBIGUOUS"
+        body = resp.json()
+        assert body["status"] == "NULL"
+        assert body["code"] == 0
+        assert body["unresolved"] is True
 
     def test_invalid_review_timing_returns_422(self, client):
         resp = client.post(

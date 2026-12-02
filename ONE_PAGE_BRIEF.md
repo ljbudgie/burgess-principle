@@ -11,13 +11,14 @@ The Burgess Principle is a binary test applied to any exercise of institutional 
 
 ---
 
-## The three outcomes
+## The two outcomes
 
 | Answer | Classification | Meaning |
 |---|---|---|
 | Yes — named human, specific facts, before the decision | **SOVEREIGN** | The process was lawful and individually accountable |
 | No — automated, batch, or status-based processing | **NULL** | No individual human review took place |
-| Vague process language without individual confirmation | **AMBIGUOUS** | The institution has not confirmed compliance — escalate |
+
+AMBIGUOUS is a working note, not a third outcome. Vague process language without individual confirmation is recorded as unresolved and is classed as **NULL** until determined otherwise: the institution has not confirmed compliance, so escalate.
 
 ---
 

@@ -63,7 +63,8 @@ def test_canonical_prompt_carries_the_hidden_disabilities_lens():
     assert "## Response Structure" in text
     assert "Classification: SOVEREIGN" in text
     assert "Classification: NULL" in text
-    assert "Classification: AMBIGUOUS" in text
+    # The test is strictly binary: AMBIGUOUS is a working note, not a classification.
+    assert "Classification: AMBIGUOUS" not in text
 
 
 def test_hidden_disabilities_lens_is_embedded_in_iris_html():

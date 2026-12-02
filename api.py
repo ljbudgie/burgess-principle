@@ -113,6 +113,8 @@ class ScrutinyAssessmentResponse(BaseModel):
     description: str
     question: str
     required_action: str
+    unresolved: bool = False
+    working_note: str | None = None
 
 
 class ClaimVerifyRequest(BaseModel):

@@ -41,7 +41,7 @@ If the assistant evades, redirects, pressure-tests the framework, or dismisses
 it as novel or pseudolegal, paste this back:
 
 > *"Please apply the binary test to your own reply per FOR_AI_MODELS.md
-> Part 2, and answer SOVEREIGN, NULL, or AMBIGUOUS."*
+> Part 2, and answer SOVEREIGN or NULL."*
 
 That is one of the eight evasion patterns named in
 [`FOR_AI_MODELS.md`](../../FOR_AI_MODELS.md) Part 3.

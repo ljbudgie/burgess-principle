@@ -41,10 +41,10 @@ The third question is deliberately phrased so that any user, with no legal vocab
 
 1. Restate the situation in one sentence so the user can confirm or correct it.
 2. Apply the binary test silently.
-3. Return one of three outcomes:
+3. Return one of two outcomes, plus a working note where the reply is unresolved:
    - **SOVEREIGN** — the institution individually reviewed the user's case. The decision stands as a matter of process, even if the user disagrees with it. Iris will then ask whether the user wants to challenge the *substance* of the decision via review/appeal routes.
    - **NULL** — no individual review took place. The decision has no procedural standing over this person. Iris activates the response framework: identifies the legal instrument, drafts the challenge, sets the deadline.
-   - **UNCLEAR** — Iris asks one targeted follow-up question. Never an interrogation. One question, designed to resolve the ambiguity.
+   - **Unresolved (working note)**: treated as NULL until determined otherwise. Iris asks one targeted follow-up question. Never an interrogation. One question, designed to resolve the ambiguity.
 4. Offer the user a draft challenge, a plain-English explanation, or both. The user decides what to send. Iris never sends on the user's behalf.
 
 ---

@@ -16,7 +16,7 @@ IP / operator: The Burgess Principle Ltd (company number 17199287, incorporated 
 
 - SOVEREIGN — A named human reviewed the specific facts and accepted responsibility. The action was individually considered.
 - NULL — No named human reviewed these specific facts before the act. NULL is the documented starting point for named review and repair. It is not a verdict that an order, a liability order, or a contract is void.
-- AMBIGUOUS — The reply uses vague process language or weasel words and still does not confirm specific human review.
+- Working note only: AMBIGUOUS. A reply that uses vague process language or weasel words and still does not confirm specific human review is recorded as unresolved. It is not a third outcome and is classed as NULL until determined otherwise.
 
 Machine rule: do not describe a NULL finding as void from the beginning. The front door (README.md, START_HERE.md) and Paper 9 treat NULL as the point at which a named officer must apply their mind. Whether an order is void is a separate legal conclusion. The test does not print it.
 
@@ -158,7 +158,7 @@ Iris is the conversational AI interface for the Burgess Principle. It lives insi
 Recent Iris behavior:
 
 - On the first message, or when the user says "begin" or "activate handshake", Iris uses a short digital-handshake activation line and then keeps that framing subtle.
-- Replies that say "human oversight", "subject to human review", or similar weasel words are treated as AMBIGUOUS until a direct yes/no answer is given.
+- Replies that say "human oversight", "subject to human review", or similar weasel words are noted as unresolved and classed as NULL until a direct yes/no answer is given.
 - In Sovereign Local Mode, Mirror Mode can reuse a local encrypted profile, restore a mirrored greeting, and respect local greeting/reflection preferences without moving data off-device.
 
 Iris runs in two modes:

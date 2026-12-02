@@ -9,6 +9,24 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ### Changed
 
+- The test is now strictly binary across the core code, tests, and
+  documentation: SOVEREIGN or NULL. AMBIGUOUS is a working note only and is
+  classed as NULL until determined otherwise. `verify_scrutiny.assess_scrutiny()`
+  no longer returns a separate AMBIGUOUS / `-1` result: an unanswered or vague
+  reply now resolves to NULL (`0`), with `unresolved: true` and a plain-English
+  `working_note` explaining what is missing. The `AMBIGUOUS` constant has been
+  removed from `verify_scrutiny`, `assess_scrutiny_main()` exits `1` (not `3`)
+  for an unresolved reply, and `/scrutiny/assess` and the `assess_decision` MCP
+  tool return `status: "NULL"`, `code: 0` plus the new `unresolved` and
+  `working_note` fields. `bgsp.classify()` already returned only SOVEREIGN or
+  NULL; its docs and tests now say so explicitly. `README.md`,
+  `FOR_AI_MODELS.md`, `model-card.md`, `AGENT.md`, `AGENTS.md`, `llms.txt`, the
+  Iris system prompt (and its embedded copy in `iris.html`), the Iris prompts,
+  `burgess-badge.html`, and the one-page brief were updated to match. The
+  correspondence scanners (`iris/null_hunter.py`, `iris/claim_builder.py`) and
+  `verifiable_oversight/` still use AMBIGUOUS as an internal triage label and
+  are unchanged in this release.
+
 - `papers/WHITEPAPER_BURGESS_TEST_2026.md` is now a short page for Paper 1,
   *The Burgess Test*: the published SSRN abstract and a link to the full
   text on SSRN (abstract 6759778). The long-form repository copy has been

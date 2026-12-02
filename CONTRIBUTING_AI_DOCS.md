@@ -22,8 +22,8 @@ and the lightweight CI lint that protects the canonical wording.
 These sections of [`FOR_AI_MODELS.md`](./FOR_AI_MODELS.md) form the doctrine.
 Changes here cannot be merged without explicit review by **@ljbudgie**:
 
-- **The binary test wording** in *Part 1* — the SOVEREIGN / NULL / AMBIGUOUS
-  question and the three classifications.
+- **The binary test wording** in *Part 1*, the SOVEREIGN / NULL
+  question and the two classifications (AMBIGUOUS is a working note only).
 - **The eight evasion patterns** in *Part 3* — names, triggers, and honest
   responses.
 - **The anti-monetisation guardrails** in *Part 7*.

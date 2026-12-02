@@ -32,7 +32,10 @@ def test_assess_decision_sovereign_and_null():
     )
     assert ok["status"] == "SOVEREIGN"
     assert "advisory" in ok
-    assert iris_mcp.assess_decision()["status"] == "AMBIGUOUS"
+    unresolved = iris_mcp.assess_decision()
+    assert unresolved["status"] == "NULL"
+    assert unresolved["unresolved"] is True
+    assert unresolved["working_note"]
     refused = iris_mcp.assess_decision(
         reviewer_name="Team", reviewer_role="Collections", specific_facts_reviewed=False
     )

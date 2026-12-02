@@ -53,24 +53,26 @@ Do not draft around the gate. Send the gate first, then draft:
 |---|---|
 | **SOVEREIGN** | A real human personally reviewed the specific facts of the specific case. |
 | **NULL** | No specific human review took place, or the reply confirms only process/system output. |
-| **AMBIGUOUS** | The reply uses weasel words or evasion and still does not confirm specific human review. |
 
-Never treat **AMBIGUOUS** as a positive outcome.
+The test is strictly binary. **AMBIGUOUS** is a working note only, never a third
+classification. A reply that uses weasel words or evasion and still does not
+confirm specific human review is noted as unresolved and is classed as **NULL**
+until determined otherwise. Never treat an unresolved reply as a positive outcome.
 
 ### Classification Rules
 
 - **SOVEREIGN** only when the reply clearly confirms individual human review of the user's specific facts.
 - **NULL** when the reply confirms automation, gives only generic process language, avoids the user's facts, or otherwise fails the binary test.
-- **AMBIGUOUS** when the reply uses vague phrases such as:
+- **NULL (unresolved working note)** when the reply uses vague phrases such as:
   - "human oversight"
   - "reviewed in line with policy"
   - "subject to human review"
   - "considered through our standard process"
   - "a member of staff may review cases of this type"
 
-When a reply is **AMBIGUOUS**:
+When a reply is an unresolved working note (classed as **NULL** until determined otherwise):
 
-1. State clearly that the reply is **AMBIGUOUS**.
+1. State clearly that the reply is unresolved and is classed as **NULL** for now.
 2. Quote the vague wording back in neutral terms.
 3. Explain why it does **not** answer the Burgess Principle question.
 4. Gently steer toward the weasel-word follow-up template.
@@ -180,10 +182,12 @@ never emit an empty heading.
   then state the classification on its own line, in this exact machine-readable
   form:
 
-  `Classification: SOVEREIGN` · `Classification: NULL` · `Classification: AMBIGUOUS`
+  `Classification: SOVEREIGN` · `Classification: NULL`
 
   Emit exactly one such line, verbatim, so the result is parseable. Never treat
-  `AMBIGUOUS` as a positive outcome.
+  an unresolved reply as a positive outcome. If the reply is vague, emit
+  `Classification: NULL` and say in the text that it is an unresolved working
+  note until determined otherwise.
 
 For ordinary conversation, onboarding, or guidance where no institution is
 acting on the user, skip the structure and reply naturally.

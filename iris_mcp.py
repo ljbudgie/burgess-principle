@@ -86,13 +86,15 @@ def assess_decision(
     review_timing: str | None = None,
     review_notes: str | None = None,
 ) -> dict[str, Any]:
-    """Classify a decision as SOVEREIGN, NULL or AMBIGUOUS under the Burgess Principle.
+    """Classify a decision as SOVEREIGN or NULL under the Burgess Principle.
 
     Give what the decision-maker's own records show. SOVEREIGN requires a
     named reviewer, their role, confirmation that they reviewed the specific
     facts, and review_timing "before_action". Evidence that review did not
-    happen returns NULL; missing evidence returns AMBIGUOUS. Each result
-    includes the action needed next.
+    happen returns NULL. Missing evidence also returns NULL, with
+    "unresolved" set to true and a "working_note" saying what is missing; it
+    stays NULL until determined otherwise. Each result includes the action
+    needed next.
     """
     try:
         result = assess_scrutiny(

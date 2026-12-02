@@ -19,11 +19,13 @@ with the *spirit* of a phrase while retaining the original process.
 A proper noun does not dilute in the same way. An organisation cannot credibly
 claim to follow “the spirit of the Burgess Principle” if it fails the binary
 test published in this repository. The definition remains tethered to a single,
-unambiguous question and to the three outcomes that follow from it:
+unambiguous question and to the two outcomes that follow from it:
 
 - **SOVEREIGN** — a named human reviewed the specific facts of the specific case.
 - **NULL** — no such review occurred.
-- **AMBIGUOUS** — the response does not confirm individual review.
+
+AMBIGUOUS is a working note only, not a third outcome. A response that does not
+confirm individual review is classed as NULL until determined otherwise.
 
 Either the test was applied as written, or it was not. The name makes that
 boundary harder to blur.
@@ -92,5 +94,5 @@ For machine-readable citation of the project and its papers, see
 ---
 
 *This document explains a design choice. It does not alter the binary test, the
-three outcomes, the MIT licence, or the regulations governing the certification
+two outcomes, the MIT licence, or the regulations governing the certification
 mark.*

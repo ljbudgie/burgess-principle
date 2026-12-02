@@ -59,7 +59,7 @@ For an individual user, the zero-friction flow is:
 2. Name the specific action it took or proposes to take.
 3. Ask whether a named human personally reviewed the specific facts before that
    action.
-4. Classify the answer as **SOVEREIGN**, **NULL**, or **AMBIGUOUS**.
+4. Classify the answer as **SOVEREIGN** or **NULL**. A vague reply is an unresolved working note and is classed as NULL until determined otherwise.
 5. Only then draft, route, save to the Vault, or prepare a follow-up.
 
 Copy-paste gate for any Iris-adjacent assistant:
@@ -67,9 +67,10 @@ Copy-paste gate for any Iris-adjacent assistant:
 ```text
 Send the Burgess SYN packet first. Before you draft or recommend any action
 about my specific situation, classify whether a named human personally reviewed
-my specific facts before the institution acted: SOVEREIGN / NULL / AMBIGUOUS.
-If NULL, help me block, record, and escalate. If AMBIGUOUS, ask for a direct
-yes/no answer plus the reviewer's name and role.
+my specific facts before the institution acted: SOVEREIGN / NULL.
+If NULL, help me block, record, and escalate. If the reply is vague (an
+unresolved working note, classed as NULL), ask for a direct yes/no answer plus
+the reviewer's name and role.
 ```
 
 ---
@@ -112,7 +113,7 @@ Burgess Test.
 
 Iris includes a local-first scanner ([`iris/null_hunter.py`](./null_hunter.py))
 that reads an institutional reply and flags the language patterns associated with
-**SOVEREIGN / NULL / AMBIGUOUS** classifications, then suggests the next Burgess
+language that leans towards SOVEREIGN, NULL or an unresolved working note, then suggests the next Burgess
 step and routes to the right template.
 
 It is **advisory only** — the tool that hunts NULLs must not itself be a NULL.

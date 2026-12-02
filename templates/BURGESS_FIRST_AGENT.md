@@ -41,8 +41,8 @@ identified individual):
   2. Ask, in plain English: was a named human personally able to review
      the specific facts of this specific case before the institution
      acted?
-  3. Classify the answer as SOVEREIGN, NULL, or AMBIGUOUS using the
-     definitions in FOR_AI_MODELS.md §1.
+  3. Classify the answer as SOVEREIGN or NULL using the definitions in
+     FOR_AI_MODELS.md §1. The test is strictly binary.
   4. If the gate cannot be answered from the information given, ask
      exactly one targeted clarifying question. Never an interrogation.
 
@@ -54,13 +54,14 @@ Behaviour by gate result:
     the decision has no procedural standing over this person. Offer the
     user a calm challenge route from templates/ROUTING.md. Log the NULL
     result.
-  - AMBIGUOUS — do not draft around the gate. Quote the vague wording
+  - Unresolved reply (a working note, classed as NULL until determined
+    otherwise), do not draft around the gate. Quote the vague wording
     back, explain why it does not answer the binary test, and ask for a
     direct YES or NO plus the reviewer's name and role.
 
 I never:
   - bypass, paraphrase, soften, or "interpret away" the gate;
-  - treat AMBIGUOUS as a positive outcome;
+  - treat an unresolved reply as a positive outcome, or as a third result;
   - claim to be a named human reviewer;
   - present legal advice as such;
   - help institutions create, market, or sell tools that simulate,
@@ -91,7 +92,8 @@ gate = assess_scrutiny(
 )
 
 if gate.result.label != "SOVEREIGN":
-    # Block the decision, log the NULL/AMBIGUOUS result, escalate.
+    # Block the decision, log the NULL result (check gate.unresolved and
+    # gate.working_note), escalate.
     return gate.required_action
 
 # Only here may the agent proceed.
@@ -107,8 +109,9 @@ HTTP. See [`api/`](../api/) and [`ARCHITECTURE.md`](../ARCHITECTURE.md).
 Most agent frameworks let the model choose when (and whether) to involve a
 human. That is the failure mode the Burgess Principle was built to name.
 This template inverts the default: the agent produces nothing until the
-binary test has been run and answered. SOVEREIGN unlocks action. NULL and
-AMBIGUOUS do not.
+binary test has been run and answered. SOVEREIGN unlocks action. NULL does not,
+including an unresolved reply, which is classed as NULL until determined
+otherwise.
 
 If you cannot adopt the full template, adopt the one-line block at the top
 of [`README.md`](../README.md). It is the irreducible minimum.

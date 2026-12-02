@@ -31,7 +31,7 @@ Before you open a PR, check [TIERS.md](./TIERS.md). The repository is split into
 **Toolkit** (implementations and tools), and **Extensions** (work built on top).
 
 Core changes carry two bars. **Doctrinal** changes — the binary-test wording,
-the three outcomes, the evasion patterns, the anti-monetisation guardrails, any
+the two outcomes, the evasion patterns, the anti-monetisation guardrails, any
 statement of legal effect — require explicit review by @ljbudgie. **Editorial**
 changes to Core files — typos, broken links, clearer phrasing, formatting —
 follow ordinary lazy consensus, the same as Toolkit and Extensions. The

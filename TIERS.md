@@ -65,7 +65,7 @@ letters an affected person actually sends, and the evidence record.
 
 | Change | Bar |
 |---|---|
-| **Doctrinal** — the binary-test wording, the three outcomes, the evasion patterns in [FOR_AI_MODELS.md](./FOR_AI_MODELS.md) Part 3, the anti-monetisation guardrails, any statement of legal effect, or any claim made on behalf of the certification mark | Explicit review by **@ljbudgie** |
+| **Doctrinal**, the binary-test wording, the two outcomes, the evasion patterns in [FOR_AI_MODELS.md](./FOR_AI_MODELS.md) Part 3, the anti-monetisation guardrails, any statement of legal effect, or any claim made on behalf of the certification mark | Explicit review by **@ljbudgie** |
 | **Editorial** — typos, broken links, clearer phrasing, formatting, examples, and routing fixes that leave the meaning intact | Ordinary lazy consensus, same as Toolkit |
 
 The distinction matters: doctrine must not drift, but a person should not need
@@ -90,7 +90,7 @@ Additions are exceptional and must clear the admission rule above.
 | Certification governance | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md), [CERTIFICATION_TIERS.md](./CERTIFICATION_TIERS.md), [CERTIFIED_PRACTITIONERS.md](./CERTIFIED_PRACTITIONERS.md) |
 
 **Portability goal:** a person or institution should be able to adopt Core alone
-— the question, the three outcomes, a letter, and a record — without installing
+,  the question, the two outcomes, a letter, and a record, without installing
 anything from the tiers below.
 
 ---
@@ -171,7 +171,7 @@ be restructured rather than merged.
 
 ## What this document does not do
 
-- It does not change the binary test, the three outcomes, the evasion patterns
+- It does not change the binary test, the two outcomes, the evasion patterns
   in [FOR_AI_MODELS.md](./FOR_AI_MODELS.md) Part 3, or the anti-monetisation
   guardrails.
 - It does not deprecate or remove anything. Every file listed above stays where

@@ -34,7 +34,7 @@ The binary test answers this directly:
 
 - **SOVEREIGN** — yes: meaningful human involvement present.
 - **NULL** — no: the statutory standard is not met.
-- **AMBIGUOUS** — the institution's response does not confirm either outcome; escalation is required.
+- **AMBIGUOUS** is a working note only, not a third outcome. Where the institution's response does not confirm either outcome, it is classed as NULL until determined otherwise, and escalation is required.
 
 The binary test does not add a new legal requirement. It operationalises the requirement Parliament has already enacted.
 

@@ -13,7 +13,8 @@ Design (deliberate, load-bearing):
 * **Binary, derived, never asserted.** The ``Burgess-Classification`` trailer is a
   *claim*. This tool decides SOVEREIGN or NULL from the signature status, the
   signer identity, the attestation trailers, the payload digest, and parent
-  nullity propagation. AMBIGUOUS is treated as NULL.
+  nullity propagation. The result is strictly SOVEREIGN or NULL. AMBIGUOUS is a
+  working note only and is classed as NULL until determined otherwise.
 * **NULL by default.** Unsigned, bad-signature, or bot/CI-signed commits are NULL.
 * **Local-first, stdlib only.** No third-party dependencies, no network. Portable
   enough for an iPhone shortcut or a Mac terminal. The git-backed mode shells out
@@ -303,7 +304,8 @@ def classify(
         reasons.append("attestation block malformed; missing trailers: " + ", ".join(missing))
         return Classification(NULL, reasons)
 
-    # 4. Claimed classification must be SOVEREIGN (AMBIGUOUS/NULL claims => NULL).
+    # 4. Claimed classification must be SOVEREIGN. Any other claim, including an
+    #    AMBIGUOUS working note, is classed as NULL.
     claim = commit.classification_claim
     if claim != SOVEREIGN:
         reasons.append(f"Burgess-Classification is {claim!r}, not SOVEREIGN")

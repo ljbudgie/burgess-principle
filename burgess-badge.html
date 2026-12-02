@@ -128,10 +128,6 @@
             background: #f8d7da;
             border-left-color: #dc3545;
         }
-        .result.ambiguous {
-            background: #fff3cd;
-            border-left-color: #ffc107;
-        }
         .result-title {
             font-weight: 700;
             font-size: 18px;
@@ -142,9 +138,6 @@
         }
         .result.null .result-title {
             color: #721c24;
-        }
-        .result.ambiguous .result-title {
-            color: #856404;
         }
         .result-text {
             font-size: 14px;
@@ -176,10 +169,6 @@
         .badge.null {
             background: #dc3545;
             color: white;
-        }
-        .badge.ambiguous {
-            background: #ffc107;
-            color: #333;
         }
         .embed-code {
             background: #f0f0f0;
@@ -298,7 +287,7 @@
                 <h4>Quick Examples:</h4>
                 <div class="example-item">✓ SOVEREIGN: "Sarah Chen in our customer team personally reviewed your case and approved the adjustment."</div>
                 <div class="example-item">✗ NULL: "Your account was processed through our automated system. No individual review record available."</div>
-                <div class="example-item">? AMBIGUOUS: "We have a human review layer. All decisions are subject to our quality assurance process."</div>
+                <div class="example-item">✗ NULL (unresolved working note): "We have a human review layer. All decisions are subject to our quality assurance process."</div>
             </div>
         </div>
 
@@ -352,10 +341,15 @@
             }
 
             const result = classifyResponse(response);
-            displayResult(result, decision, context);
+            displayResult(result, decision, context, lastReplyUnresolved);
         }
 
+        // The test is strictly binary: SOVEREIGN or NULL. A vague reply that has not
+        // yet answered the question is NULL, flagged as an unresolved working note.
+        let lastReplyUnresolved = false;
+
         function classifyResponse(response) {
+            lastReplyUnresolved = false;
             const lower = response.toLowerCase();
 
             // SOVEREIGN indicators: past tense confirmations, named individuals, specific facts
@@ -375,7 +369,7 @@
                 /\b(not\s+available|no\s+record|unable\s+to\s+identify)\b.*?(?:review|human|individual)\b/i,
             ];
 
-            const ambiguousPatterns = [
+            const vaguePatterns = [
                 /\b(subject\s+to\s+human\s+(?:review|oversight)|human\s+oversight|review\s+layer|compliance\s+review|quality\s+assurance|oversight\s+process)\b/i,
                 /\b(may\s+be\s+reviewed|will\s+be\s+reviewed|can\s+be\s+reviewed)\b/i,
                 /\b(all\s+decisions|in\s+line\s+with|in\s+accordance\s+with|policy\s+review|escalation)\b/i,
@@ -385,7 +379,7 @@
 
             let sovereignScore = 0;
             let nullScore = 0;
-            let ambiguousScore = 0;
+            let vagueScore = 0;
 
             sovereignPatterns.forEach(p => {
                 if (p.test(response)) sovereignScore += 2;
@@ -395,43 +389,45 @@
                 if (p.test(response)) nullScore += 2;
             });
 
-            ambiguousPatterns.forEach(p => {
-                if (p.test(response)) ambiguousScore += 1;
+            vaguePatterns.forEach(p => {
+                if (p.test(response)) vagueScore += 1;
             });
 
-            if (sovereignScore > nullScore && sovereignScore > ambiguousScore) {
+            if (sovereignScore > nullScore && sovereignScore > vagueScore) {
                 return 'sovereign';
-            } else if (nullScore > ambiguousScore) {
+            } else if (nullScore > vagueScore) {
                 return 'null';
             } else {
-                return 'ambiguous';
+                lastReplyUnresolved = true;
+                return 'null';
             }
         }
 
-        function displayResult(classification, decision, context) {
+        function displayResult(classification, decision, context, unresolved) {
             const resultSection = document.getElementById('resultSection');
             resultSection.className = `result show ${classification}`;
 
             const titles = {
                 sovereign: '✓ SOVEREIGN — Individual Human Review Confirmed',
-                null: '✗ NULL — No Individual Human Review',
-                ambiguous: '? AMBIGUOUS: Unclear If Individual Review Occurred'
+                null: unresolved
+                    ? '✗ NULL (unresolved): Individual Review Not Confirmed'
+                    : '✗ NULL, No Individual Human Review'
             };
 
             const explanations = {
                 sovereign: 'The institution has confirmed that a named human reviewed your specific facts before the decision was made. This is the gold standard. The review happened; you now have clarity.',
                 null: 'The institution has admitted (or your evidence shows) that no individual human reviewed your specific facts. The decision was automated or bulk-processed. Under the Data (Use and Access) Act 2025, this admission may constitute a violation. You should escalate this to your regulator or ombudsman.',
-                ambiguous: 'The institution used vague process language ("subject to human oversight," "compliance review," etc.) without confirming that a specific human reviewed your specific facts. This is evasion. Send a follow-up asking them to answer clearly: Yes or No. If they cannot name the person or describe what facts they reviewed, it is NULL.'
             };
+            const unresolvedNote = 'The institution used vague process language ("subject to human oversight," "compliance review," etc.) without confirming that a specific human reviewed your specific facts. This is an unresolved working note and it is classed as NULL until determined otherwise. Send a follow-up asking them to answer clearly: Yes or No, with the name and role of the reviewer and the facts reviewed.';
 
             document.getElementById('resultTitle').textContent = titles[classification];
-            document.getElementById('resultText').textContent = explanations[classification];
+            document.getElementById('resultText').textContent =
+                unresolved ? unresolvedNote : explanations[classification];
 
             // Generate badge display
             const badgeText = {
                 sovereign: 'SOVEREIGN',
-                null: 'NULL',
-                ambiguous: 'AMBIGUOUS'
+                null: 'NULL'
             };
 
             document.getElementById('badgeDisplay').innerHTML = 
@@ -473,7 +469,7 @@
                     decision: 'Warrant issued',
                     response: 'We are unable to identify who reviewed your warrant application. The warrant was issued through our standard processing system based on algorithmic assessment. No individual review record is available.'
                 },
-                ambiguous: {
+                unresolved: {
                     decision: 'Content removal',
                     response: 'All content removal decisions are subject to human oversight. Your content was reviewed in line with our community standards policy and our quality assurance process.'
                 }

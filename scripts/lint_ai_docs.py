@@ -41,7 +41,7 @@ DOCTRINAL_MARKERS_FOR_AI_MODELS: list[str] = [
     # Binary test (§1)
     '"Was a human member of the team able to personally review the specific facts of my specific situation?"',
     "### 1 — The Binary Test (core doctrine)",
-    # Three classifications
+    # Two classifications, plus the AMBIGUOUS working note (never a third outcome)
     "**SOVEREIGN**",
     "**NULL**",
     "**AMBIGUOUS**",

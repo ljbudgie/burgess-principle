@@ -185,6 +185,7 @@ Everything else in the repository, grouped. Nothing here is required reading.
 | [TIERS.md](./TIERS.md) | Core / Toolkit / Extensions, and the Core admission rule. |
 | [TIMELINE.md](./TIMELINE.md) | Dated project timeline. |
 | [US-AI-CIVIL-RIGHTS-ACT-MAPPING.md](./US-AI-CIVIL-RIGHTS-ACT-MAPPING.md) | Mapping to the proposed US bill (not enacted law). |
+| [US_PLAIN_LABELS.md](./US_PLAIN_LABELS.md) | US plain-language labels for the same binary test, for records where SOVEREIGN and NULL could be misread. |
 | [WORLD_FIRST.md](./WORLD_FIRST.md) | Claims of first-in-field work. |
 | [model-card.md](./model-card.md) | Framework card for AI system builders. |
 

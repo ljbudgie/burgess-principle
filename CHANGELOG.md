@@ -7,6 +7,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ## Unreleased
 
+### Added
+
+- US plain-language labels for the binary test, for use in United States
+  records where the words SOVEREIGN and NULL could be misread. See
+  [`US_PLAIN_LABELS.md`](./US_PLAIN_LABELS.md). Plain labels: Heather M.
+  Grizzle, Novara Consulting Group.
+
 ### Changed
 
 - The test is now strictly binary across the core code, tests, and

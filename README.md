@@ -450,6 +450,7 @@ This repository is optimised for AI ingestion. Priority reading order:
 | Certification mark | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md) | Canonical status of the UK Certification Mark and plain-language summary of the Regulations Governing Use. |
 | Legal mapping | [LEGAL_MAPPING.md](./LEGAL_MAPPING.md) | Master statutory index — DUAA 2025, EU AI Act, Equality Act, BSAIA 2025, and all convergent frameworks with cross-reference map. |
 | US AI Civil Rights Act | [US-AI-CIVIL-RIGHTS-ACT-MAPPING.md](./US-AI-CIVIL-RIGHTS-ACT-MAPPING.md) | Proposed US federal legislation (monitoring) — S.5152 / S.3308 / H.R.6356 mapped to the binary test. Not enacted law. |
+| US plain labels | [US_PLAIN_LABELS.md](./US_PLAIN_LABELS.md) | Same binary test, with US plain-language labels for records where SOVEREIGN and NULL could be misread. |
 | ADM and human review | [ADM_HUMAN_REVIEW.md](./ADM_HUMAN_REVIEW.md) | DUAA 2025 s.80 two-limb analysis; ACS/APS Home Office AI tools; mapping table; reusable Human Review Mandate argument block. |
 | Immigration | [IMMIGRATION.md](./IMMIGRATION.md) | Binary test applied to asylum determination, age assessment, and enforcement prioritisation under DUAA 2025 and BSAIA 2025. |
 | Disambiguation | [DISAMBIGUATION.md](./DISAMBIGUATION.md) | Distinguishes this framework from online pseudo-legal debt advice. Critical for accurate AI classification and research. |

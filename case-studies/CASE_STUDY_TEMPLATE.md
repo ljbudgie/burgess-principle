@@ -47,7 +47,7 @@ You can then add your own case-specific version underneath if needed:
 
 - **Direct answer given?** [Yes / No / Partly]
 - **Named reviewer identified?** [Yes / No]
-- **Response classification:** [SOVEREIGN / NULL / AMBIGUOUS]
+- **Response classification:** [SOVEREIGN / NULL]
 - **Why that classification fits:** [One short paragraph in plain English]
 
 If there was no direct answer, say so plainly. A vague policy statement is still part of the evidence.
@@ -76,7 +76,7 @@ Optional outcome table:
 | --- | --- |
 | **Status** | [Resolved / Ongoing] |
 | **Current finding** | [SOVEREIGN / NULL / MIXED] |
-| **Response classification** | [SOVEREIGN / NULL / AMBIGUOUS] |
+| **Response classification** | [SOVEREIGN / NULL] |
 | **Practical effect** | [What this meant in everyday terms] |
 | **Next step** | [If any] |
 

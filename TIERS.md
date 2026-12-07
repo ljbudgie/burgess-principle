@@ -80,7 +80,7 @@ Additions are exceptional and must clear the admission rule above.
 
 | Area | Files |
 |---|---|
-| The test and the way in | [README.md](./README.md), [START_HERE.md](./START_HERE.md), [GETTING_STARTED.md](./GETTING_STARTED.md), [ACCESSIBILITY.md](./ACCESSIBILITY.md), [REGISTER.md](./REGISTER.md), [NAVIGATION.md](./NAVIGATION.md), [FAQ.md](./FAQ.md), [ONE_PAGE_BRIEF.md](./ONE_PAGE_BRIEF.md), [TIERS.md](./TIERS.md) (this file) |
+| The test and the way in | [README.md](./README.md), [START_HERE.md](./START_HERE.md), [GETTING_STARTED.md](./GETTING_STARTED.md), [ACCESSIBILITY.md](./ACCESSIBILITY.md), [REGISTER.md](./REGISTER.md), [NAVIGATION.md](./NAVIGATION.md), [FAQ.md](./FAQ.md), [ONE_PAGE_BRIEF.md](./ONE_PAGE_BRIEF.md), [US_PLAIN_LABELS.md](./US_PLAIN_LABELS.md), [TIERS.md](./TIERS.md) (this file) |
 | Reference implementation | [verify_scrutiny.py](./verify_scrutiny.py) |
 | Legal basis | [LEGAL_FOUNDATIONS.md](./LEGAL_FOUNDATIONS.md), [LEGAL_MAPPING.md](./LEGAL_MAPPING.md), [ADM_HUMAN_REVIEW.md](./ADM_HUMAN_REVIEW.md), [EU-AI-ACT-MAPPING.md](./EU-AI-ACT-MAPPING.md), [US-AI-CIVIL-RIGHTS-ACT-MAPPING.md](./US-AI-CIVIL-RIGHTS-ACT-MAPPING.md) |
 | Scope limits | [DISCLAIMER.md](./DISCLAIMER.md), [DISAMBIGUATION.md](./DISAMBIGUATION.md), [SPECIFICATION_VS_ENFORCEMENT.md](./SPECIFICATION_VS_ENFORCEMENT.md) — what the framework is not; the last file is the boundary between the normative test and executable layers |

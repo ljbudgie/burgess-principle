@@ -26,7 +26,7 @@ If you can, it helps to say:
 
 - what situation you were facing
 - what template, Iris flow, or approach you used
-- whether the response felt **SOVEREIGN**, **NULL**, or **AMBIGUOUS**
+- whether the response felt **SOVEREIGN** or **NULL**
 - what happened next
 
 We only include stories that feel kind, useful, and hopeful. No drama needed.

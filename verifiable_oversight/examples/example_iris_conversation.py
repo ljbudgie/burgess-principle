@@ -2,7 +2,7 @@
 Example: Iris mid-conversation assessment (Phase 4C)
 
 Scenario: a user tells Iris, a piece at a time, about a complaint response.
-Iris assesses what it has so far (AMBIGUOUS while gathering), asks the next
+Iris assesses what it has so far (NULL, unresolved while gathering), asks the next
 question, and — once the user confirms no named individual was ever provided —
 finalises a definitive NULL record onto the tamper-evident ledger.
 """

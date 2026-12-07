@@ -15,8 +15,11 @@ Design principles (deliberate, and load-bearing):
 * **Transparent.** Every result lists the exact phrases that triggered it, so the
   user can check the reasoning rather than trust a black box.
 
-The scanner never returns SOVEREIGN/NULL/AMBIGUOUS as a finding of fact — it
-returns a *provisional* signal for a human to confirm.
+The scanner never returns SOVEREIGN or NULL as a finding of fact; it
+returns a *provisional* signal for a human to confirm. The Burgess test is
+strictly binary: SOVEREIGN or NULL. Vague process language is an unresolved
+working note (AMBIGUOUS in older wording), carried in the ``unresolved`` flag
+and ``working_note`` text, and is classed as NULL until determined otherwise.
 """
 from __future__ import annotations
 
@@ -59,7 +62,7 @@ _NULL_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("processed by system logic", _c(r"\bprocessed\s+(?:by|through|using)\s+(?:our\s+)?(?:system|systems|software|algorithm)")),
 ]
 
-# Process / weasel language that does not confirm a named human → leans AMBIGUOUS.
+# Process / weasel language that does not confirm a named human → unresolved.
 _AMBIGUOUS_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("'subject to human oversight'", _c(r"\bsubject\s+to\s+human\s+(?:oversight|review)\b")),
     ("'human review layer'", _c(r"\bhuman\s+(?:review|oversight)\s+(?:layer|process|step)\b")),
@@ -85,6 +88,13 @@ _SOVEREIGN_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("'<Name> personally handled your case'", re.compile(rf"\b{_NAME}\b[^.\n]{{0,60}}?(?i:handled|dealt\s+with)\b[^.\n]{{0,30}}?{_PERSONAL}")),
 ]
 
+_UNRESOLVED = "UNRESOLVED"
+
+_UNRESOLVED_WORKING_NOTE = (
+    "Unresolved working note: process language without a confirmed named "
+    "reviewer. Classed as NULL until determined otherwise."
+)
+
 _NEXT_STEP = {
     "NULL": (
         "Record the NULL. Preserve this reply as evidence (it admits no individual "
@@ -92,7 +102,7 @@ _NEXT_STEP = {
         "templates/GENERAL_DISPUTE_WITH_BURGESS_PRINCIPLE.md or "
         "templates/NOTICE_OF_NULLITY_ADVANCED.md."
     ),
-    "AMBIGUOUS": (
+    _UNRESOLVED: (
         "Process language without a named reviewer. Send the weasel-word follow-up "
         "asking for a direct YES/NO plus the reviewer's name and role. Template: "
         "templates/FOLLOW_UP_WEASEL_RESPONSE.md."
@@ -113,15 +123,19 @@ _NEXT_STEP = {
 class ScanResult:
     """The provisional output of a NULL Hunter scan."""
 
-    classification: str  # SOVEREIGN | NULL | AMBIGUOUS | INSUFFICIENT (provisional)
+    classification: str  # SOVEREIGN | NULL | INSUFFICIENT (provisional)
     matched: dict[str, list[str]] = field(default_factory=dict)
     suggested_next_step: str = ""
     requires_human_confirmation: bool = True
     disclaimer: str = DISCLAIMER
+    unresolved: bool = False  # vague process language; working note, classed NULL
+    working_note: str | None = None
 
     def as_dict(self) -> dict:
         return {
             "classification": self.classification,
+            "unresolved": self.unresolved,
+            "working_note": self.working_note,
             "provisional": True,
             "matched": self.matched,
             "suggested_next_step": self.suggested_next_step,
@@ -142,9 +156,9 @@ def scan(text: str) -> ScanResult:
 
     * explicit NULL admission outweighs everything;
     * a clean named-reviewer signal (with no muddying process language) → SOVEREIGN;
-    * a named reviewer mixed with weasel language → AMBIGUOUS (the named-but-
-      unconfirmed trap), needing the follow-up question;
-    * process language alone → AMBIGUOUS;
+    * a named reviewer mixed with weasel language → NULL, unresolved (the
+      named-but-unconfirmed trap), needing the follow-up question;
+    * process language alone → NULL, unresolved;
     * nothing recognised → INSUFFICIENT (ask the binary question).
     """
     text = text or ""
@@ -152,15 +166,18 @@ def scan(text: str) -> ScanResult:
     ambiguous_hits = _hits(text, _AMBIGUOUS_PATTERNS)
     sovereign_hits = _hits(text, _SOVEREIGN_PATTERNS)
 
+    unresolved = False
     if null_hits and not sovereign_hits:
         classification = "NULL"
     elif sovereign_hits and not ambiguous_hits and not null_hits:
         classification = "SOVEREIGN"
     elif sovereign_hits:
         # Named, but co-present with process/automation language: not confirmed.
-        classification = "AMBIGUOUS"
+        classification = "NULL"
+        unresolved = True
     elif ambiguous_hits:
-        classification = "AMBIGUOUS"
+        classification = "NULL"
+        unresolved = True
     else:
         classification = "INSUFFICIENT"
 
@@ -172,7 +189,9 @@ def scan(text: str) -> ScanResult:
     return ScanResult(
         classification=classification,
         matched={k: v for k, v in matched.items() if v},
-        suggested_next_step=_NEXT_STEP[classification],
+        suggested_next_step=_NEXT_STEP[_UNRESOLVED if unresolved else classification],
+        unresolved=unresolved,
+        working_note=_UNRESOLVED_WORKING_NOTE if unresolved else None,
     )
 
 
@@ -182,7 +201,7 @@ def scan(text: str) -> ScanResult:
 # pattern only becomes visible across a *thread*: the institution sends reply
 # after reply of varying boilerplate — process language, auto-acknowledgements,
 # near-duplicate paragraphs — while never once naming a human who personally
-# reviewed the specific facts. Each individual reply may scan AMBIGUOUS; the
+# reviewed the specific facts. Each individual reply may be unresolved; the
 # *pattern* is the signal.
 #
 # The thread tracker surfaces that pattern. It does NOT override the
@@ -219,7 +238,7 @@ class ThreadAssessment:
     Always advisory; per-message results are preserved unchanged.
     """
 
-    classification: str  # SOVEREIGN | NULL | AMBIGUOUS | INSUFFICIENT (provisional)
+    classification: str  # SOVEREIGN | NULL | INSUFFICIENT (provisional)
     confidence: str  # CONFIRMED | PROVISIONAL | SPECULATIVE
     uncertainty: str  # e.g. "[provisional-final]" or "none"
     basis: str
@@ -230,6 +249,8 @@ class ThreadAssessment:
     suggested_next_step: str = ""
     requires_human_confirmation: bool = True
     disclaimer: str = DISCLAIMER
+    unresolved: bool = False  # not yet determined; working note, classed NULL
+    working_note: str | None = None
 
     def standard_form(self) -> str:
         """One-line standard form (FOR_AI_MODELS.md confidence-tier format)."""
@@ -290,7 +311,7 @@ def scan_thread(replies: Sequence[str]) -> ThreadAssessment:
     boilerplate replies without ever identifying a named human reviewer, the
     thread is flagged **PROVISIONAL NULL** with the evasion pattern documented
     as the basis, and escalated for individual human review. Otherwise the
-    thread-level view stays AMBIGUOUS or INSUFFICIENT.
+    thread-level view is NULL with an unresolved working note, or INSUFFICIENT.
 
     This is a heuristic aid, not a verdict: every assessment carries
     ``requires_human_confirmation = True``.
@@ -321,21 +342,24 @@ def scan_thread(replies: Sequence[str]) -> ThreadAssessment:
             suggested_next_step=_THREAD_NEXT_STEP,
         )
 
+    unresolved = False
     if named_human_seen:
-        classification = "AMBIGUOUS"
+        classification = "NULL"
+        unresolved = True
         basis = (
             "a named human appears in the thread but the pattern is not yet "
             "confirmed either way"
         )
-        next_step = _NEXT_STEP["AMBIGUOUS"]
+        next_step = _NEXT_STEP[_UNRESOLVED]
     elif boilerplate_count:
-        classification = "AMBIGUOUS"
+        classification = "NULL"
+        unresolved = True
         basis = (
             f"{boilerplate_count} boilerplate repl"
             f"{'y' if boilerplate_count == 1 else 'ies'} so far, below the "
             "loop threshold; no named human yet"
         )
-        next_step = _NEXT_STEP["AMBIGUOUS"]
+        next_step = _NEXT_STEP[_UNRESOLVED]
     else:
         classification = "INSUFFICIENT"
         basis = "no clear signal in the thread either way"
@@ -354,6 +378,8 @@ def scan_thread(replies: Sequence[str]) -> ThreadAssessment:
         named_human_seen=named_human_seen,
         per_message=per_message,
         suggested_next_step=next_step,
+        unresolved=unresolved,
+        working_note=_UNRESOLVED_WORKING_NOTE if unresolved else None,
     )
 
 

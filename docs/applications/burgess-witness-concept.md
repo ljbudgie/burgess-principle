@@ -65,7 +65,7 @@ A compact, signed object — anchored optionally via the existing
   "timestamp": "RFC3339 UTC",
   "facts_hash": "sha256 of the agreed facts summary (content kept private)",
   "decision_id": "opaque reference to the decision/interaction",
-  "classification": "SOVEREIGN | NULL | AMBIGUOUS",
+  "classification": "SOVEREIGN | NULL",
   "signature": "Ed25519 over the canonical payload"
 }
 ```
@@ -113,7 +113,7 @@ and convenience, not hardware security.
 
 The most original element, and the one only the Burgess × [OpenHear](https://github.com/ljbudgie/openhear)
 intersection can produce: distinct vibration patterns signal whether an incoming
-communication or interaction is trending **NULL / AMBIGUOUS / SOVEREIGN** *before
+communication or interaction is trending **NULL / SOVEREIGN** *before
 the user reads the words*. The accountability gap becomes a bodily sensation —
 especially powerful for a profoundly deaf user, and a direct tie to the
 neuroplasticity / frequency work. Lead with this emotionally; it is the hardest
@@ -162,7 +162,7 @@ compromise the evidence-based core.
 
 A software-only **"NULL Hunter"** classifier — running locally inside/alongside
 Iris — that scans incoming institutional communications and flags
-SOVEREIGN / NULL / AMBIGUOUS language, then suggests the next Burgess question,
+SOVEREIGN / NULL language, then suggests the next Burgess question,
 is the pragmatic first build (**now implemented** — see
 [`null-hunter.md`](./null-hunter.md) and `iris/null_hunter.py`):
 

@@ -227,7 +227,7 @@ _STAGE_GUIDANCE: dict[BuildStage, dict] = {
             "haptic patterns on your wristband. This is local-first — no cloud.\n\n"
             "Pattern mapping:\n"
             "  SOVEREIGN  → steady triple pulse (confident, clear)\n"
-            "  AMBIGUOUS  → double pulse with pause (uncertain, wait)\n"
+            "  NULL, unresolved → double pulse with pause (uncertain, wait)\n"
             "  NULL       → long single hold (alert, act)\n\n"
             "To activate: in the OpenHear web interface, enable 'Iris Bridge'\n"
             "from the settings panel. The bridge listens on localhost via the\n"
@@ -238,7 +238,7 @@ _STAGE_GUIDANCE: dict[BuildStage, dict] = {
         "questions": [
             "Is the Iris Bridge enabled in the web interface?",
             "Are you getting haptic feedback on test classifications?",
-            "Do the patterns match the SOVEREIGN/AMBIGUOUS/NULL mapping above?",
+            "Do the patterns match the SOVEREIGN/NULL mapping (with the unresolved note) above?",
         ],
     },
     BuildStage.FUNCTIONAL_TEST: {

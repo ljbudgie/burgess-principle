@@ -167,7 +167,8 @@ def test_counts_by_verdict():
     counts = store.counts_by_verdict()
     assert counts["NULL"] == 2
     assert counts["SOVEREIGN"] == 1
-    assert counts["AMBIGUOUS"] == 0
+    assert "AMBIGUOUS" not in counts
+    assert set(counts) == {"SOVEREIGN", "NULL"}
 
 
 # ---------------------------------------------------------------------------

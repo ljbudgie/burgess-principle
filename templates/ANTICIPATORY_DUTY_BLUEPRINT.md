@@ -4,8 +4,12 @@ A shortcut guide with source references. Fill it in once, so an AI assistant
 such as Iris knows, before any contact, what has to be said to an institution
 on your behalf.
 
-**Status of references.** Code and document links point to `main` at commit
-[`652f51a`](https://github.com/ljbudgie/burgess-principle/commit/652f51a05add8baffc42bd5070ae401c371b5e7f).
+Read it as a trail of breadcrumbs: each rule leaves a marker back to the code
+or document in the repository that backs it.
+
+**Status of references.** Code and document links point to commit
+[`2aaa152`](https://github.com/ljbudgie/burgess-principle/commit/2aaa15213c7c2c7a08dda5e2f42e9c576f0631a1)
+on the pull request branch.
 Each rule is marked **In code**, **Documented** (written in the repository but
 not enforced by code), or **Policy, not yet in code**.
 
@@ -24,7 +28,7 @@ not enforced by code), or **Policy, not yet in code**.
 | Protect private details | Leaves out location, phone number, date of birth and ID numbers unless genuinely needed | [iris-gate-person vault](https://github.com/ljbudgie/iris-gate-person/blob/9254be6623875c89c88a4c71a77c02cd9749f508/src/person.ts#L39), [`templates/COMMITMENT_ONLY_PLACEHOLDER.md`](./COMMITMENT_ONLY_PLACEHOLDER.md) | Documented |
 | Match the person's voice | Uses the register and sign-off the person sets | [`iris/sovereign_profile.py`, `profile_signature_block` L85](../iris/sovereign_profile.py#L85), [`iris/core/conversation-principles.md`](../iris/core/conversation-principles.md) | In code (signature block only); register rules: policy, not yet in code |
 | The person presses Send | Drafts only; never sends | [`iris/core/sovereignty.md` L14, L18, L67](../iris/core/sovereignty.md#L14), [`prompts/MASTER_PROMPT.md` §10](../prompts/MASTER_PROMPT.md#L302) | Documented |
-| Classify replies as binary | Records each reply as SOVEREIGN or NULL | [`README.md` L13](../README.md#L13), [`verifiable_oversight/core/binary_test.py`, `Verdict` L21](../verifiable_oversight/core/binary_test.py#L21) | Documented; see note in section 9 |
+| Classify replies as binary | Records each reply as SOVEREIGN or NULL | [`README.md` L13](../README.md#L13), [`verifiable_oversight/core/binary_test.py`, `Verdict` L25](../verifiable_oversight/core/binary_test.py#L25), [`iris/claim_builder.py` L125](../iris/claim_builder.py#L125) | In code |
 | Escalation if refused | Sets out the complaint, regulator, ombudsman and court options | [`iris/core/binary-test-engine.md` L76](../iris/core/binary-test-engine.md#L76), [`toolkit/TEMPLATE_OMBUDSMAN_REFERRAL.md`](../toolkit/TEMPLATE_OMBUDSMAN_REFERRAL.md) | Documented |
 
 ---
@@ -215,11 +219,13 @@ specific facts) or **NULL** (no such review is shown). If a reply is vague,
 you may note it as AMBIGUOUS while you ask again; that is a working note, not
 a third outcome, and it is classed as NULL until determined otherwise.
 
-**Backed by:** [`README.md` L13 and L15](../README.md#L13). **Documented.**
-Note: the code enum in [`verifiable_oversight/core/binary_test.py` L21](../verifiable_oversight/core/binary_test.py#L21)
-still lists AMBIGUOUS as a value, and
-[`iris/claim_builder.py` L101](../iris/claim_builder.py#L101) can return it.
-Under the documented rule both are read as a working note classed NULL.
+**Backed by:** [`README.md` L13 and L15](../README.md#L13);
+[`verifiable_oversight/core/binary_test.py`, `Verdict` L25](../verifiable_oversight/core/binary_test.py#L25),
+which has only SOVEREIGN and NULL and reads an older AMBIGUOUS input as NULL;
+[`iris/claim_builder.py`, `classify_institutional_reply` L125](../iris/claim_builder.py#L125),
+which returns NULL for vague process language, with
+[`reply_is_unresolved` L137](../iris/claim_builder.py#L137) as the separate
+working-note flag. **Documented and in code.**
 
 ---
 

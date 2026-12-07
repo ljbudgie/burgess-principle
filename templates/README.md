@@ -86,6 +86,7 @@ These are the main Burgess Principle starting points.
 | Needs disability-related adjustments or accessible communication | [`EQUALITY_ACT_WITH_BURGESS_PRINCIPLE.md`](./EQUALITY_ACT_WITH_BURGESS_PRINCIPLE.md) |
 | Wants ready-to-send adjustment letters for any disability (cognitive, mental health, energy-limiting, blind/low-vision, Deaf/HoH, speech/non-speaking, mobility, or on behalf of someone) — plus an Easy Read version | [`ACCESSIBILITY_REASONABLE_ADJUSTMENTS_WITH_BURGESS.md`](./ACCESSIBILITY_REASONABLE_ADJUSTMENTS_WITH_BURGESS.md) |
 | Needs British Sign Language-focused adjustments | [`BSL_ADAPTATIONS.md`](./BSL_ADAPTATIONS.md) |
+| Wants an assistant to know their adjustments before any contact (shortcut guide with source references) | [`ANTICIPATORY_DUTY_BLUEPRINT.md`](./ANTICIPATORY_DUTY_BLUEPRINT.md) |
 
 ---
 

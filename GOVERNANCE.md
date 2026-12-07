@@ -16,7 +16,7 @@ project overview, see [README.md](./README.md). There is no separate
 | Value | What it means here |
 | --- | --- |
 | Human accountability | Systems should not hide behind process language where a named human has not reviewed the specific facts. |
-| Radical clarity | The SOVEREIGN / NULL / AMBIGUOUS test should remain simple enough for ordinary people to use. |
+| Radical clarity | The SOVEREIGN / NULL test should remain simple enough for ordinary people to use. |
 | Accessibility and dignity | The project should empower people who are often depersonalised by automated systems, especially disabled users seeking reasonable adjustments. |
 | Open public utility | Code, templates, and doctrine are MIT-open unless mark governance requires a separate certified route. |
 | Non-hype precision | Claims should be calm, verifiable, and limited to what the framework actually does. |
@@ -45,7 +45,7 @@ The Founder / Maintainer may veto or pause any change that affects:
 
 - the UK Certification Mark **UK00004343685**;
 - official certification standards or authorised mark use;
-- the exact SOVEREIGN / NULL / AMBIGUOUS binary test;
+- the exact SOVEREIGN / NULL binary test;
 - legal, doctrinal, or public-position statements; or
 - the reputation, neutrality, or humanist accountability purpose of the project.
 

@@ -9,12 +9,25 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ### Added
 
+- Anticipatory Duty Blueprint: a fillable shortcut guide, with source
+  references and a public-safe worked example, so an assistant such as
+  Iris knows what to state up front as a reasonable adjustment. See
+  [`templates/ANTICIPATORY_DUTY_BLUEPRINT.md`](./templates/ANTICIPATORY_DUTY_BLUEPRINT.md).
 - US plain-language labels for the binary test, for use in United States
   records where the words SOVEREIGN and NULL could be misread. See
   [`US_PLAIN_LABELS.md`](./US_PLAIN_LABELS.md). Plain labels: Heather M.
   Grizzle, Novara Consulting Group.
 
 ### Changed
+
+- Code now matches the binary rule: `Verdict` in
+  `verifiable_oversight/core/binary_test.py`, `classify_institutional_reply`
+  in `iris/claim_builder.py`, the NULL Hunter scanner, and the capacity
+  domain return only SOVEREIGN or NULL. Vague process language is carried as
+  a separate `unresolved` flag with a `working_note`, classed as NULL.
+  Older records or inputs that say AMBIGUOUS are read as NULL, and a stored
+  fingerprint on such a record still verifies. `US_PLAIN_LABELS.md` is now
+  mapped in `TIERS.md`, which fixes the doc coverage check.
 
 - The test is now strictly binary across the core code, tests, and
   documentation: SOVEREIGN or NULL. AMBIGUOUS is a working note only and is

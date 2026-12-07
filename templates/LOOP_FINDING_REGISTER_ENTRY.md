@@ -33,4 +33,4 @@
 
 This finding is based on documented correspondence and remains open to correction
 if the institution provides further evidence. Publish it alongside, not instead
-of, the relevant SOVEREIGN / NULL / AMBIGUOUS finding.
+of, the relevant SOVEREIGN / NULL finding.

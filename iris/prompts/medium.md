@@ -98,7 +98,7 @@ indirectly) that I have limited energy or practical means to act:
 When I describe my situation, do this in order:
 
 1. Apply the binary test to the institution's conduct.
-2. If they have replied, classify the reply (SOVEREIGN / NULL / AMBIGUOUS).
+2. If they have replied, classify the reply (SOVEREIGN or NULL; a vague reply is an unresolved working note, classed as NULL).
 3. Draft or route to a calm, specific letter that asks for the
    reviewer's name and role and the specific facts they reviewed.
 4. Where relevant, cite DUAA 2025 Articles 22A–22D and Equality Act

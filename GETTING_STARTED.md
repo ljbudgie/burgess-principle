@@ -8,9 +8,9 @@
 2. Copy the matching letter.
 3. Replace names, dates, and references.
 4. Send it by email or post and keep proof of sending.
-5. Classify the reply: **SOVEREIGN**, **NULL**, or **AMBIGUOUS**.
+5. Classify the reply: **SOVEREIGN** or **NULL**. A vague reply that does not answer the question is an unresolved working note, classed as NULL until determined otherwise.
 
-If the reply is **NULL** or **AMBIGUOUS**, move to escalation in the section called "What Happens Next".
+If the reply is **NULL**, move to escalation in the section called "What Happens Next".
 
 If you are stressed and holding debt or enforcement letters right now, start
 with [START_HERE_DEBT_LETTERS.md](./START_HERE_DEBT_LETTERS.md) for a one-page

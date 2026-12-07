@@ -11,7 +11,7 @@
 
 > "Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"
 
-This is the Burgess Binary Test. It has two possible answers: **SOVEREIGN** or **NULL**. A third state, **AMBIGUOUS**, applies when the assessor cannot determine which of those two applies because the institution has not yet provided the necessary information.
+This is the Burgess Binary Test. It has two possible answers: **SOVEREIGN** or **NULL**. When the assessor cannot yet determine which applies because the institution has not provided the necessary information, the result is **NULL** with an unresolved working note. AMBIGUOUS is that working note only, never a third state, and is classed as NULL until determined otherwise.
 
 The test does not assess whether the decision was correct. A named individual who applied their mind and reached the wrong conclusion is a SOVEREIGN process that is legally challengeable on its merits. An anonymous automated system that reached the right outcome is a NULL process that is unlawful regardless of the outcome.
 
@@ -19,7 +19,7 @@ The test does not assess whether the decision was correct. A named individual wh
 
 ## 2. The Five Elements
 
-All five must be satisfied for a SOVEREIGN verdict. The absence of any single element yields NULL (or AMBIGUOUS if the element's status is genuinely unknown).
+All five must be satisfied for a SOVEREIGN verdict. The absence of any single element yields NULL. If the element's status is genuinely unknown, the result is still NULL, with an unresolved working note.
 
 | Element | What it requires | Common failure modes |
 |---|---|---|
@@ -64,16 +64,16 @@ All five elements are satisfied and documented. The record is sealed with a SHA-
 ### NULL
 One or more elements are absent, or the institution has confirmed (by silence following a direct question, by templated response, or by admission) that no named individual reviewed the specific facts. A NULL decision is unlawful where legislation requires human review. Under Ahmed [2010] UKSC 5 and Majera [2021] UKSC 46, an unlawful act cannot found enforceable rights against an individual regardless of the label used.
 
-### AMBIGUOUS
-The element's status is genuinely unknown because the institution has not yet responded to a direct question. AMBIGUOUS is a temporary state — it becomes NULL once the institution confirms no named review occurred, or SOVEREIGN once they provide a named individual and the remaining elements.
+### Unresolved working note (AMBIGUOUS in older wording)
+The element's status is genuinely unknown because the institution has not yet responded to a direct question. The verdict is NULL, marked unresolved. It stays NULL once the institution confirms no named review occurred, and becomes SOVEREIGN only once they provide a named individual and the remaining elements.
 
-**AMBIGUOUS is not a safe harbour for institutions.** The follow-up question must be asked and answered. Silence on a direct question is treated as NULL after a reasonable period.
+**An unresolved note is not a safe harbour for institutions.** The follow-up question must be asked and answered. Silence on a direct question is treated as NULL after a reasonable period.
 
 ---
 
 ## 4. Scoring
 
-The score (0–5) counts the number of elements present. It is informational — any score below 5 yields NULL or AMBIGUOUS. There is no partial credit. A 4/5 score is not "nearly SOVEREIGN" — it is NULL.
+The score (0–5) counts the number of elements present. It is informational — any score below 5 yields NULL. There is no partial credit. A 4/5 score is not "nearly SOVEREIGN" — it is NULL.
 
 ---
 

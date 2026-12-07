@@ -21,7 +21,7 @@ Please use one of these repo-based paths:
 
 - What happened
 - Which template, Iris flow, or approach you used
-- Whether the reply felt **SOVEREIGN**, **NULL**, or **AMBIGUOUS**
+- Whether the reply felt **SOVEREIGN** or **NULL**
 - What happened next
 - Anything that made the process easier for you
 - Whether you want the story shared anonymously or with your name

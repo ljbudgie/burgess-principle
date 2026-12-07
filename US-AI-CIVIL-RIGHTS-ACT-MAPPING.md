@@ -47,7 +47,7 @@ individual-scrutiny evidence such audits would need. An aggregate bias audit
 answers a statistical question; the binary test answers the individual one. An
 assessment that cannot show whether any specific affected person received
 individual human review has documented a process, not scrutiny. Recording the
-SOVEREIGN / NULL / AMBIGUOUS classification per affected person turns an
+SOVEREIGN / NULL classification per affected person turns an
 abstract assessment obligation into a checkable evidential trail.
 
 ## Consumer notification and transparency

@@ -28,7 +28,7 @@ The integration closes that gap. Iris can now:
 - Help you build the device (engineering layer, not clinical)
 - Help you understand your rights when an institution refuses to engage with it
 - Apply the binary test to the institution's decision
-- Connect the physical (haptic patterns on the wristband) to the legal (SOVEREIGN / AMBIGUOUS / NULL)
+- Connect the physical (haptic patterns on the wristband) to the legal (SOVEREIGN / NULL, with an unresolved working note)
 
 ---
 
@@ -46,7 +46,7 @@ Iris guides the build through eight stages:
 | **USB driver setup** | Noahlink Wireless dongle (USB ID 16F0:0003) detection on Linux / macOS / Windows; udev rules; Zadig for Windows |
 | **DSP routing** | Pipeline configuration from dsp_routing.yaml; audio flow verification |
 | **BLE pairing** | ESP32-S3 advertising, browser BLE scan (Chrome/Edge required), actuator acknowledge pulse |
-| **Iris Bridge** | Haptic pattern mapping (SOVEREIGN / AMBIGUOUS / NULL); local-first |
+| **Iris Bridge** | Haptic pattern mapping (SOVEREIGN / NULL, with an unresolved working note); local-first |
 | **Functional test** | 24-actuator sweep, Iris Bridge pattern verification, latency check |
 
 At each stage, Iris asks diagnostic questions before advancing. If the user reports a problem, Iris matches the symptom against a known-issues table and returns targeted troubleshooting steps.

@@ -99,7 +99,7 @@ def test_automated_system_with_review_clears_that_issue():
 
 
 # ---------------------------------------------------------------------------
-# AMBIGUOUS — partially gathered
+# Partially gathered: unresolved, classed as NULL
 # ---------------------------------------------------------------------------
 
 def test_named_assessor_but_incomplete_is_ambiguous():
@@ -111,7 +111,7 @@ def test_named_assessor_but_incomplete_is_ambiguous():
         diagnostic_condition_identified=True,
         functional_test_applied=False,
     )
-    assert assessment.assess() is Verdict.AMBIGUOUS
+    assert assessment.assess() is Verdict.NULL
     assert any("functional test (s.3) not applied" in i for i in assessment.validation_issues())
 
 
@@ -136,7 +136,7 @@ def test_functional_element_not_assessed_flagged():
     assessment = _complete_capacity(can_use_and_weigh=None)
     issues = assessment.validation_issues()
     assert any("use and weigh" in i for i in issues)
-    assert assessment.assess() is Verdict.AMBIGUOUS
+    assert assessment.assess() is Verdict.NULL
 
 
 # ---------------------------------------------------------------------------
@@ -153,7 +153,7 @@ def test_best_interests_requires_named_decision_maker():
     issues = assessment.validation_issues()
     assert any("no named" in i and "decision maker" in i for i in issues)
     assert any("least restrictive" in i for i in issues)
-    assert assessment.assess() is Verdict.AMBIGUOUS
+    assert assessment.assess() is Verdict.NULL
 
 
 def test_best_interests_complete_is_sovereign():

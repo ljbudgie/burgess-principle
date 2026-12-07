@@ -12,11 +12,11 @@ transport, so the same logic can back the Iris UI, a CLI, or a test harness.
 
 Two ideas make it "mid-conversation":
 
-- **AMBIGUOUS, not NULL, while gathering.** Mid-conversation, a missing element
-  usually means *Iris has not asked yet*, not that the element is confirmed
-  absent. So mid-conversation assessment uses ``ambiguous_if_missing=True``:
-  the verdict is AMBIGUOUS and Iris is prompted to ask the missing question,
-  rather than prematurely declaring NULL.
+- **NULL with an unresolved working note while gathering.** Mid-conversation,
+  a missing element usually means *Iris has not asked yet*, not that the
+  element is confirmed absent. So mid-conversation assessment uses
+  ``ambiguous_if_missing=True``: the verdict is NULL, marked ``unresolved``,
+  and Iris is prompted to ask the missing question.
 
 - **Targeted follow-up questions.** For every element still missing, the
   assessor returns the precise question to ask next (see
@@ -146,7 +146,7 @@ class ConversationAssessor:
             institution="EASS",
             binary_test=BinaryTest(context="Signed 'Rachel.D', no surname."),
         )
-        step.verdict                 # Verdict.AMBIGUOUS (still gathering)
+        step.verdict                 # Verdict.NULL, unresolved (still gathering)
         step.follow_up_questions[0]  # "Please provide the full name ..."
 
         # When the user confirms no named individual exists, finalise it.
@@ -207,7 +207,7 @@ class ConversationAssessor:
         """
         Assess the current state of a conversation (non-final).
 
-        Missing elements yield AMBIGUOUS (``ambiguous_if_missing=True``), because
+        Missing elements yield NULL marked unresolved (``ambiguous_if_missing=True``), because
         mid-conversation a gap usually means Iris has not asked yet. The returned
         assessment carries the follow-up questions to ask next.
         """

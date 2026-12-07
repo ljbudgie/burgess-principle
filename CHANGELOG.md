@@ -9,6 +9,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ### Added
 
+- Anticipatory Duty Blueprint: a fillable shortcut guide, with source
+  references and a public-safe worked example, so an assistant such as
+  Iris knows what to state up front as a reasonable adjustment. See
+  [`templates/ANTICIPATORY_DUTY_BLUEPRINT.md`](./templates/ANTICIPATORY_DUTY_BLUEPRINT.md).
 - US plain-language labels for the binary test, for use in United States
   records where the words SOVEREIGN and NULL could be misread. See
   [`US_PLAIN_LABELS.md`](./US_PLAIN_LABELS.md). Plain labels: Heather M.

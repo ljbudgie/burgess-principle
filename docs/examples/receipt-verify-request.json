@@ -1,0 +1,36 @@
+{
+  "receipt": {
+    "body": {
+      "v": "burgess-receipt-v1",
+      "receiptId": "br_7f3a9c0d1e2f3a4b5c6d7e8f",
+      "org": "did:web:example.co.uk",
+      "reviewer": {
+        "name": "Jane Doe",
+        "role": "Finance Manager"
+      },
+      "keyId": "did:web:example.co.uk#jane-doe",
+      "subject": {
+        "kind": "invoice_payment",
+        "ref": "INV-0042"
+      },
+      "factsHash": "ae4d50e05aeb817a3cb760d6d2bcc44af97c5d73ca16319010f6176cbec3931c",
+      "actionHash": "9983ed7baea64f6a77cc1409260e3b6b891f894046e82c0ac40d57f84c1c72ca",
+      "nonce": "ebe59965dbfe97d25945681fcb78f9cd2174fb08f53f3f284a5ac2a4a2877ee1",
+      "reviewedAt": "2027-01-12T14:02:00.000Z",
+      "issuedAt": "2027-01-12T14:02:11.000Z",
+      "expiresAt": "2027-01-12T18:02:11.000Z"
+    },
+    "signature": {
+      "alg": "Ed25519",
+      "keyId": "did:web:example.co.uk#jane-doe",
+      "value": "bc1169885fbe002b0e1f9ffd07e76a7f0db5e43fda486752f66d8e63396ee62d667ac17f72a7f13657110c3467f20a6cc87ce7191748c2edb1285e719bc6d40e"
+    }
+  },
+  "instruction": {
+    "amount": "4800.00",
+    "currency": "GBP",
+    "payeeAccountEnding": "1234",
+    "reference": "INV-0042"
+  },
+  "executedAt": "2027-01-12T14:05:40.000Z"
+}

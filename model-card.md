@@ -235,8 +235,8 @@ What does not exist yet, stated plainly:
 - **No certified adopters.** [`STATUS.md`](./STATUS.md) records licences signed: 0 as of 21 November 2026. No organisation has yet shown the standard working at scale in its own pipeline.
 - **No independent audit or peer review** of the register scores, the five-element test or the classifier behaviour of Iris.
 - **No measured accuracy** for Iris or other language models when they classify a reply as SOVEREIGN or NULL. Treat any such classification as a draft for a human to check.
-- **Self-assessed findings.** Register findings come from the publisher's correspondence with each organisation. They are the publisher's assessment. Some older entries still say AMBIGUOUS, which is a working note read as NULL.
-- **Home Office parallel.** The repository argues that the March 2026 asylum support reform is a parallel to the test, in [`docs/applications/home-office-asylum-support-parallel.md`](./docs/applications/home-office-asylum-support-parallel.md). That is an argument by analogy. This card does not treat it as a legal finding, and the review for this card did not independently confirm that the instrument requires named caseworker review.
+- **Self-assessed findings.** Register findings come from the publisher's correspondence with each organisation. They are the publisher's assessment. Four early entries were recorded as AMBIGUOUS, a working note. The readable register now shows them as NULL, unresolved, and the CSV keeps the original label because the register is append-only.
+- **Home Office parallel.** The repository argues that the March 2026 asylum support reform is a parallel to the test, in [`docs/applications/home-office-asylum-support-parallel.md`](./docs/applications/home-office-asylum-support-parallel.md). That is an argument by analogy. This card does not treat it as a legal finding. The public sources checked on 14 December 2026, the [GOV.UK press notice of 5 March 2026](https://www.gov.uk/government/news/asylum-handouts-and-accommodation-removed-for-illegal-migrants-abusing-britains-generosity) and the [explanatory memorandum to SI 2026/500](https://www.legislation.gov.uk/uksi/2026/500/memorandum/contents), describe revoking a statutory duty so that the discretionary power in the 1999 Act applies. Neither mentions a named caseworker or review of the specific facts.
 
 ---
 
@@ -250,7 +250,7 @@ What does not exist yet, stated plainly:
 - **Legal reach.** UK-centred. The mapping to UK GDPR Articles 22A to 22D and the EU AI Act is an aid for readers. It is not a legal opinion.
 - **Mark misuse.** The words "Burgess Principle" on a document do not make a process compliant. Only evidence of the SOVEREIGN condition does. Certification is granted on evidence, and payment does not change a NULL into a SOVEREIGN.
 - **Scale and maintenance.** This is a small project run by one publisher. Dates, counts and links in this card can go out of date. Read live data from the repository, not from a cached copy.
-- **Related pages still to align.** [`EU-AI-ACT-MAPPING.md`](./EU-AI-ACT-MAPPING.md) still gives 2 August 2026 as the date for Articles 14 and 26 and still describes AMBIGUOUS as a result. Where it differs from this card, treat this card and [`CERTIFICATION_MARK.md`](./CERTIFICATION_MARK.md) as the more current.
+- **Related pages.** [`EU-AI-ACT-MAPPING.md`](./EU-AI-ACT-MAPPING.md), [`INSTITUTIONAL_REGISTER.md`](./INSTITUTIONAL_REGISTER.md) and [`docs/STRUCTURAL_DEFECT_ANALYSIS.md`](./docs/STRUCTURAL_DEFECT_ANALYSIS.md) were aligned with this card on 14 December 2026. [`docs/applications/home-office-asylum-support-parallel.md`](./docs/applications/home-office-asylum-support-parallel.md) still makes stronger claims about the Home Office reform and has not yet been reviewed.
 
 ---
 

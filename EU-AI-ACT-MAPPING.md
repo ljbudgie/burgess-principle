@@ -2,7 +2,22 @@
 
 This note maps the Burgess Principle to three provisions of Regulation (EU)
 2024/1689. It is a plain-language compliance aid, not a substitute for legal
-advice. The relevant obligations discussed here apply from **2 August 2026**.
+advice.
+
+**Application dates (checked 14 December 2026).** Regulation (EU) 2026/1744 (the
+Digital Omnibus on AI) amended Article 113 of Regulation (EU) 2024/1689. As
+amended, Chapter III, Sections 1, 2 and 3, which include Article 14 (human
+oversight) and Article 26 (deployer obligations), apply from **2 December 2027**
+for AI systems classified as high-risk under Article 6(2) and Annex III, and from
+**2 August 2028** for those classified under Article 6(1) and Annex I. Article 50
+(transparency) was not moved and applies from **2 August 2026**. Article 86 sits
+in Chapter IX and is not among the provisions Article 113(c) moved, so on the
+face of the text it applies from 2 August 2026. It concerns decisions taken on
+the basis of the output of a high-risk system listed in Annex III, so its
+practical reach follows when those systems become subject to the high-risk
+requirements. Check the position with a lawyer before relying on a date.
+Sources: [Article 113 as amended](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113) and
+[Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng).
 
 ## Article 14 — Human oversight
 
@@ -13,9 +28,10 @@ facts of the specific situation before the system acted?
 
 A SOVEREIGN result means the record identifies a named human reviewer, the role
 that person held, the facts personally reviewed, and the timing of the review. A
-NULL result means the system processed the case without individual human review.
-An AMBIGUOUS result means the organisation has described a process but has not
-confirmed personal scrutiny of the specific facts.
+NULL result means the system processed the case without individual human review,
+or that such review is not evidenced. Where the organisation has described a
+process but has not confirmed personal scrutiny of the specific facts, the result
+is NULL, with an unresolved working note. The test has two results only.
 
 The framework does not replace Article 14 controls. It helps show whether the
 human oversight was real at the point where institutional power met an identified
@@ -32,8 +48,8 @@ whether that review happened before action was taken.
 For deployers, a NULL finding should stop the decision from being treated as
 individually considered. The proper next step is escalation to a named human
 reviewer who can examine the specific facts before the action continues.
-AMBIGUOUS process language should be resolved by asking for the reviewer’s name,
-role, specific facts reviewed, and timing.
+Vague process language is NULL until it is resolved by asking for the reviewer’s
+name, role, specific facts reviewed, and timing.
 
 This makes Article 26 operational without turning the framework into a badge. The
 question remains evidential: did individual human scrutiny happen or not?
@@ -142,10 +158,12 @@ or subject to human oversight does not answer the Burgess question. The person
 needs to know whether a specific human reviewed their specific facts, before the
 decision affected them.
 
-From **2 August 2026**, this mapping should be read as a practical route for
-framing Article 86 requests: ask for the AI system’s role, the human reviewer’s
-name and role, the facts reviewed, and the timing of that review. If those facts
-cannot be provided, the result is NULL or AMBIGUOUS rather than SOVEREIGN.
+This mapping can be read as a practical route for framing Article 86 requests,
+subject to the date note at the top of this file: ask for the AI system’s role,
+the human reviewer’s name and role, the facts reviewed, and the timing of that
+review. If those facts cannot be provided, the result is NULL, with an unresolved
+working note, rather than SOVEREIGN. Article 86 does not itself require the
+reviewer to be named. Asking for the name is this standard’s addition.
 
 ---
 

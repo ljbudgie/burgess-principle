@@ -1,6 +1,6 @@
 # Institutional Register
 
-**Updated:** 21 November 2026 (Europe/London)  
+**Updated:** 21 November 2026 (Europe/London). Annotated 14 December 2026 so that the four AMBIGUOUS entries read as NULL, unresolved. No finding was changed.  
 **UK Certification Mark:** UK00004343685
 
 This is the public, organisation-level record of institutions assessed against the Burgess Test:
@@ -20,7 +20,7 @@ The scoring method is defined in [`INSTITUTION_AUDIT_TAXONOMY.md`](./INSTITUTION
 | NULL | 41 |
 | NULL (partial) | 2 |
 | SOVEREIGN | 3 |
-| AMBIGUOUS | 4 |
+| NULL, unresolved (recorded as AMBIGUOUS) | 4 |
 | PENDING | 7 |
 | REMOVED | 1 |
 | **Total** | **58** |
@@ -43,7 +43,7 @@ Counts move as cases progress. The live findings ledger is at [`live_findings_le
 | Trading 212 UK Ltd | Financial Services | **NULL** | 2/20 |
 | Apple Inc. | Technology | **NULL** | 1/20 |
 | Phonak / Sonova UK Ltd | Medical Device | **NULL** | 1/20 |
-| TV Licensing / BBC | Public Broadcaster | **AMBIGUOUS** | 12/20 |
+| TV Licensing / BBC | Public Broadcaster | **NULL** (unresolved; recorded as AMBIGUOUS) | 12/20 |
 | X / Twitter | Technology | **NULL** | 0/20 |
 | Vanquis Bank | Financial Services | **NULL** | 2/20 |
 | Palantir | Technology | **PENDING** | — |
@@ -75,10 +75,10 @@ Counts move as cases progress. The live findings ledger is at [`live_findings_le
 | Fujitsu | Technology | **PENDING** | — |
 | RMOK Legal | Legal Services | **REMOVED** | 5/20 |
 | viagogo GmbH | Ticketing Marketplace | **NULL** | 0/20 |
-| Hampshire Constabulary / OPCC | Police / Policing Bodies | **AMBIGUOUS** | — |
+| Hampshire Constabulary / OPCC | Police / Policing Bodies | **NULL** (unresolved; recorded as AMBIGUOUS) | — |
 | TransUnion International UK Ltd | Credit Reference | **NULL (partial)** | — |
 | Starling Bank | Financial Services | **NULL (partial)** | — |
-| Framer B.V. | Technology | **AMBIGUOUS** | — |
+| Framer B.V. | Technology | **NULL** (unresolved; recorded as AMBIGUOUS) | — |
 | SSRN / Elsevier | Academic Publishing | **NULL** | — |
 | Parliamentary Commissioner for Standards | Parliament | **NULL** | 0/20 |
 | Connected by Data | Civil Society / Data Rights | **SOVEREIGN** | 16/20 |
@@ -86,7 +86,7 @@ Counts move as cases progress. The live findings ledger is at [`live_findings_le
 | Northern Echo / Newsquest | Media | **NULL** | 0/20 |
 | EASS (Equality Advisory Support Service) | Equality / Advisory | **NULL** | 0/20 |
 | GB News | Media / Broadcasting | **NULL** | 0/20 |
-| Trulioo International Ltd | Identity Verification | **AMBIGUOUS** | — |
+| Trulioo International Ltd | Identity Verification | **NULL** (unresolved; recorded as AMBIGUOUS) | — |
 | Local Government and Social Care Ombudsman | Ombudsman | **NULL** | 0/20 |
 | Traffic Penalty Tribunal | Tribunal | **SOVEREIGN** | — |
 
@@ -94,7 +94,7 @@ Counts move as cases progress. The live findings ledger is at [`live_findings_le
 
 - **SOVEREIGN** — a named human with authority reviewed the specific facts before the decision was made.
 - **NULL** — that review is not evidenced.
-- **AMBIGUOUS** — human involvement is claimed but not evidenced for the specific case.
+- **NULL (unresolved)**: human involvement is claimed but not evidenced for the specific case. Four early entries recorded this as AMBIGUOUS, a working note used before the test was made strictly binary. AMBIGUOUS is not a third result and is read as NULL. The machine-readable files keep the original label on those entries, because the register and ledger are append-only and corrections are added, not silently rewritten. [`institutional_register.csv`](./institutional_register.csv) and [`live_findings_ledger.csv`](./live_findings_ledger.csv) are unchanged.
 - **PENDING** — assessment is not complete.
 - **REMOVED** — a previous certification or listing has been removed.
 - Completeness notes such as **NULL (partial)** record that the assessment is incomplete, not a different test.

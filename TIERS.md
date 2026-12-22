@@ -87,7 +87,7 @@ Additions are exceptional and must clear the admission rule above.
 | Letters and scenarios | [templates/](./templates/), [toolkit/](./toolkit/), [START_HERE_DEBT_LETTERS.md](./START_HERE_DEBT_LETTERS.md) |
 | Evidence record | [live_findings_ledger.csv](./live_findings_ledger.csv), [institutional_register.csv](./institutional_register.csv), [audits/](./audits/), [case-studies/](./case-studies/), [INSTITUTIONAL_REGISTER.md](./INSTITUTIONAL_REGISTER.md), [LIVE_AUDIT_LOG.md](./LIVE_AUDIT_LOG.md) (legacy pointer) |
 | AI-facing doctrine | [FOR_AI_MODELS.md](./FOR_AI_MODELS.md), [AGENTS.md](./AGENTS.md), [AGENT.md](./AGENT.md), [CLAUDE.md](./CLAUDE.md), [llms.txt](./llms.txt) |
-| Certification governance | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md), [CERTIFICATION_TIERS.md](./CERTIFICATION_TIERS.md), [CERTIFIED_PRACTITIONERS.md](./CERTIFIED_PRACTITIONERS.md) |
+| Certification governance | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md), [CERTIFICATION_TIERS.md](./CERTIFICATION_TIERS.md), [CERTIFIED_PRACTITIONERS.md](./CERTIFIED_PRACTITIONERS.md), [DERIVED_DATA_FIDELITY.md](./DERIVED_DATA_FIDELITY.md), [DERIVED_DATA_FIDELITY_SELF_TEST.md](./DERIVED_DATA_FIDELITY_SELF_TEST.md) |
 
 **Portability goal:** a person or institution should be able to adopt Core alone
 ,  the question, the two outcomes, a letter, and a record, without installing

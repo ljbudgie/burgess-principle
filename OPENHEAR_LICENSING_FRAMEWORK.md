@@ -155,7 +155,7 @@ Approved issuers must:
 3. avoid vague or inflated compliance claims;
 4. distinguish clearly between assessment, support, and certification;
 5. never sell mark display separately from a valid assessment;
-6. record SOVEREIGN / NULL / AMBIGUOUS outcomes accurately; and
+6. record SOVEREIGN / NULL outcomes accurately; and
 7. escalate NULL or AMBIGUOUS outcomes for individual human review.
 
 The mark may not be used to badge unchanged automated decision pipelines.

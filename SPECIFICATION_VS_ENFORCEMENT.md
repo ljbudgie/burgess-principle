@@ -36,7 +36,7 @@ These components improve **integrity**, **auditability**, and **proof**. They do
 
 ## 3. What is still enforced by human application
 
-Live determination of the residual mark (SOVEREIGN / NULL / AMBIGUOUS) on external institutional processes is currently performed by human application of the binary test in real correspondence and proceedings.
+Live determination of the residual mark (SOVEREIGN / NULL) on external institutional processes is currently performed by human application of the binary test in real correspondence and proceedings.
 
 The residual mark is then left on the formal record. That human-applied classification, once recorded, becomes part of the public evidence base of the framework.
 

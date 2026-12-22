@@ -31,11 +31,11 @@ nothing leaves the device.
 | Signal | Leans | Examples it catches |
 | --- | --- | --- |
 | Explicit automation / no individual review | **NULL** | "processed automatically", "system-generated", "uploaded in bulk", "no individual review" |
-| Process / weasel language without a named human | **AMBIGUOUS** | "subject to human oversight", "in line with our policy", "robust processes", "reviewed by the team" |
+| Process / weasel language without a named human | **NULL** (unresolved working note) | "subject to human oversight", "in line with our policy", "robust processes", "reviewed by the team" |
 | A named person described as personally reviewing | **SOVEREIGN** | "Sarah Chen … handled your case personally", "reviewed by Jane Smith" |
 
 Precedence is conservative: an explicit NULL admission outweighs everything; a
-named reviewer *mixed with* weasel language is treated as **AMBIGUOUS** (the
+named reviewer *mixed with* weasel language is treated as **NULL**, unresolved (the
 named-but-unconfirmed trap), not SOVEREIGN; and if nothing is recognised the
 result is **INSUFFICIENT** — meaning *ask the binary question*, don't guess.
 
@@ -50,7 +50,7 @@ pbpaste | python -m iris.null_hunter
 from iris.null_hunter import scan
 
 result = scan("Our systems are subject to human oversight.")
-result.classification          # 'AMBIGUOUS' (provisional)
+result.classification          # 'NULL' (provisional, unresolved=True)
 result.matched                 # {'ambiguous': ["'subject to human oversight'"]}
 result.suggested_next_step     # routes to FOLLOW_UP_WEASEL_RESPONSE.md
 result.requires_human_confirmation  # always True

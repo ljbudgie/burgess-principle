@@ -12,8 +12,9 @@ The legal domain adds:
 - Whether the decision is susceptible to judicial review / appeal
 - Applicable case law anchors
 
-A decision that cannot produce its statutory basis on request is AMBIGUOUS
-at minimum; a decision that proceeds without one is NULL.
+A decision that cannot produce its statutory basis on request is an
+unresolved working note, classed as NULL until determined otherwise; a
+decision that proceeds without one is NULL.
 """
 
 from __future__ import annotations

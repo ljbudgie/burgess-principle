@@ -4,9 +4,9 @@
 
 - **SOVEREIGN** — a named human personally reviewed the specific facts before the decision.
 - **NULL** — no individual human review took place.
-- **AMBIGUOUS** — the reply does not clearly confirm individual review of the specific facts.
+- **Unresolved working note** — the reply does not clearly confirm individual review of the specific facts. This is AMBIGUOUS in older wording, and it is classed as NULL until determined otherwise.
 
-**NULL or AMBIGUOUS is a documented starting point for escalation, not a final verdict.**
+**NULL, including an unresolved working note, is a documented starting point for escalation, not a final verdict.**
 
 ## Ask in writing
 

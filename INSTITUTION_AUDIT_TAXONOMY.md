@@ -16,7 +16,7 @@ Every institution on the register is asked one question first:
 > **"Was a human member of the team able to personally review the specific
 > facts of my specific situation?"**
 
-The binary test produces the headline finding — SOVEREIGN, NULL, or AMBIGUOUS.
+The binary test produces the headline finding: SOVEREIGN or NULL.
 The taxonomy then scores *how* the institution responded across five
 dimensions, each 0–4, for a total out of 20. The score does not replace the
 binary finding; it makes the finding comparable across institutions, sectors,

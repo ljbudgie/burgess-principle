@@ -87,7 +87,7 @@ request.
 
 A good first contribution usually does four things:
 
-1. Keeps the exact binary test and SOVEREIGN / NULL / AMBIGUOUS meanings intact.
+1. Keeps the exact binary test and SOVEREIGN / NULL meanings intact (AMBIGUOUS is a working note only).
 2. Improves clarity for ordinary people, especially disabled users and people
    seeking reasonable adjustments.
 3. Avoids implying official certification, endorsement, affiliation, or approved

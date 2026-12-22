@@ -142,23 +142,26 @@ class CapacityAssessment:
         """
         Apply the binary test to this capacity assessment.
 
-        Returns SOVEREIGN, NULL, or AMBIGUOUS.
+        Returns SOVEREIGN or NULL.
 
         SOVEREIGN:  a named assessor with a stated role recorded a complete,
                     issue-free two-stage assessment.
-        AMBIGUOUS:  a named assessor or functional test is present, but the
-                    record is incomplete — still gathering.
-        NULL:       no named individual assessment (or an automated system
-                    made the determination without named clinician review).
+        NULL:       anything else, including a record that is incomplete or
+                    still being gathered (a named assessor or functional test
+                    is present, but the record is not complete), and no named
+                    individual assessment (or an automated system made the
+                    determination without named clinician review). A record
+                    that is still being gathered is an unresolved working
+                    note, classed as NULL until determined otherwise.
         """
         issues = self._collect_issues()
 
         if not issues and self.named_assessor and self.assessor_role:
             return Verdict.SOVEREIGN
 
-        # Partially completed — still gathering.
+        # Partially completed, still gathering: unresolved, classed as NULL.
         if self.named_assessor or self.functional_test_applied:
-            return Verdict.AMBIGUOUS
+            return Verdict.NULL
 
         return Verdict.NULL
 

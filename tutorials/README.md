@@ -172,7 +172,7 @@ Five case studies are currently indexed in this repository. They now use a share
 As you read the case studies, distinguish between two things:
 
 - the **current finding** — what the evidence presently shows, and
-- the **response classification** — whether the institution's actual reply was **SOVEREIGN**, **NULL**, or **AMBIGUOUS**.
+- the **response classification** — whether the institution's actual reply was **SOVEREIGN** or **NULL**.
 
 That distinction matters because many institutions do not plainly deny the question; they evade it.
 

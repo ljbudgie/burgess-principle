@@ -4,7 +4,7 @@
 pattern. It is local-first and advisory only: Iris produces a provisional
 finding, and a named human must confirm it before it is recorded or published.
 It does not decide the underlying case, determine lawfulness, or replace the
-Burgess SOVEREIGN / NULL / AMBIGUOUS assessment.
+Burgess SOVEREIGN / NULL assessment.
 
 ## First-run walkthrough
 

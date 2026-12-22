@@ -80,14 +80,14 @@ Additions are exceptional and must clear the admission rule above.
 
 | Area | Files |
 |---|---|
-| The test and the way in | [README.md](./README.md), [START_HERE.md](./START_HERE.md), [GETTING_STARTED.md](./GETTING_STARTED.md), [ACCESSIBILITY.md](./ACCESSIBILITY.md), [REGISTER.md](./REGISTER.md), [NAVIGATION.md](./NAVIGATION.md), [FAQ.md](./FAQ.md), [ONE_PAGE_BRIEF.md](./ONE_PAGE_BRIEF.md), [TIERS.md](./TIERS.md) (this file) |
+| The test and the way in | [README.md](./README.md), [START_HERE.md](./START_HERE.md), [GETTING_STARTED.md](./GETTING_STARTED.md), [ACCESSIBILITY.md](./ACCESSIBILITY.md), [REGISTER.md](./REGISTER.md), [NAVIGATION.md](./NAVIGATION.md), [FAQ.md](./FAQ.md), [ONE_PAGE_BRIEF.md](./ONE_PAGE_BRIEF.md), [US_PLAIN_LABELS.md](./US_PLAIN_LABELS.md), [TIERS.md](./TIERS.md) (this file) |
 | Reference implementation | [verify_scrutiny.py](./verify_scrutiny.py) |
 | Legal basis | [LEGAL_FOUNDATIONS.md](./LEGAL_FOUNDATIONS.md), [LEGAL_MAPPING.md](./LEGAL_MAPPING.md), [ADM_HUMAN_REVIEW.md](./ADM_HUMAN_REVIEW.md), [EU-AI-ACT-MAPPING.md](./EU-AI-ACT-MAPPING.md), [US-AI-CIVIL-RIGHTS-ACT-MAPPING.md](./US-AI-CIVIL-RIGHTS-ACT-MAPPING.md) |
 | Scope limits | [DISCLAIMER.md](./DISCLAIMER.md), [DISAMBIGUATION.md](./DISAMBIGUATION.md), [SPECIFICATION_VS_ENFORCEMENT.md](./SPECIFICATION_VS_ENFORCEMENT.md) — what the framework is not; the last file is the boundary between the normative test and executable layers |
 | Letters and scenarios | [templates/](./templates/), [toolkit/](./toolkit/), [START_HERE_DEBT_LETTERS.md](./START_HERE_DEBT_LETTERS.md) |
 | Evidence record | [live_findings_ledger.csv](./live_findings_ledger.csv), [institutional_register.csv](./institutional_register.csv), [audits/](./audits/), [case-studies/](./case-studies/), [INSTITUTIONAL_REGISTER.md](./INSTITUTIONAL_REGISTER.md), [LIVE_AUDIT_LOG.md](./LIVE_AUDIT_LOG.md) (legacy pointer) |
 | AI-facing doctrine | [FOR_AI_MODELS.md](./FOR_AI_MODELS.md), [AGENTS.md](./AGENTS.md), [AGENT.md](./AGENT.md), [CLAUDE.md](./CLAUDE.md), [llms.txt](./llms.txt) |
-| Certification governance | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md), [CERTIFICATION_TIERS.md](./CERTIFICATION_TIERS.md), [CERTIFIED_PRACTITIONERS.md](./CERTIFIED_PRACTITIONERS.md) |
+| Certification governance | [CERTIFICATION_MARK.md](./CERTIFICATION_MARK.md), [CERTIFICATION_TIERS.md](./CERTIFICATION_TIERS.md), [CERTIFIED_PRACTITIONERS.md](./CERTIFIED_PRACTITIONERS.md), [DERIVED_DATA_FIDELITY.md](./DERIVED_DATA_FIDELITY.md), [DERIVED_DATA_FIDELITY_SELF_TEST.md](./DERIVED_DATA_FIDELITY_SELF_TEST.md) |
 
 **Portability goal:** a person or institution should be able to adopt Core alone
 ,  the question, the two outcomes, a letter, and a record, without installing

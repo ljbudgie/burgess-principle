@@ -158,7 +158,7 @@ Yours sincerely,
 For each escalation, attach:
 - Your original letter
 - The institution's response (or evidence of non-response)
-- A brief statement of the Burgess Principle binary question and the finding: SOVEREIGN, NULL, or AMBIGUOUS
+- A brief statement of the Burgess Principle binary question and the finding: SOVEREIGN or NULL
 
 ---
 
@@ -170,7 +170,7 @@ When you have a response — or a documented non-response — record it using th
 **Decision audited:** [Description of the specific clinical decision]
 **Date of audit letter:** [Date]
 **Response received:** YES / NO / No response by [deadline date]
-**Binary finding:** SOVEREIGN / NULL / AMBIGUOUS
+**Binary finding:** SOVEREIGN / NULL
 **Evidence:** [Brief description — e.g. "Named reviewer provided: Dr [Name], Clinical Lead" / "Response confirmed no individual review took place" / "No substantive response received within statutory timeframe"]
 **Next step:** [Resolved / ICO complaint / PHSO referral / Regulatory escalation]
 

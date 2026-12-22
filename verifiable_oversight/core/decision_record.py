@@ -91,6 +91,12 @@ class DecisionRecord:
     public_key: Optional[str] = None
     signed_at: Optional[str] = None
     notes: Optional[str] = None
+    # The verdict string exactly as stored on disk when it was the older
+    # "AMBIGUOUS" label. Kept only so the stored fingerprint still verifies;
+    # the verdict exposed by this record is NULL.
+    stored_verdict_label: Optional[str] = field(
+        default=None, repr=False, compare=False
+    )
 
     # ------------------------------------------------------------------
     # Factory
@@ -158,12 +164,24 @@ class DecisionRecord:
             authority_to_differ=bt.get("authority_to_differ"),
             context=bt.get("context"),
         )
+        stored_verdict = data["verdict"]
+        legacy_ambiguous = (
+            isinstance(stored_verdict, str)
+            and stored_verdict.strip().upper() == "AMBIGUOUS"
+        )
         result = BinaryTestResult(
-            verdict=Verdict(data["verdict"]),
+            verdict=Verdict(stored_verdict),
             score=data["score"],
             elements_present=dict(data.get("elements_present") or {}),
             missing_elements=list(data.get("missing_elements") or []),
             reasoning=data.get("reasoning", ""),
+            unresolved=legacy_ambiguous,
+            working_note=(
+                "Loaded from an older record stored as AMBIGUOUS. AMBIGUOUS is "
+                "a working note only; classed as NULL until determined otherwise."
+                if legacy_ambiguous
+                else None
+            ),
         )
         record = cls(
             subject=data["subject"],
@@ -180,6 +198,7 @@ class DecisionRecord:
             public_key=data.get("public_key"),
             signed_at=data.get("signed_at"),
             notes=data.get("notes"),
+            stored_verdict_label=stored_verdict if legacy_ambiguous else None,
         )
         # Restore the original assessment timestamp rather than "now".
         if data.get("assessment_date"):
@@ -203,7 +222,11 @@ class DecisionRecord:
             "decision_date": self.decision_date,
             "assessment_date": self.assessment_date,
             "assessor": self.assessor,
-            "verdict": self.result.verdict.value,
+            "verdict": (
+                self.stored_verdict_label
+                if self.stored_verdict_label is not None
+                else self.result.verdict.value
+            ),
             "score": self.result.score,
             "elements_present": self.result.elements_present,
             "missing_elements": self.result.missing_elements,

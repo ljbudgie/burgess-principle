@@ -61,7 +61,7 @@ If `iris-mcp` is not on your path, use the full path to the Python in your envir
 | Tool | What it does |
 |---|---|
 | `human_checkpoint` | Call before acting. Returns PROCEED, or STOP when a named human must decide first, with what that person must confirm. |
-| `assess_decision` | Classifies a decision as SOVEREIGN, NULL or AMBIGUOUS from the reviewer's name, role, whether they reviewed the specific facts, and when. |
+| `assess_decision` | Classifies a decision as SOVEREIGN or NULL from the reviewer's name, role, whether they reviewed the specific facts, and when. |
 | `classify_correspondence` | Detects delay loops in a thread: insufficiency, circular referral, precondition stacking, template dismissal, identity loops, channel redirects. |
 | `verify_reasoning_hash` | Checks that recorded reasoning still matches its SHA-256 hash. |
 | `lookup_organisation` | Returns an organisation's finding and score from the institutional register. |

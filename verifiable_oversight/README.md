@@ -15,7 +15,7 @@ It answers one question:
 
 > "Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"
 
-The answer is `SOVEREIGN`, `NULL`, or `AMBIGUOUS`. Every assessment produces a sealed `DecisionRecord` with a SHA-256 fingerprint — a tamper-evident record of the finding that can be transmitted, stored, and independently verified.
+The answer is `SOVEREIGN` or `NULL`. An element whose status is not yet known is an unresolved working note, classed as `NULL` until determined otherwise. Every assessment produces a sealed `DecisionRecord` with a SHA-256 fingerprint — a tamper-evident record of the finding that can be transmitted, stored, and independently verified.
 
 ---
 
@@ -77,7 +77,7 @@ All five must be present for `SOVEREIGN`. Any single absent element yields `NULL
 verifiable-oversight/
 ├── __init__.py              # Top-level package — import BinaryTest, DecisionRecord, Verifier here
 ├── core/
-│   ├── binary_test.py       # Five-element engine → SOVEREIGN / NULL / AMBIGUOUS
+│   ├── binary_test.py       # Five-element engine → SOVEREIGN / NULL
 │   ├── decision_record.py   # Sealed record with SHA-256 fingerprint + signature
 │   ├── signing.py           # Ed25519 RecordSigner + verify_record_signature (Phase 2)
 │   ├── storage.py           # Append-only, hash-chained RecordStore (Phase 3)
@@ -100,7 +100,7 @@ verifiable-oversight/
 ├── examples/
 │   ├── example_sovereign.py # LGO Rebecca Hunt — SOVEREIGN process, wrong law
 │   ├── example_null.py      # EASS Rachel.D — NULL, circular referral
-│   ├── example_ambiguous.py # Trading 212 — AMBIGUOUS pending answer
+│   ├── example_ambiguous.py # Trading 212, unresolved NULL pending answer
 │   ├── example_signed.py    # Signed NULL record — Ed25519 non-repudiation
 │   ├── example_storage.py   # Append-only oversight ledger — persist & verify (Phase 3)
 │   ├── example_email.py     # Email domain — inbound/outbound assessment (Phase 4A)
@@ -141,7 +141,7 @@ only. The signed example additionally requires PyNaCl (`pip install PyNaCl`).
 |---|---|
 | `SOVEREIGN` | All five elements present. Named human applied their mind to specific facts before the decision. |
 | `NULL` | One or more elements absent. No evidence of meaningful human review meeting the Burgess standard. |
-| `AMBIGUOUS` | Element status unknown — institution has not yet answered the direct question. Temporary state only. |
+| `NULL` (unresolved) | Element status unknown, institution has not yet answered the direct question. A working note, classed as NULL until determined otherwise. |
 
 `NULL` ≠ illegal in all cases, but it is the prerequisite question before any legal challenge. A `NULL` process is a defective process. Under *Ahmed [2010] UKSC 5* and *Majera [2021] UKSC 46*, an unlawful institutional act cannot found enforceable rights against an individual regardless of what label is applied to it.
 
@@ -252,7 +252,7 @@ record = DecisionRecord.create(
 entry = store.append(record)        # returns the LedgerEntry (record + chain metadata)
 store.get(record.fingerprint)       # retrieve by fingerprint
 store.find(verdict=Verdict.NULL)    # filter by verdict / institution / domain
-store.counts_by_verdict()           # {'SOVEREIGN': …, 'NULL': …, 'AMBIGUOUS': …}
+store.counts_by_verdict()           # {'SOVEREIGN': …, 'NULL': …}
 store.verify_chain()                # True — the whole ledger is intact
 
 # Re-opening a file-backed ledger loads it and re-verifies the chain automatically.
@@ -293,7 +293,7 @@ python verifiable_oversight/examples/example_storage.py
 - **Record storage** ✅ *(Phase 3)* — append-only, hash-chained JSON-L ledger; records keyed by fingerprint; chain verified on load and on demand
 - **Email domain** ✅ *(Phase 4A)* — sovereign email-only application; each outbound communication creates a record; each institutional response is assessed on receipt against the binary test and the non-negotiable accessibility requirements (no portal redirect, no telephone, no CAPTCHA, no app-only verification, named individual for every significant response, RA confirmed and recorded before the first substantive exchange)
 - **Institution registry + deadline engine** ✅ *(Phase 4B)* — case-insensitive, alias-aware `InstitutionRegistry`; `DeadlineEngine` with statutory response profiles (FCA DISP 8 weeks, DSAR one month, and more) classifying a window as PENDING / DUE_TODAY / BREACHED
-- **Iris integration** ✅ *(Phase 4C)* — `ConversationAssessor` creates and verifies records on a user's behalf mid-conversation: AMBIGUOUS while gathering, targeted follow-up questions for each missing element, and a definitive SOVEREIGN/NULL appended to the ledger on finalisation
+- **Iris integration** ✅ *(Phase 4C)* — `ConversationAssessor` creates and verifies records on a user's behalf mid-conversation: NULL with an unresolved working note while gathering, targeted follow-up questions for each missing element, and a definitive SOVEREIGN/NULL appended to the ledger on finalisation
 - **Banking domain** ✅ *(Phase 4D)* — FCA DISP deadlines; solely-automated credit decision assessment (UK GDPR Art 22 / DUAA 2025 s.80)
 - **Medical domain** ✅ *(Phase 4D)* — clinical decision support; consent; Mental Capacity Act 2005 (capacity assessment + best-interests determination)
 - **Capacity domain** ✅ *(Phase 5)* — `CapacityAssessment` applies the binary test to Mental Capacity Act 2005 decisions: presumption of capacity (s.1(2)), decision- and time-specific two-stage test (s.2 diagnostic + s.3 functional), best interests by a named decision-maker (s.4), least restrictive option (s.1(5)), and NULL detection for clinical AI used without named clinician review (DUAA 2025 s.80 / UK GDPR Art.22)

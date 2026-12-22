@@ -17,7 +17,7 @@
     "context": "<optional free-text context>"
   },
 
-  "verdict": "<SOVEREIGN | NULL | AMBIGUOUS>",
+  "verdict": "<SOVEREIGN | NULL>",
   "score": "<integer 0–5>",
   "elements_present": {
     "named_person": "<true | false>",

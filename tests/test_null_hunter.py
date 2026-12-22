@@ -5,9 +5,11 @@ from __future__ import annotations
 from iris.null_hunter import DISCLAIMER, scan
 
 
-def test_ambiguous_process_language():
+def test_process_language_is_unresolved_null():
     result = scan("Thank you. Our systems are subject to human oversight.")
-    assert result.classification == "AMBIGUOUS"
+    assert result.classification == "NULL"
+    assert result.unresolved is True
+    assert result.working_note
     assert result.matched.get("ambiguous")
 
 
@@ -31,10 +33,11 @@ def test_sovereign_named_personal_review():
     assert result.matched.get("sovereign")
 
 
-def test_named_but_weaselled_is_ambiguous():
+def test_named_but_weaselled_is_unresolved_null():
     # A named person co-present with process language is NOT confirmation.
     result = scan("Sarah Chen personally reviewed your case in line with our policy.")
-    assert result.classification == "AMBIGUOUS"
+    assert result.classification == "NULL"
+    assert result.unresolved is True
 
 
 def test_insufficient_when_no_signal():
@@ -93,9 +96,10 @@ def test_thread_loop_standard_form_line():
     assert "Basis:" in line and "Would change it:" in line
 
 
-def test_thread_below_threshold_stays_ambiguous():
+def test_thread_below_threshold_is_unresolved_null():
     result = scan_thread(_BOILERPLATE[:3])
-    assert result.classification == "AMBIGUOUS"
+    assert result.classification == "NULL"
+    assert result.unresolved is True
     assert result.confidence == "PROVISIONAL"
 
 
@@ -104,7 +108,9 @@ def test_named_human_prevents_thread_null():
         "Your case was reviewed by Sarah Chen, who personally considered the facts."
     ]
     result = scan_thread(replies)
-    assert result.classification == "AMBIGUOUS"
+    # Classed NULL, but flagged unresolved rather than a settled loop finding.
+    assert result.classification == "NULL"
+    assert result.unresolved is True
     assert result.named_human_seen is True
 
 
@@ -114,9 +120,9 @@ def test_per_message_results_not_overridden():
     # The thread-level PROVISIONAL NULL never silently rewrites the
     # per-message classifications.
     for msg in result.per_message:
-        assert msg.classification in {"NULL", "AMBIGUOUS", "SOVEREIGN", "INSUFFICIENT"}
+        assert msg.classification in {"NULL", "SOVEREIGN", "INSUFFICIENT"}
         assert msg.requires_human_confirmation is True
-    assert any(m.classification == "AMBIGUOUS" for m in result.per_message)
+    assert any(m.unresolved for m in result.per_message)
 
 
 def test_near_duplicate_replies_count_as_boilerplate():
@@ -145,4 +151,5 @@ def test_lowercase_team_phrase_is_not_a_named_reviewer():
     # named-reviewer (SOVEREIGN) pattern via case-insensitive name matching.
     result = scan("Your case has been reviewed by the relevant team.")
     assert not result.matched.get("sovereign")
-    assert result.classification == "AMBIGUOUS"
+    assert result.classification == "NULL"
+    assert result.unresolved is True

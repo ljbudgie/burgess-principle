@@ -65,7 +65,7 @@ The Burgess Principle is the **core standard**. The surrounding repositories imp
 - **Role:** Canonical source for the Burgess Principle standard.
 - **Defines:**
   - the binary test ("Was the individual considered as an individual human being, or were they processed as a unit within a system?"),
-  - the SOVEREIGN / NULL / AMBIGUOUS resolution model,
+  - the SOVEREIGN / NULL resolution model,
   - statutory integration with UK GDPR Article 22, Equality Act 2010 ss. 20 and 29, contract law, FOIA 2000, and consumer protection law,
   - templates, schemas, and the Iris reference implementation,
   - the licensing tiers governed by the certification mark UK00004343685.

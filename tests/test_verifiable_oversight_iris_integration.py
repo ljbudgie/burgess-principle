@@ -47,14 +47,15 @@ def test_follow_up_questions_for_partial():
     assert len(questions) == 4
 
 
-def test_mid_conversation_is_ambiguous_not_null():
+def test_mid_conversation_is_unresolved_null():
     assessor = ConversationAssessor()
     step = assessor.assess(
         subject="EASS response",
         institution="EASS",
         binary_test=BinaryTest(context="Signed 'Rachel.D'."),
     )
-    assert step.verdict is Verdict.AMBIGUOUS
+    assert step.verdict is Verdict.NULL
+    assert step.record.result.unresolved is True
     assert step.complete is False
     assert step.finalised is False
     assert len(step.missing_elements) == 5
@@ -144,7 +145,7 @@ def test_assessment_to_dict_and_str():
     step = assessor.assess(subject="S", institution="I",
                            binary_test=BinaryTest(context="x"))
     d = step.to_dict()
-    assert d["verdict"] == "AMBIGUOUS"
+    assert d["verdict"] == "NULL"
     assert "record" in d and "report" in d
     assert "in progress" in str(step)
 

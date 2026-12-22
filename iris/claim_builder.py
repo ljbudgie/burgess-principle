@@ -97,8 +97,8 @@ def _score_row(query: str, words: set[str], row: Mapping[str, str]) -> tuple[int
     return len(words & set().union(*(_tokens(phrase) for phrase in phrases))) + 3 * len(matched), matched
 
 
-def classify_institutional_reply(reply_text: str) -> str | None:
-    """Classify an institutional reply into SOVEREIGN, NULL, or AMBIGUOUS when clear."""
+def _reply_signals(reply_text: str) -> str | None:
+    """Internal: SOVEREIGN, NULL, UNRESOLVED (vague process language) or None."""
     if not isinstance(reply_text, str) or not reply_text.strip():
         return None
     normalized = " ".join(reply_text.lower().split())
@@ -118,8 +118,29 @@ def classify_institutional_reply(reply_text: str) -> str | None:
     ):
         return "SOVEREIGN"
     if any(pattern in normalized for pattern in _AMBIGUOUS_REPLY_PATTERNS):
-        return "AMBIGUOUS"
+        return "UNRESOLVED"
     return None
+
+
+def classify_institutional_reply(reply_text: str) -> str | None:
+    """Classify an institutional reply as SOVEREIGN or NULL when clear.
+
+    A reply that uses vague process language without confirming a named
+    reviewer is an unresolved working note and is classed as NULL until
+    determined otherwise. Use :func:`reply_is_unresolved` to tell that case
+    apart from a reply that admits no review.
+    """
+    signal = _reply_signals(reply_text)
+    return "NULL" if signal == "UNRESOLVED" else signal
+
+
+def reply_is_unresolved(reply_text: str) -> bool:
+    """True if the reply is vague process language: an unresolved working note.
+
+    Used to route to the weasel-word follow-up. The classification itself is
+    NULL; this flag only says the exchange is not yet determined.
+    """
+    return _reply_signals(reply_text) == "UNRESOLVED"
 
 _ONCHAIN_CLAIMS = _module()
 
@@ -142,7 +163,7 @@ def _scenario_rows() -> tuple[dict[str, str], ...]:
 def classify_scenario(user_query: str) -> dict[str, Any]:
     """Classify a user query against the parsed common-scenarios fast-match table."""
     reply_classification = classify_institutional_reply(user_query)
-    if reply_classification == "AMBIGUOUS":
+    if reply_classification == "NULL" and reply_is_unresolved(user_query):
         return {
             "situation": "Institution replied with vague process language",
             "template": "FOLLOW_UP_WEASEL_RESPONSE.md",
@@ -436,4 +457,4 @@ def auto_generate_claim(
         result["generated_private_key_hex"] = claim["generated_private_key_hex"]
     return result
 
-__all__ = ["auto_generate_claim", "build_mirror_reflection", "classify_institutional_reply", "classify_scenario", "encrypt_to_vault", "fill_placeholders", "generate_commitment", "load_template", "queue_onchain_fingerprint", "signature_mode_label"]
+__all__ = ["auto_generate_claim", "build_mirror_reflection", "classify_institutional_reply", "classify_scenario", "reply_is_unresolved", "encrypt_to_vault", "fill_placeholders", "generate_commitment", "load_template", "queue_onchain_fingerprint", "signature_mode_label"]

@@ -6,8 +6,12 @@ The Burgess Binary Test answers one question:
      of a specific person's case before institutional power was exercised?"
 
 All five elements must be present for a SOVEREIGN verdict.
-Any missing element yields NULL (or AMBIGUOUS if the information
-is unavailable to the assessor rather than absent in practice).
+Any missing element yields NULL. The test is strictly binary: SOVEREIGN or
+NULL. Where the information is unavailable to the assessor rather than
+confirmed absent, the result is still NULL, with ``unresolved`` set to True
+and a ``working_note`` recording that it is not yet determined. AMBIGUOUS is
+that working note only, never a third verdict, and is classed as NULL until
+determined otherwise.
 """
 
 from __future__ import annotations
@@ -19,9 +23,24 @@ from typing import Optional
 
 
 class Verdict(str, Enum):
+    """The two outcomes of the Burgess Principle test: SOVEREIGN or NULL."""
+
     SOVEREIGN = "SOVEREIGN"
     NULL = "NULL"
-    AMBIGUOUS = "AMBIGUOUS"
+
+    @classmethod
+    def _missing_(cls, value: object) -> "Verdict | None":
+        # Backwards tolerance: an older record or input that says AMBIGUOUS
+        # is read as NULL, because AMBIGUOUS is a working note only.
+        if isinstance(value, str) and value.strip().upper() == "AMBIGUOUS":
+            return cls.NULL
+        return None
+
+
+UNRESOLVED_WORKING_NOTE = (
+    "AMBIGUOUS is a working note only: the missing elements are not yet "
+    "determined. Classed as NULL until determined otherwise."
+)
 
 
 @dataclass
@@ -96,21 +115,24 @@ class BinaryTest:
         Parameters
         ----------
         ambiguous_if_missing:
-            If True, a NULL result caused by missing information
-            (rather than confirmed absence) returns AMBIGUOUS instead.
-            Use this when the assessor cannot determine whether an
-            element was present — e.g. the institution has not yet
-            responded to a direct question about named review.
+            Kept for backwards compatibility. If True, a NULL result caused
+            by missing information (rather than confirmed absence) is still
+            NULL, but is marked ``unresolved=True`` with a ``working_note``.
+            Use this when the assessor cannot determine whether an element
+            was present, e.g. the institution has not yet responded to a
+            direct question about named review.
         """
         present = self.elements_present
         missing = [k for k, v in present.items() if not v]
 
+        unresolved = False
         if not missing:
             verdict = Verdict.SOVEREIGN
             reasoning = self._sovereign_reasoning()
         elif ambiguous_if_missing:
-            verdict = Verdict.AMBIGUOUS
-            reasoning = self._ambiguous_reasoning(missing)
+            verdict = Verdict.NULL
+            unresolved = True
+            reasoning = self._unresolved_reasoning(missing)
         else:
             verdict = Verdict.NULL
             reasoning = self._null_reasoning(missing)
@@ -121,6 +143,8 @@ class BinaryTest:
             elements_present=present,
             missing_elements=missing,
             reasoning=reasoning,
+            unresolved=unresolved,
+            working_note=UNRESOLVED_WORKING_NOTE if unresolved else None,
         )
 
     def _sovereign_reasoning(self) -> str:
@@ -156,7 +180,7 @@ class BinaryTest:
             lines.append(f"Context: {self.context}")
         return "\n".join(lines)
 
-    def _ambiguous_reasoning(self, missing: list[str]) -> str:
+    def _unresolved_reasoning(self, missing: list[str]) -> str:
         readable = {
             "named_person": "Named person",
             "role_and_authority": "Role and authority",
@@ -165,7 +189,7 @@ class BinaryTest:
             "authority_to_differ": "Authority to differ",
         }
         lines = [
-            "AMBIGUOUS — information is unavailable to confirm these elements:",
+            "NULL (unresolved working note): information is unavailable to confirm these elements:",
         ]
         for m in missing:
             lines.append(f"  ? {readable[m]}")
@@ -189,6 +213,8 @@ class BinaryTestResult:
     elements_present: dict[str, bool]
     missing_elements: list[str]
     reasoning: str
+    unresolved: bool = False
+    working_note: Optional[str] = None
 
     def __str__(self) -> str:
         return f"[{self.verdict.value}] {self.score}/5 elements — {self.reasoning.splitlines()[0]}"

@@ -1,5 +1,5 @@
 """
-Example: AMBIGUOUS decision record
+Example: unresolved decision record (NULL working note)
 
 Scenario: Trading 212 account withdrawal cap applied. Eight agents have
 responded across three days. Ivan B (Onboarding & Authentication Team Lead)
@@ -7,15 +7,16 @@ has been named, but the one question that matters — 'Was the EA 2010
 Schedule 2 assessment for my specific account completed before the cap was
 applied?' — remains unanswered across all eight agents.
 
-This is AMBIGUOUS, not NULL:
+This is NULL with an unresolved working note:
 - A named person exists (Ivan B)
 - Their role exists (Team Lead, Onboarding & Authentication)
 - Whether they considered the specific facts is UNKNOWN (not confirmed absent)
 - Pre-decision timing is UNKNOWN
 - Authority to differ is UNKNOWN
 
-The distinction matters legally. AMBIGUOUS = a follow-up question is required.
-NULL = the institution has confirmed (by silence or denial) that no review occurred.
+The test is strictly binary: SOVEREIGN or NULL. The unresolved working note
+(AMBIGUOUS in older wording) means a follow-up question is required. It is
+classed as NULL until determined otherwise.
 """
 
 import sys
@@ -51,7 +52,7 @@ def main() -> None:
         ),
         decision_date="2026-06-25",
         assessor="Lewis James Burgess",
-        ambiguous_if_missing=True,  # AMBIGUOUS because info is unavailable, not confirmed absent
+        ambiguous_if_missing=True,  # unresolved: info unavailable, not confirmed absent
         notes=(
             "Accruing interest notice served. s.94(11) DPA 2018 reserved. "
             "Zendesk ticket: WN32KP-G2EXP. Platform: trading2129704.zendesk.com. "

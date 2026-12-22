@@ -548,6 +548,8 @@ If you're dealing with debt letters or enforcement, use **[START_HERE_DEBT_LETTE
 
 If you are deaf, hard of hearing, blind, neurodivergent, chronically ill, or have any other access need, **[ACCESSIBILITY.md](./ACCESSIBILITY.md)** is a plain-language route in — including your right to reasonable adjustments under EA 2010 ss.20/21, and the anticipatory duty that runs before you even have to ask.
 
+To set out those adjustments once so an assistant states them up front, use the **[Anticipatory Duty Blueprint](./templates/ANTICIPATORY_DUTY_BLUEPRINT.md)**.
+
 If you are deaf or hard of hearing and want to build your own OpenHear hearing device — and understand your rights when an institution refuses to accommodate it — Iris now covers both: **[docs/applications/openhear-iris-integration.md](./docs/applications/openhear-iris-integration.md)**.
 
 -----

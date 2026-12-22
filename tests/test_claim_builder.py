@@ -98,7 +98,7 @@ def test_classify_scenario_reads_fast_match_table():
     [
         (
             "Our automated system incorporates human oversight and your matter was reviewed in line with policy.",
-            "AMBIGUOUS",
+            "NULL",
         ),
         (
             "No individual human review took place because the case was handled automatically.",
@@ -136,7 +136,7 @@ def test_classify_scenario_routes_weasel_word_follow_up():
     )
 
     assert scenario["template"] == "FOLLOW_UP_WEASEL_RESPONSE.md"
-    assert scenario["reply_classification"] == "AMBIGUOUS"
+    assert scenario["reply_classification"] == "NULL"
     assert scenario["score"] > 0
 
 
@@ -146,7 +146,7 @@ def test_classify_scenario_prioritizes_weasel_follow_up_over_domain_keywords():
     )
 
     assert scenario["template"] == "FOLLOW_UP_WEASEL_RESPONSE.md"
-    assert scenario["reply_classification"] == "AMBIGUOUS"
+    assert scenario["reply_classification"] == "NULL"
 
 
 def test_classify_scenario_falls_back_to_human_review_when_no_rows_match():

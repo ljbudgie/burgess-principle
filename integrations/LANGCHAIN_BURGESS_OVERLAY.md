@@ -15,7 +15,7 @@ This integration adds:
 1. **Burgess classification layer** — Tag each decision as SOVEREIGN (yes, reviewed), NULL (no, automated), or AMBIGUOUS (unclear)
 2. **Audit trail** — Transparent log of who reviewed what, when, and why
 3. **Escalation checkpoint** — NULL decisions trigger human review before execution
-4. **Transparency report** — Public dashboard showing SOVEREIGN % and NULL/AMBIGUOUS trends
+4. **Transparency report** — Public dashboard showing SOVEREIGN % and NULL trends
 
 ---
 

@@ -136,6 +136,8 @@ Everything else in the repository, grouped. Nothing here is required reading.
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | How to submit a change. |
 | [CONTRIBUTING_AI_DOCS.md](./CONTRIBUTING_AI_DOCS.md) | Extra rules for editing AI-facing documents. |
 | [CRYPTOGRAPHIC_IDENTITY.md](./CRYPTOGRAPHIC_IDENTITY.md) | Cryptographic identity for named human accountability. |
+| [DERIVED_DATA_FIDELITY.md](./DERIVED_DATA_FIDELITY.md) | Module on whether records derived from a person's messages keep what they stated. |
+| [DERIVED_DATA_FIDELITY_SELF_TEST.md](./DERIVED_DATA_FIDELITY_SELF_TEST.md) | Free five-point self-test for organisations' intake systems. |
 | [DISAMBIGUATION.md](./DISAMBIGUATION.md) | Why this is not pseudo-legal debt advice. |
 | [DISCLAIMER.md](./DISCLAIMER.md) | What this framework is and is not. |
 | [DISPUTE_CHALLENGE_LAYER.md](./DISPUTE_CHALLENGE_LAYER.md) | Structured route for challenging a finding. |

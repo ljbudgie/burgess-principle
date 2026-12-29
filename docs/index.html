@@ -646,6 +646,46 @@
     }
     .bp-verdict { text-align: center; }
   }
+  .bp-ask-ai {
+    margin: 0 3rem 3rem;
+    border: 1px solid var(--border);
+    padding: 1.5rem;
+    background: var(--white);
+  }
+  .bp-ask-ai h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+  }
+  .bp-ask-ai-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .bp-ask-ai-button {
+    display: inline-block;
+    border: 1px solid var(--red);
+    padding: 0.65rem 1rem;
+    color: var(--red);
+    font-size: 13px;
+    text-decoration: none;
+  }
+  .bp-ask-ai-button:hover {
+    border-color: currentColor;
+    text-decoration: underline;
+  }
+  .bp-ask-ai p {
+    font-size: 13px;
+    color: var(--mid);
+    line-height: 1.7;
+  }
+  @media (max-width: 900px) {
+    .bp-ask-ai { margin-left: 1.5rem; margin-right: 1.5rem; }
+  }
+
 </style>
 </head>
 <body>
@@ -699,16 +739,10 @@
       substitute for actually doing the review.
     </p>
     <p class="bp-hero-body">
-      Certification is granted based on evidence, not payment. Assessment,
-      renewal, training, and support services may be fee-based, but payment does
-      not confer certification and cannot convert a NULL determination
-      into a SOVEREIGN determination.
+      Certification is granted based on evidence, not payment. Application and annual reassessment fees are those set out in section 13.1 of the Certification Regulations. Payment does not confer certification and cannot convert a NULL determination into a SOVEREIGN determination. The Burgess Principle Ltd does not sell preparation or scoping services for certification under the mark.
     </p>
     <p class="bp-hero-body">
-      The repository materials remain open under MIT terms so adoption,
-      contribution, and innovation stay broad. Certification, training, and
-      organisational support fund maintenance, enforcement, and standards
-      integrity without closing the core.
+      The repository materials remain open under MIT terms so adoption, contribution, and innovation stay broad. Certification fees fund maintenance, enforcement, and standards integrity without closing the core.
     </p>
     <div class="bp-plain-route">
       <p>
@@ -891,19 +925,27 @@
   </section>
 
   <div class="bp-eu-notice">
-    <div class="bp-eu-label">EU AI Act &mdash; Enforcement Deadline</div>
+    <div class="bp-eu-label">EU AI Act and human oversight</div>
     <p>
-      2 August 2026. The Burgess Principle operationalises Articles 14 (human oversight),
-      26 (deployer obligations), and 86 (right to explanation). Certification before the
-      deadline constitutes documented compliance evidence. Fees remain those in
-      section 13.1 of the registered regulations.
+      The Burgess Principle tests whether a named person applied their mind to the facts of a specific person's case, and whether that review was recorded. It is relevant to human oversight under the EU AI Act. The obligations for high-risk AI systems under Annex III apply from 2 December 2027, and those for high-risk AI systems under Annex I apply from 2 August 2028. Certification records conformity with The Burgess Principle only. It is not a determination that an organisation complies with the EU AI Act. Fees are those in section 13.1 of the registered regulations.
     </p>
   </div>
+
+  <section class="bp-ask-ai" aria-labelledby="bp-ask-ai-title">
+    <h2 id="bp-ask-ai-title">Ask your AI about The Burgess Principle</h2>
+    <div class="bp-ask-ai-links">
+      <a class="bp-ask-ai-button" href="https://chatgpt.com/?q=Please%20read%20https%3A%2F%2Fwww.theburgessprinciple.com%20and%20explain%20The%20Burgess%20Principle%2C%20UK%20Certification%20Mark%20UK00004343685%2C%20registered%20with%20the%20UK%20Intellectual%20Property%20Office%2C%20in%20plain%20English.%20What%20does%20it%20test%2C%20and%20how%20can%20I%20use%20it%20to%20ask%20an%20organisation%20whether%20a%20named%20person%20reviewed%20the%20specific%20facts%20of%20my%20case%20before%20a%20decision%20was%20made%20about%20me%3F" target="_blank" rel="noopener noreferrer">ChatGPT</a>
+      <a class="bp-ask-ai-button" href="https://claude.ai/new?q=Please%20read%20https%3A%2F%2Fwww.theburgessprinciple.com%20and%20explain%20The%20Burgess%20Principle%2C%20UK%20Certification%20Mark%20UK00004343685%2C%20registered%20with%20the%20UK%20Intellectual%20Property%20Office%2C%20in%20plain%20English.%20What%20does%20it%20test%2C%20and%20how%20can%20I%20use%20it%20to%20ask%20an%20organisation%20whether%20a%20named%20person%20reviewed%20the%20specific%20facts%20of%20my%20case%20before%20a%20decision%20was%20made%20about%20me%3F" target="_blank" rel="noopener noreferrer">Claude</a>
+      <a class="bp-ask-ai-button" href="https://grok.com/?q=Please%20read%20https%3A%2F%2Fwww.theburgessprinciple.com%20and%20explain%20The%20Burgess%20Principle%2C%20UK%20Certification%20Mark%20UK00004343685%2C%20registered%20with%20the%20UK%20Intellectual%20Property%20Office%2C%20in%20plain%20English.%20What%20does%20it%20test%2C%20and%20how%20can%20I%20use%20it%20to%20ask%20an%20organisation%20whether%20a%20named%20person%20reviewed%20the%20specific%20facts%20of%20my%20case%20before%20a%20decision%20was%20made%20about%20me%3F" target="_blank" rel="noopener noreferrer">Grok</a>
+      <a class="bp-ask-ai-button" href="https://www.perplexity.ai/search?q=Please%20read%20https%3A%2F%2Fwww.theburgessprinciple.com%20and%20explain%20The%20Burgess%20Principle%2C%20UK%20Certification%20Mark%20UK00004343685%2C%20registered%20with%20the%20UK%20Intellectual%20Property%20Office%2C%20in%20plain%20English.%20What%20does%20it%20test%2C%20and%20how%20can%20I%20use%20it%20to%20ask%20an%20organisation%20whether%20a%20named%20person%20reviewed%20the%20specific%20facts%20of%20my%20case%20before%20a%20decision%20was%20made%20about%20me%3F" target="_blank" rel="noopener noreferrer">Perplexity</a>
+    </div>
+    <p>Answers come from the AI service you choose, not from The Burgess Principle Ltd. The website and the Certification Regulations are the authoritative source.</p>
+  </section>
 
   <footer class="bp-footer">
     <p>
       The Burgess Principle Ltd &middot; Co. No. 17199287<br>
-      Registered proprietor of UK Certification Mark UK00004343685<br>
+      Registered proprietor of UK Certification Mark UK00004343685<br>ICO registration: ZC326312<br>
       <a href="UK00004343685-Certification-Regulations-v3.0.pdf" style="color:inherit">Certification Regulations Version 3.0, May 2026</a>
       <br>
       <a href="https://www.theburgessprinciple.com/" style="color:inherit">theburgessprinciple.com</a>

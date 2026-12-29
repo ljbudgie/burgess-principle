@@ -11,7 +11,14 @@
 <meta property="og:url" content="https://certify.theburgessprinciple.com/apply/">
 <meta property="og:title" content="Apply for certification: The Burgess Principle">
 <meta property="og:description" content="Apply for Burgess Principle certification. One form, read by a named human, answered by email. Payment is not taken from this form.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://certify.theburgessprinciple.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Burgess Principle, UK Certification Mark UK00004343685">
+<meta name="twitter:image" content="https://certify.theburgessprinciple.com/og-image.png">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="twitter:title" content="Apply for certification: The Burgess Principle">
 <meta name="twitter:description" content="Apply for Burgess Principle certification. One form, read by a named human, answered by email. Payment is not taken from this form.">
 <script type="application/ld+json">
@@ -196,6 +203,41 @@
     border-bottom: 1px solid var(--red);
   }
 
+  /* Steps */
+  .bp-steps {
+    margin-top: 2rem;
+    border-left: 2px solid var(--gold);
+    padding: 0.25rem 0 0.25rem 1.25rem;
+  }
+
+  .bp-steps-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 0.75rem;
+  }
+
+  .bp-steps ol {
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .bp-steps li {
+    font-size: 15px;
+    color: var(--mid);
+    line-height: 1.7;
+  }
+
+  .bp-steps li::marker {
+    font-family: 'DM Mono', monospace;
+    color: var(--gold);
+  }
+
   /* ── FORM ── */
   .bp-form {
     margin-top: 2.5rem;
@@ -223,6 +265,13 @@
 
   .bp-required {
     color: var(--red);
+  }
+
+  .bp-hint a,
+  .bp-confirm a {
+    color: var(--red);
+    text-decoration: none;
+    border-bottom: 1px solid var(--red);
   }
 
   .bp-hint {
@@ -392,6 +441,17 @@
     <a href="https://github.com/ljbudgie/burgess-principle/blob/main/START_HERE.md">Start Here guide</a>.
   </p>
 
+  <section class="bp-steps" aria-labelledby="bp-steps-title">
+    <h2 class="bp-steps-title" id="bp-steps-title">What happens next</h2>
+    <ol>
+      <li>You complete this form. Nothing is charged at this stage, and no payment is taken on this website.</li>
+      <li>Lewis James Burgess reads your application and replies by email within 5 working days.</li>
+      <li>If a fee applies, the exact fee is confirmed in writing before assessment begins, within the registered ranges. All fees are exclusive of VAT, and VAT is charged at the applicable rate.</li>
+      <li>Once your application is accepted, any fee due is paid by Direct Debit through GoCardless, using a payment link sent to you by email.</li>
+      <li>A Qualified Assessor appointed by the Proprietor carries out the assessment. Certification is granted on evidence, not payment.</li>
+    </ol>
+  </section>
+
   <form class="bp-form" id="bp-apply-form" novalidate>
     <div class="bp-field">
       <label for="bp-name">Full name <span class="bp-required" aria-hidden="true">*</span></label>
@@ -416,12 +476,12 @@
       <label for="bp-tier">Certification tier <span class="bp-required" aria-hidden="true">*</span></label>
       <select id="bp-tier" name="Certification tier" required>
         <option value="">Select a tier</option>
-        <option data-short="Tier 1 Global Technology" value="Tier 1 — Global Technology (application £5,000–£50,000)">Tier 1 — Global Technology (application &pound;5,000–&pound;50,000)</option>
-        <option data-short="Tier 2 Corporate" value="Tier 2 — Corporate (application £500–£3,000)">Tier 2 — Corporate (application &pound;500–&pound;3,000)</option>
-        <option data-short="Tier 3 Public Sector" value="Tier 3 — Public Sector (Nil)">Tier 3 — Public Sector (Nil)</option>
-        <option data-short="Tier 4 Litigation Support" value="Tier 4 — Litigation Support (by negotiation)">Tier 4 — Litigation Support (by negotiation)</option>
-        <option data-short="Practitioner (discretionary)" value="Discretionary practitioner offer (fee confirmed in writing; not a registered tier)">Practitioner — discretionary offer (fee confirmed in writing; not a registered tier)</option>
-        <option data-short="Charity or social housing (discretionary)" value="Discretionary charity or social housing offer (nil cost; not registered Tier 3)">Registered charity or social housing — discretionary offer (nil cost; not registered Tier 3)</option>
+        <option data-short="Tier 1 Global Technology" value="Tier 1: Global Technology (application £5,000 to £50,000 plus VAT)">Tier 1: Global Technology (application &pound;5,000 to &pound;50,000 plus VAT)</option>
+        <option data-short="Tier 2 Corporate" value="Tier 2: Corporate (application £500 to £3,000 plus VAT)">Tier 2: Corporate (application &pound;500 to &pound;3,000 plus VAT)</option>
+        <option data-short="Tier 3 Public Sector" value="Tier 3: Public Sector (Nil)">Tier 3: Public Sector (Nil)</option>
+        <option data-short="Tier 4 Litigation Support" value="Tier 4: Litigation Support (by negotiation)">Tier 4: Litigation Support (by negotiation)</option>
+        <option data-short="Practitioner (discretionary)" value="Discretionary practitioner offer (fee confirmed in writing; not a registered tier)">Practitioner: discretionary offer (fee confirmed in writing; not a registered tier)</option>
+        <option data-short="Charity or social housing (discretionary)" value="Discretionary charity or social housing offer (nil cost; not registered Tier 3)">Registered charity or social housing: discretionary offer (nil cost; not registered Tier 3)</option>
       </select>
     </div>
 
@@ -455,18 +515,25 @@
 
     <p class="bp-error" id="bp-form-error" hidden role="alert"></p>
 
-    <button type="submit" class="bp-submit" id="bp-submit">Send application &rarr;</button>
+    <button type="submit" class="bp-submit" id="bp-submit">Continue by email &rarr;</button>
 
+    <p class="bp-hint" id="bp-submit-hint">
+      This button opens your email app with your application filled in, addressed
+      to lewisjames@theburgessprinciple.com. Your application is sent only when
+      you send that email. If your email app does not open, write to
+      <a href="mailto:lewisjames@theburgessprinciple.com">lewisjames@theburgessprinciple.com</a>.
+    </p>
     <p class="bp-hint">
       Payment is never taken from this form. If a fee applies, it will be
       confirmed by email before assessment begins, within the registered
-      ranges. Tier 3 Public Sector has no payment link.
+      ranges. All fees are exclusive of VAT.
     </p>
   </form>
 
   <section class="bp-confirm" id="bp-confirm" hidden tabindex="-1" aria-live="polite">
-    <span class="bp-confirm-badge">Application received</span>
-    <p>Thank you. Your application has been received. You will receive a reply by email within 5 working days.</p>
+    <span class="bp-confirm-badge" id="bp-confirm-badge">One more step</span>
+    <p id="bp-confirm-main">Your email app should now have opened with your application filled in. Please press send in your email app to submit it. Your application is not submitted until that email is sent. Once it arrives, you will receive a reply by email within 5 working days.</p>
+    <p id="bp-confirm-fallback">If your email app did not open, email your application to <a href="mailto:lewisjames@theburgessprinciple.com">lewisjames@theburgessprinciple.com</a>.</p>
     <p>No payment has been taken. If a fee applies, it will be confirmed by email before assessment begins.</p>
   </section>
 </main>
@@ -538,7 +605,7 @@
   }
 
   function subjectLine(values) {
-    return 'New Certification Application — ' + values[0][1] + ' — ' + shortTier();
+    return 'New Certification Application: ' + values[0][1] + ', ' + shortTier();
   }
 
   function bodyText(values) {
@@ -565,7 +632,12 @@
       '&body=' + encodeURIComponent(bodyText(values));
   }
 
-  function showConfirmation() {
+  function showConfirmation(sentAutomatically) {
+    if (sentAutomatically) {
+      document.getElementById('bp-confirm-badge').textContent = 'Application received';
+      document.getElementById('bp-confirm-main').textContent = 'Thank you. Your application has been received. You will receive a reply by email within 5 working days.';
+      document.getElementById('bp-confirm-fallback').hidden = true;
+    }
     form.hidden = true;
     confirmBox.hidden = false;
     confirmBox.focus();
@@ -586,7 +658,7 @@
 
     if (!CONFIGURED) {
       window.location.href = mailto;
-      showConfirmation();
+      showConfirmation(false);
       return;
     }
 
@@ -605,7 +677,7 @@
       body: payload
     }).then(function (response) {
       if (!response.ok) { throw new Error('Relay rejected the submission'); }
-      showConfirmation();
+      showConfirmation(true);
     }).catch(function () {
       submit.disabled = false;
       submit.textContent = 'Send application →';

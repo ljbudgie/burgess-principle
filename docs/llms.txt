@@ -21,3 +21,13 @@ Contact is by email only, as a reasonable adjustment under the Equality Act 2010
 - [UK IPO record for UK00004343685](https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004343685)
 - [Companies House, 17199287](https://find-and-update.company-information.service.gov.uk/company/17199287)
 - [Status of the mark](https://github.com/ljbudgie/burgess-principle/blob/main/CERTIFICATION_MARK.md)
+
+## Plain English guides
+
+- [What is a UK certification mark?](https://www.theburgessprinciple.com/what-is-a-certification-mark): What a UK certification mark is, how it differs from an ordinary trade mark, and what The Burgess Principle certifies.
+- [Did a human review my case?](https://www.theburgessprinciple.com/the-test): How to ask an organisation whether a named human reviewed the specific facts of your case.
+- [UK automated decision rules](https://www.theburgessprinciple.com/uk-automated-decisions): UK GDPR Articles 22A to 22D on significant decisions made without meaningful human involvement.
+
+## Fees
+
+The registered fee ranges in section 13.1 of the Certification Regulations are stated exclusive of VAT (section 13.2). The yearly subscription amounts, paid by Direct Debit through GoCardless using a payment link sent by email after an application is accepted, include VAT: Tier 1 Global Technology £9,000 a year, Tier 2 Corporate £2,400 a year, and the discretionary Practitioner offer £600 a year. Tier 3 Public Sector fees are Nil. Tier 4 Litigation Support fees are by negotiation. Certification is granted on evidence, not payment.

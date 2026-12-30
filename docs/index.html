@@ -693,7 +693,80 @@
     .bp-ask-ai { margin-left: 1.5rem; margin-right: 1.5rem; }
   }
 
+
+  .bp-yearly-list {
+    list-style: none;
+    max-width: 760px;
+    margin: 0 auto 18px;
+    padding: 0;
+  }
+  .bp-yearly-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    line-height: 1.6;
+  }
+  .bp-faq {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .bp-faq h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    margin: 22px 0 6px;
+  }
+  .bp-faq p {
+    line-height: 1.65;
+  }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://certify.theburgessprinciple.com/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does certification cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The registered fee ranges are set out in section 13.1 of the Certification Regulations and are stated exclusive of VAT. The yearly subscription amounts are £9,000 including VAT for Tier 1 Global Technology, £2,400 including VAT for Tier 2 Corporate, and £600 including VAT for the discretionary Practitioner offer. Tier 3 Public Sector fees are Nil, and Tier 4 Litigation Support fees are by negotiation. The exact fee is confirmed in writing before assessment begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does payment buy certification?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Certification is granted based on evidence, not payment. Payment cannot convert a NULL determination into a SOVEREIGN determination. Nothing is charged when you apply, and payment is never taken from the apply form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a UK public body apply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tier 3 Public Sector covers UK public bodies, including local authorities, NHS trusts, government departments and regulators. Section 13.1 of the registered regulations sets both the application fee and the annual reassessment fee at Nil."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a UK certification mark?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A certification mark shows that goods or services have been certified by the proprietor of the mark against a standard. The Burgess Principle is UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. It certifies whether a named human being's mind was applied to the specific facts of a specific person's case before institutional power was exercised."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I apply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the application form. It opens your email app with your application filled in, and the application is sent only when you send that email. A named human reads it and replies by email within 5 working days."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -718,6 +791,7 @@
         <a href="https://www.theburgessprinciple.com/">The Burgess Principle</a>
         <a href="https://github.com/ljbudgie/burgess-principle/blob/main/templates/README.md">Templates</a>
         <a href="#bp-tiers-title">Certification tiers</a>
+        <a href="#questions">Questions</a>
         <a href="UK00004343685-Certification-Regulations-v3.0.pdf">Registered regulations</a>
       </nav>
     </div>
@@ -910,6 +984,60 @@
         <a href="apply/?tier=charity-housing"
            class="bp-tier-btn">Apply &rarr;</a>
       </div>
+    </div>
+  </section>
+
+  <section class="bp-tiers-section" id="yearly-subscription" aria-labelledby="bp-yearly-title">
+    <h2 class="bp-tiers-label" id="bp-yearly-title">Yearly subscription amounts</h2>
+    <p class="bp-regs-note">
+      Once your application is accepted, any fee due is paid yearly by Direct Debit through GoCardless, using a payment link sent to you by email. The yearly subscription amounts are:
+    </p>
+    <ul class="bp-yearly-list">
+      <li><strong>Tier 1 Global Technology:</strong> &pound;9,000 a year, including VAT (&pound;7,500 plus VAT).</li>
+      <li><strong>Tier 2 Corporate:</strong> &pound;2,400 a year, including VAT (&pound;2,000 plus VAT).</li>
+      <li><strong>Practitioner</strong> (discretionary offer, not a registered tier): &pound;600 a year, including VAT (&pound;500 plus VAT).</li>
+      <li><strong>Tier 3 Public Sector:</strong> Nil.</li>
+      <li><strong>Tier 4 Litigation Support:</strong> by negotiation.</li>
+    </ul>
+    <p class="bp-regs-note">
+      The registered fee ranges above are stated exclusive of VAT, as section 13.2 of the registered Certification Regulations says, and VAT is charged at the applicable rate. The yearly subscription amounts above include VAT. Payment does not confer certification.
+    </p>
+  </section>
+
+  <section class="bp-paths-section" id="plain-english" aria-labelledby="bp-plain-title">
+    <h2 class="bp-tiers-label" id="bp-plain-title">Plain English guides</h2>
+    <div class="bp-paths-grid">
+      <article class="bp-path-card">
+        <h2>What is a certification mark?</h2>
+        <p>What a UK certification mark is, how it differs from an ordinary trade mark, and what The Burgess Principle certifies.</p>
+        <a href="https://www.theburgessprinciple.com/what-is-a-certification-mark">Read the guide &rarr;</a>
+      </article>
+      <article class="bp-path-card">
+        <h2>Did a human review my case?</h2>
+        <p>How to ask an organisation whether a named human reviewed the specific facts of your case before the decision.</p>
+        <a href="https://www.theburgessprinciple.com/the-test">Who decided my case? &rarr;</a>
+      </article>
+      <article class="bp-path-card">
+        <h2>UK automated decision rules</h2>
+        <p>What UK GDPR Articles 22A to 22D say about significant decisions made without meaningful human involvement.</p>
+        <a href="https://www.theburgessprinciple.com/uk-automated-decisions">Read the guide &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="bp-paths-section" id="questions" aria-labelledby="bp-faq-title">
+    <h2 class="bp-tiers-label" id="bp-faq-title">Questions people ask</h2>
+    <div class="bp-faq">
+      <h3>What does certification cost?</h3>
+      <p>The registered fee ranges are set out in section 13.1 of the Certification Regulations and are stated exclusive of VAT. The yearly subscription amounts are &pound;9,000 including VAT for Tier 1 Global Technology, &pound;2,400 including VAT for Tier 2 Corporate, and &pound;600 including VAT for the discretionary Practitioner offer. Tier 3 Public Sector fees are Nil, and Tier 4 Litigation Support fees are by negotiation. The exact fee is confirmed in writing before assessment begins.</p>
+      <h3>Does payment buy certification?</h3>
+      <p>No. Certification is granted based on evidence, not payment. Payment cannot convert a NULL determination into a SOVEREIGN determination. Nothing is charged when you apply, and payment is never taken from the apply form.</p>
+      <h3>Can a UK public body apply?</h3>
+      <p>Yes. Tier 3 Public Sector covers UK public bodies, including local authorities, NHS trusts, government departments and regulators. Section 13.1 of the registered regulations sets both the application fee and the annual reassessment fee at Nil.</p>
+      <h3>What is a UK certification mark?</h3>
+      <p>A certification mark shows that goods or services have been certified by the proprietor of the mark against a standard. The Burgess Principle is UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. It certifies whether a named human being's mind was applied to the specific facts of a specific person's case before institutional power was exercised.</p>
+      <h3>How do I apply?</h3>
+      <p>Use the application form. It opens your email app with your application filled in, and the application is sent only when you send that email. A named human reads it and replies by email within 5 working days.</p>
     </div>
   </section>
 

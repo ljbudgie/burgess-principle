@@ -1,0 +1,3 @@
+Contact: mailto:lewisjames@theburgessprinciple.com
+Expires: 2027-12-31T00:00:00.000Z
+Canonical: https://certify.theburgessprinciple.com/.well-known/security.txt

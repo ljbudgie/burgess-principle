@@ -509,6 +509,9 @@
       </select>
     </div>
 
+    <input type="hidden" id="bp-referral" name="referral_code" value="">
+    <p class="bp-hint" id="bp-referral-note" hidden></p>
+
     <div class="bp-hp" aria-hidden="true">
       <label for="bp-company-website">Do not fill this in</label>
       <input type="text" id="bp-company-website" name="_gotcha" tabindex="-1" autocomplete="off">
@@ -548,6 +551,8 @@
     Registered proprietor of UK Certification Mark UK00004343685<br>ICO registration: ZC326312
       <br>
       <a href="https://www.theburgessprinciple.com/" style="color:inherit">theburgessprinciple.com</a>
+      <br>
+      <a href="../partners/" style="color:inherit">Partner programme</a>
   </p>
   <p>
     All correspondence by email only<br>
@@ -592,6 +597,22 @@
     tierSelect.selectedIndex = TIER_KEYS[requestedTier] + 1;
   }
 
+  // Referral code from a partner's link, e.g. /apply/?ref=BP-7K2Q.
+  // Accepted only if it is 1 to 20 characters of letters, digits and hyphens.
+  // Anything else is ignored, and an applicant who arrived without a code sees nothing.
+  var REF_PATTERN = /^[A-Za-z0-9-]{1,20}$/;
+  var requestedRef = new URLSearchParams(window.location.search).get('ref');
+  var referralCode = requestedRef && REF_PATTERN.test(requestedRef) ? requestedRef : '';
+  var referralInput = document.getElementById('bp-referral');
+  var referralNote = document.getElementById('bp-referral-note');
+  if (referralCode && referralInput) {
+    referralInput.value = referralCode;
+    if (referralNote) {
+      referralNote.textContent = 'Referral code: ' + referralCode + '. This is included with your application.';
+      referralNote.hidden = false;
+    }
+  }
+
   function fields() {
     return [
       ['Full name', document.getElementById('bp-name').value.trim()],
@@ -600,7 +621,7 @@
       ['Certification tier', tierSelect.value],
       ['Description of services', document.getElementById('bp-services').value.trim()],
       ['How they found us', document.getElementById('bp-source').value || 'Not stated']
-    ];
+    ].concat(referralCode ? [['Referral code', referralCode]] : []);
   }
 
   function shortTier() {

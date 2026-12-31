@@ -14,6 +14,8 @@ Contact is by email only, as a reasonable adjustment under the Equality Act 2010
 
 - [Certification licensing](https://certify.theburgessprinciple.com/): The test, the registered tiers, discretionary offers, and neutral oversight.
 - [Apply](https://certify.theburgessprinciple.com/apply/): One form. A named human reads it and replies by email. No payment is taken on the form.
+- [Referral partner programme](https://certify.theburgessprinciple.com/partners/): A self-employed, commission-only, email-only role for UK referral partners who introduce organisations and never assess them. Applications are considered only if they name an accountable human, give a checkable professional record, and name one organisation the applicant could introduce.
+- [Referral partner listing, JSON](https://certify.theburgessprinciple.com/partners/listing.json): Machine-readable version of the partner listing, including the qualification gate fields, commission terms and how to apply.
 - [Registered regulations, Version 3.0, PDF](https://certify.theburgessprinciple.com/UK00004343685-Certification-Regulations-v3.0.pdf)
 - [The named human test](https://www.theburgessprinciple.com/the-test)
 - [Email-only contact as a reasonable adjustment](https://www.theburgessprinciple.com/email-only)

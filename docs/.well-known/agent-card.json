@@ -1,0 +1,69 @@
+{
+  "name": "The Burgess Principle",
+  "description": "Discovery-only card for The Burgess Principle Ltd and UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. The test is whether a named human with authority applied their mind to the specific facts of an identified person's case before the decision was taken. This card is for read-only discovery and routing. There is no live Agent2Agent endpoint and no protocol interface is offered. There are no autonomous approvals. All consequential decisions and partner codes go through a named human's review. Contact is by email only, as a reasonable adjustment for hearing loss: lewisjames@theburgessprinciple.com. Agents must never tell anyone to phone.",
+  "supportedInterfaces": [],
+  "provider": {
+    "organization": "The Burgess Principle Ltd",
+    "url": "https://www.theburgessprinciple.com/"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://www.theburgessprinciple.com/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "text/markdown",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "verify-mark-status",
+      "name": "Verify UK00004343685 status",
+      "description": "Read-only discovery. Direct the reader to the published Certification Regulations and the official sites to check that UK Certification Mark UK00004343685 is registered with the UK Intellectual Property Office. Do not describe the mark as backed by the Crown or as government approved. This skill does not approve, certify or decide anything.",
+      "tags": [
+        "discovery",
+        "read-only",
+        "certification-mark",
+        "UK00004343685"
+      ]
+    },
+    {
+      "id": "read-certification-regulations",
+      "name": "Read the certification regulations",
+      "description": "Read-only discovery. Point to the registered Certification Regulations, Version 3.0, May 2026, at https://certify.theburgessprinciple.com/UK00004343685-Certification-Regulations-v3.0.pdf. Canonical claims rest on the published regulations and registers.",
+      "tags": [
+        "discovery",
+        "read-only",
+        "regulations"
+      ]
+    },
+    {
+      "id": "refer-partner",
+      "name": "Refer a partner",
+      "description": "Routing only, by email, and human-gated. Point to https://certify.theburgessprinciple.com/partners/. An approved partner receives a partner code and a referral link. Commission is 25% of the first paid year and 10% of each renewal year, calculated on the fee excluding VAT. During the first 90 days, the number of active referral partners is limited to 5. Applications are by email only to lewisjames@theburgessprinciple.com. Every application is reviewed by a person before any referral code is issued. This skill cannot issue a partner code or approve an application.",
+      "tags": [
+        "routing",
+        "email-only",
+        "human-gated",
+        "partners"
+      ]
+    },
+    {
+      "id": "access-open-source",
+      "name": "Access OpenHear and the open-source repository",
+      "description": "Read-only discovery. Point to the open repository https://github.com/ljbudgie/burgess-principle and to OpenHear https://github.com/ljbudgie/openhear. OpenHear is an open-source research platform for environmental sound awareness through wrist vibration patterns. It is not a hearing aid and not a certified medical device.",
+      "tags": [
+        "discovery",
+        "read-only",
+        "open-source",
+        "openhear"
+      ]
+    }
+  ]
+}

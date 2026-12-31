@@ -23,6 +23,7 @@ Contact is by email only, as a reasonable adjustment under the Equality Act 2010
 - [UK IPO record for UK00004343685](https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004343685)
 - [Companies House, 17199287](https://find-and-update.company-information.service.gov.uk/company/17199287)
 - [Status of the mark](https://github.com/ljbudgie/burgess-principle/blob/main/CERTIFICATION_MARK.md)
+- [Agent card, JSON](https://certify.theburgessprinciple.com/.well-known/agent-card.json): Discovery-only card for read-only discovery and routing. There is no live Agent2Agent endpoint and no autonomous approvals.
 
 ## Plain English guides
 

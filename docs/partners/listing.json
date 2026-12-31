@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "listing_url": "https://certify.theburgessprinciple.com/partners/",
+  "title": "Referral Partner (self-employed, remote, UK)",
+  "organisation": {
+    "name": "The Burgess Principle Ltd",
+    "company_number": "17199287",
+    "certification_mark": "UK00004343685",
+    "mark_status": "Registered with the UK Intellectual Property Office"
+  },
+  "role": {
+    "engagement": "Self-employed, commission only. Not employment.",
+    "pay": "Commission only. No salary, retainer or guaranteed income.",
+    "fees_to_join": "None. No joining fee, membership fee or other fee.",
+    "location": "Remote, United Kingdom",
+    "working_hours": "No set working hours",
+    "contact": "Email only",
+    "summary": "A referral partner introduces organisations that may want to apply for certification. The partner introduces and never assesses, advises on, or decides any application."
+  },
+  "commission": {
+    "first_paid_year_percent": 25,
+    "renewal_year_percent": 10,
+    "basis": "Calculated on the fee excluding VAT",
+    "renewal_commission_end": "Continues for as long as the organisation keeps paying",
+    "paid": "Monthly, only after the organisation has paid through GoCardless, the money has been paid out to The Burgess Principle Ltd, and 14 days have passed",
+    "carry_forward": "Balances under £50 are carried forward to the next month",
+    "not_paid_on": [
+      "An enquiry",
+      "An application",
+      "An accepted application that has not been paid",
+      "Public sector applications, which carry no fee"
+    ],
+    "clawback": "If a payment is later refunded or charged back, the related commission is not payable, or is deducted from a later payment if already paid",
+    "referral_lock_months": 12,
+    "referral_lock": "An introduction stays with the partner for 12 months after it is recorded"
+  },
+  "termination": {
+    "notice": "Either side may end the arrangement by email with 30 days' notice",
+    "immediate": "The Burgess Principle Ltd may end it immediately if the partner misdescribes the mark, claims authority, assesses an organisation, sends unsolicited bulk messages, or misuses data",
+    "no_fault_ending": "Commission already earned is still paid",
+    "breach_ending": "If the arrangement is ended for a breach of the partner terms, earned commission is not paid"
+  },
+  "qualification_gate": {
+    "rule": "An application is considered only if it includes all three fields. Applications missing any of them are not considered.",
+    "required_fields": [
+      {
+        "id": "accountable_human",
+        "label": "Name of the accountable human making the application",
+        "note": "An application may be prepared or sent with software, but a named person must stand behind it."
+      },
+      {
+        "id": "professional_record",
+        "label": "A checkable professional record",
+        "accepted": [
+          "Companies House number",
+          "Professional body membership",
+          "Public practice website"
+        ]
+      },
+      {
+        "id": "named_organisation",
+        "label": "One named organisation you could introduce, with a one-line reason tied to UK GDPR Article 22 or automated decisions"
+      }
+    ],
+    "human_review": "Every application is reviewed by a person before any referral code is issued.",
+    "reply_within_working_days": 10
+  },
+  "capacity": {
+    "first_90_days_active_partner_cap": 5,
+    "when_full": "An application that meets the requirements is kept on file and reviewed when a place is available."
+  },
+  "how_to_apply": {
+    "method": "Email",
+    "email": "lewisjames@theburgessprinciple.com",
+    "subject": "Referral partner application",
+    "fields": [
+      "Name of the accountable human making this application",
+      "Email address of that person",
+      "Professional record type (Companies House number, professional body membership, or public practice website)",
+      "Professional record (the number, the body and membership number, or the website address)",
+      "One organisation you could introduce",
+      "One-line reason, tied to UK GDPR Article 22 or automated decisions"
+    ]
+  },
+  "date_posted": "2026-12-31"
+}

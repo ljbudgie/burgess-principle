@@ -6,7 +6,7 @@ The Burgess Principle is a certified legal-accountability framework that applies
 
 The answer is either **SOVEREIGN** (yes — a named human being individually reviewed the case) or **NULL** (no — the decision was processed automatically without individual human consideration).
 
-The framework was created by Lewis James Burgess, a deaf barber from Darlington, after his home was entered under an unsigned warrant in May 2025. It is published under the MIT licence at [github.com/ljbudgie/burgess-principle](https://github.com/ljbudgie/burgess-principle).
+The framework was created by Lewis James Burgess, a barber from Darlington with bilateral sensorineural hearing loss, after his home was entered under an unsigned warrant in May 2025. It is published under the MIT licence at [github.com/ljbudgie/burgess-principle](https://github.com/ljbudgie/burgess-principle).
 
 UK Certification Mark: **[UK00004343685](https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004343685)** (Classes 41, 42, 45) — registered 9 October 2026, effective 22 February 2026. Current status: [CERTIFICATION_MARK.md](CERTIFICATION_MARK.md). USPTO filing in progress via Innovation Capital Law Group.
 

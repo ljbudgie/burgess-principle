@@ -539,10 +539,9 @@ proof-of-existence:
 
 ---
 
-## 9. Accessibility and sovereignty (lone, profoundly deaf operator)
+## 9. Accessibility and sovereignty (lone operator with profound bilateral sensorineural hearing loss)
 
-This layer must be fully operable by a profoundly deaf, self-taught operator
-working **alone, on an iPhone, with no support network**, who requires
+This layer must be fully operable by a self-taught operator with profound bilateral sensorineural hearing loss, working **alone, on an iPhone, with no support network**, who requires
 email/post-only reasonable adjustments. Concretely:
 
 - **No phone, no video, no live appointments.** Submitting a challenge and

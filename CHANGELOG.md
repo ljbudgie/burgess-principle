@@ -20,6 +20,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ### Changed
 
+- Descriptions of Lewis James Burgess now use "bilateral sensorineural
+  hearing loss". General references to deaf readers, accessibility guidance
+  and earlier changelog entries are unchanged.
+
 - Code now matches the binary rule: `Verdict` in
   `verifiable_oversight/core/binary_test.py`, `classify_institutional_reply`
   in `iris/claim_builder.py`, the NULL Hunter scanner, and the capacity

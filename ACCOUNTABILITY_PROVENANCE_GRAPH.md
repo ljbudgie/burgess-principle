@@ -595,10 +595,9 @@ public ledgers and anchors carry only `sha256:` commitments.
 
 ---
 
-## 11. Accessibility and sovereignty (lone, profoundly deaf operator)
+## 11. Accessibility and sovereignty (lone operator with profound bilateral sensorineural hearing loss)
 
-This layer must be fully operable by a profoundly deaf, self-taught operator
-working **alone, on an iPhone, with no support network**, requiring email/post-only
+This layer must be fully operable by a self-taught operator with profound bilateral sensorineural hearing loss, working **alone, on an iPhone, with no support network**, requiring email/post-only
 reasonable adjustments. Concretely:
 
 - **No phone, no video, no live appointments.** Asserting an edge is creating one

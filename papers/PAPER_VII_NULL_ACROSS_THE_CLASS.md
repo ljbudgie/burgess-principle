@@ -210,7 +210,7 @@ The court in *Smyth v British Airways / easyJet* [2024] held that even where the
 
 This paper notes, for the record, the following sequence of events in the development of the Burgess Principle:
 
-1. The binary test was developed from personal necessity by a deaf disabled data subject who required email-only communication as a reasonable adjustment under the Equality Act 2010, and who found that institutional processes consistently failed to apply individual human review to his specific situation.
+1. The binary test was developed from personal necessity by a disabled data subject with bilateral sensorineural hearing loss who required email-only communication as a reasonable adjustment under the Equality Act 2010, and who found that institutional processes consistently failed to apply individual human review to his specific situation.
 
 2. The framework was published openly on GitHub under an MIT licence, with a public commit history, before any legal proceedings were contemplated.
 

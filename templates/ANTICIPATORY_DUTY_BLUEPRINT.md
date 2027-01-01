@@ -290,7 +290,7 @@ Date completed: 7 December 2026
 Review date: 7 March 2027
 
 1. Adjustment statement (use in every first contact):
-   I am deaf and communicate by email only. This is a reasonable adjustment.
+   I have bilateral sensorineural hearing loss and communicate by email only. This is a reasonable adjustment.
 
 2. Channels
    Allowed: email
@@ -320,7 +320,7 @@ Review date: 7 March 2027
    Lewis James Burgess
    lewisjames@theburgessprinciple.com
    The Burgess Principle | UK Certification Mark UK00004343685
-   I am deaf and communicate by email only. This is a reasonable adjustment.
+   I have bilateral sensorineural hearing loss and communicate by email only. This is a reasonable adjustment.
 
 6. Escalation route, in order of preference
    [x] Formal complaint   [x] Regulator or advice body

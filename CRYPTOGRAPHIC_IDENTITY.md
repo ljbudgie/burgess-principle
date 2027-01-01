@@ -275,8 +275,7 @@ replace the human acts required by the test.
 
 ## 9. Accessibility and self-sovereignty
 
-This profile must be usable by a profoundly deaf, self-taught, full-stack,
-often iPhone-based operator who requires email/post-only reasonable adjustments
+This profile must be usable by a self-taught, full-stack, often iPhone-based operator with profound bilateral sensorineural hearing loss who requires email/post-only reasonable adjustments
 and is building sovereign alternatives to proprietary systems.
 
 Practical requirements:
@@ -298,8 +297,7 @@ challenged.
 
 ## 10. Sovereign Key Management & Recovery
 
-This section is written for one specific person: a lone, profoundly deaf,
-self-taught operator with no support network, often working from an iPhone, who
+This section is written for one specific person: a lone, self-taught operator with profound bilateral sensorineural hearing loss and no support network, often working from an iPhone, who
 must create, use, back up, rotate, revoke, and recover DID-controlled keys
 without depending on any institution, custodian, or real-time human help. It is
 deliberately minimalist. Every step is file-based, offline-capable, and uses only
@@ -549,9 +547,9 @@ trustworthy signer; the checklist notes which options are most accessible.
   confirm the signing key was valid and unrevoked at `validFrom`. The log is
   hash-committed, so this check needs no hosted resolver.
 
-### 10.7 Accessibility and sovereignty checklist (lone deaf operator)
+### 10.7 Accessibility and sovereignty checklist (lone operator with bilateral sensorineural hearing loss)
 
-Tailored to a profoundly deaf operator with no support network, often on an iPhone:
+Tailored to an operator with profound bilateral sensorineural hearing loss and no support network, often on an iPhone:
 
 - [ ] **No voice, no real-time.** Every step is file-based and asynchronous — no
       phone/video call, no live appointment, no time-boxed human coordination.

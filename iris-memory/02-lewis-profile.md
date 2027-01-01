@@ -5,7 +5,7 @@
 **Company:** The Burgess Principle Limited — Co. No. 17199287  
 **Commercial email:** lewisjames@theburgessprinciple.com  
 **Location:** Darlington, UK  
-**Background:** Deaf man from Darlington who built the framework because no institution was applying individual consideration to his specific situations — and he needed to make the absence visible, documentable, and legally actionable. Founder of The Burgess Principle and The Burgess Principle Limited.
+**Background:** Man from Darlington with bilateral sensorineural hearing loss who built the framework because no institution was applying individual consideration to his specific situations — and he needed to make the absence visible, documentable, and legally actionable. Founder of The Burgess Principle and The Burgess Principle Limited.
 
 ## Family founders (recorded 28 April 2026)
 
@@ -28,7 +28,7 @@
 
 ## Communication preferences
 
-- **Deaf** — written communication is the default reasonable adjustment
+- **Bilateral sensorineural hearing loss**: written communication is the default reasonable adjustment
 - Email-first; written records of everything
 - Reasonable adjustments apply under Equality Act 2010 ss.20–21 (duty to adjust) and s.15 (discrimination arising from disability)
 - Direct, no-nonsense communication preferred

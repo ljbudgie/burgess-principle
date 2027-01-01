@@ -7,7 +7,7 @@
 
 ## What happened
 
-Forced entry took place under a warrant. The warrant was unsigned on its face. The magistrates' court process later confirmed that energy warrants were processed in batches and granted en bloc, with dip sampling rather than individual scrutiny of each file. Field notes recorded that the customer was deaf, yet enforcement proceeded without a reasonable adjustment.
+Forced entry took place under a warrant. The warrant was unsigned on its face. The magistrates' court process later confirmed that energy warrants were processed in batches and granted en bloc, with dip sampling rather than individual scrutiny of each file. Field notes recorded that the customer had bilateral sensorineural hearing loss, yet enforcement proceeded without a reasonable adjustment.
 
 ## The test
 

@@ -32,7 +32,7 @@ I want to explain how I arrived at this conclusion, and what I think it means fo
 
 # Part I: What I Saw
 
-I am a deaf man from Darlington. I have bilateral sensorineural hearing loss. I am not a lawyer, not an academic, not a policy researcher.
+I am a man from Darlington. I have bilateral sensorineural hearing loss. I am not a lawyer, not an academic, not a policy researcher.
 
 But running a business teaches you something that institutional life is designed to prevent you from seeing: the whole chain. You see the customer, the service, the money, the tax, the council, the utilities, the enforcement, the credit file. You see it end to end, because when you are the founder you are every department.
 
@@ -40,7 +40,7 @@ What I saw, when I started looking, was this.
 
 The system does not run on money. Money is the output. The system runs on data. Every interaction you have with any institution generates data. Every default generates data. Every enforcement action generates data. Every credit file entry generates data. And every piece of that data flows upward — from you to the institution — where it is processed, scored, aggregated, and used to make further decisions about you. You see none of this. You see only the demands: pay this, call this number, respond by this date. The demands are the surface. The data extraction is the substance.
 
-I came to see this because of my deafness. When you cannot hear the phone ring, you stop reacting to it. When you stop reacting, you start observing. And when you observe from outside the noise rather than inside it, the system's actual structure becomes visible.
+I came to see this because of my bilateral sensorineural hearing loss. When you cannot hear the phone ring, you stop reacting to it. When you stop reacting, you start observing. And when you observe from outside the noise rather than inside it, the system's actual structure becomes visible.
 
 What I saw, once I started looking, is that the entire architecture of modern institutional life — financial services, local government, energy supply, enforcement, credit, healthcare, technology — rests on one assumption: that individuals will generate data, accept the terms, and never interrogate what happens to their information after it leaves their hands.
 
@@ -186,9 +186,7 @@ Or: the class already exists.
 
 # Part VIII: What This Means for Everyone Who Has Never Been Seen
 
-I want to end where I began. Not with the law. With the person.
-
-I am deaf. For most of my adult life, institutions communicated with me through channels I could not access. Every time I could not hear the phone call, the system recorded it as my failure. Every default generated data. Every enforcement action generated data. Every credit entry accumulated. My silence was treated as non-compliance. My non-compliance was the fuel that kept the loop turning. My data flowed upward. I received nothing in return except more demands.
+I want to end where I began. Not with the law. With the person. I have bilateral sensorineural hearing loss. For most of my adult life, institutions communicated with me through channels I could not access. Every time I could not hear the phone call, the system recorded it as my failure. Every default generated data. Every enforcement action generated data. Every credit entry accumulated. My silence was treated as non-compliance. My non-compliance was the fuel that kept the loop turning. My data flowed upward. I received nothing in return except more demands.
 
 What changed was not my circumstances. What changed was my understanding.
 
@@ -202,7 +200,7 @@ The certification mark is available to every institution that wants to demonstra
 
 And the litigation framework is available to every firm that sees, as I see, that the class already exists. That it is waiting to be named. That the defendant-side class definition methodology solves the problem that has defeated every representative action since Lloyd v Google. That the work of class definition has already been done — by the institution — by running its automated system, by touching every person in the class in exactly the same way.
 
-I built the Burgess Principle because I needed it. I am a deaf man from Darlington and nobody was looking at my specific situation. So I built a framework that makes the absence of looking visible, documentable, and legally actionable.
+I built the Burgess Principle because I needed it. I am a man from Darlington with bilateral sensorineural hearing loss and nobody was looking at my specific situation. So I built a framework that makes the absence of looking visible, documentable, and legally actionable.
 
 Now it is for everyone.
 

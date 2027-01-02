@@ -1,6 +1,5 @@
-## 2. The self-test (depersonalised, ready to publish once LJ approves the module)
+# Derived-Data Fidelity self-test
 
-**Derived-Data Fidelity self-test**
 For any organisation that uses software or AI to turn emails, letters, portal messages or webforms into case records.
 
 Take a small sample of messages received through each channel you accept, including messages that state a reasonable adjustment, describe harm or mention a deadline. Then answer:
@@ -18,3 +17,5 @@ A NULL result is about governance, accessibility and record quality. It is not a
 The Burgess Principle, UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. Running this test does not certify any organisation or system.
 
 The self-test is free. The Burgess Principle does not sell preparation, scoping or assessment services for it.
+
+Certification under The Burgess Principle is a separate process: [certify.theburgessprinciple.com](https://certify.theburgessprinciple.com).

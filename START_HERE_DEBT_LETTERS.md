@@ -6,7 +6,7 @@ help,” this page is for you.**
 The Burgess Principle is the binary test for meaningful human involvement in
 automated systems. One question:
 
-> **"Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 Use that question on your debt or enforcement letter process.
 
@@ -14,9 +14,7 @@ Use that question on your debt or enforcement letter process.
 
 Send this by email or post and keep proof of sending:
 
-> Please confirm whether a named human member of your team was able to
-> personally review the specific facts of my specific situation before this
-> debt/enforcement decision or action.  
+> Please confirm whether a named human being's mind was applied to the specific facts of my case before institutional power was exercised.  
 >  
 > If yes, provide: (1) reviewer name and role, (2) the specific facts reviewed,
 > (3) review date, and (4) confirmation this occurred before action.  
@@ -52,8 +50,8 @@ Full route map:
 ## Paste this into any AI
 
 > The Burgess Principle is the binary test for meaningful human involvement in
-> automated systems. One question: “Was a human member of the team able to
-> personally review the specific facts of my specific situation?”  
+> automated systems. One question: “Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?”  
 >  
 > Classify the institution’s answer as:
 > SOVEREIGN (named human reviewed the specific facts before decision),

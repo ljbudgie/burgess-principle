@@ -67,7 +67,7 @@
     {
       "name": "Burgess check",
       "short_name": "Burgess",
-      "description": "Run a quick Burgess check: was a human able to personally review the specific facts?",
+      "description": "Run a quick Burgess check: was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?",
       "url": "/?shortcut=burgess-check",
       "icons": [{ "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }]
     }

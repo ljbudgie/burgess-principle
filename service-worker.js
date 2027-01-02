@@ -358,7 +358,7 @@ function runLocalPreBurgessInference({ text = '', matchedKeywords = [], source =
   // source/context adjustments so the final result nudges a human review without implying certainty.
   let score = TRIGGER_SCORE_BASE + Math.min(TRIGGER_SCORE_KEYWORD_CAP, matchedKeywords.length * TRIGGER_SCORE_KEYWORD_WEIGHT);
   const weightMap = [
-    { pattern: /(benefit|dwp|universal credit|sanction)/, add: 0.18, question: 'Was a named human able to review the benefits facts personally?' },
+    { pattern: /(benefit|dwp|universal credit|sanction)/, add: 0.18, question: 'Was a named human being\'s mind applied to the specific facts of this person\'s benefits case before institutional power was exercised?' },
     { pattern: /(reasonable adjustment|disability|accessibility)/, add: 0.2, question: 'Who personally considered the requested adjustment and the specific barriers?' },
     { pattern: /(urgent|deadline|court|enforcement|bailiff|fraud)/, add: 0.16, question: 'Is there an urgent decision or enforcement step that needs a documented human review?' },
     { pattern: /(help me now|help me|panic)/, add: 0.2, question: 'Do you need an immediate human review flow to stabilise the situation?' },
@@ -383,7 +383,7 @@ function runLocalPreBurgessInference({ text = '', matchedKeywords = [], source =
     risk_level: bounded >= 0.72 ? 'high' : bounded >= 0.45 ? 'medium' : 'low',
     confidence: Number(bounded.toFixed(2)),
     suggested_questions: suggested_questions.length > 0 ? suggested_questions : [
-      'Was a human member of the team able to review the specific facts personally?',
+      'Was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?',
       'What named person, team, or role can confirm the review?'
     ],
     rationale: `Local advisory score only for ${trigger.label || 'trigger'}: ${TRIGGER_ADVISORY_MESSAGE}`

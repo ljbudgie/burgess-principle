@@ -13,7 +13,7 @@ I am writing about [briefly describe the restriction in one sentence, e.g. "the 
 
 Following the guidance in the Burgess Principle, I would like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before this restriction or decision was applied?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did review my case, I would be grateful for a short written confirmation of that review, including the reviewer name, role, or internal reference if possible.
 

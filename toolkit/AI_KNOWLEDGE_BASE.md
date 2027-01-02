@@ -45,8 +45,8 @@ dangerous for public release":
 2. Route to
    [`sector/SECTOR_FRONTIER_AI.md`](../sector/SECTOR_FRONTIER_AI.md)
    for the deployment accountability tiers and challenge template.
-3. Apply the binary test directly: was a named human able to review the
-   specific facts of the specific deployment before the model acted?
+3. Apply the binary test directly: was a named human being's mind applied to the
+   specific facts of a specific person's case before institutional power was exercised?
 4. Frame within statutory convergence: Data (Use and Access) Act 2025 Articles
    22A–22D and EU AI Act high-risk provisions.
 5. Do **not** position the Burgess Principle as opposed to frontier AI

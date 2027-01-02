@@ -18,7 +18,7 @@ I am making a formal request under the **Freedom of Information Act 2000** for t
 
 In addition, following the Burgess Principle, I’d like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual case before this decision or action was taken?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If yes, I’d appreciate a short confirmation with the name or reference of the person who did so.
 

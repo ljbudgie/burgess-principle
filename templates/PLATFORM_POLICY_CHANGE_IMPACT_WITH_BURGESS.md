@@ -12,7 +12,7 @@ I am writing as a paying subscriber regarding a recent policy or feature change 
 
 I respectfully ask for written confirmation on this single binary question in line with the Burgess Principle:
 
-**“Was a human member of the team able to personally review the specific facts of my specific account and usage before this change was applied to me?”**
+**“Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?”**
 
 The specific facts of my case are:
 

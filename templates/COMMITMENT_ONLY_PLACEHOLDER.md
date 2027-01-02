@@ -13,7 +13,7 @@ I am writing about [briefly describe the decision or action in one sentence].
 
 Following the guidance in the Burgess Principle, I'd like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* situation before this decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 For verification purposes, I have generated a cryptographic commitment that covers the full facts of my case:
 

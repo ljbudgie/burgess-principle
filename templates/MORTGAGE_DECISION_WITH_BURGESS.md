@@ -27,7 +27,7 @@ my product transfer", "the delay / additional conditions on my remortgage", or
 
 Following the guidance in the Burgess Principle, I would like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before this mortgage decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did review my case, I would be grateful for a short written
 confirmation including:

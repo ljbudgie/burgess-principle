@@ -47,9 +47,8 @@ A certified process must show that:
 
 1. the binary test is applied before action is taken;
 2. a named human reviewer can personally review the specific facts of the
-   specific person's situation, applying the question: *"Was a human member of
-   the team able to personally review the specific facts of my specific
-   situation?"*;
+   specific person's situation, applying the question: *"Was a named human being's mind applied to the specific facts of a specific
+   person's case before institutional power was exercised?"*;
 3. the reviewer has authority to stop, change, or approve the action;
 4. SOVEREIGN or NULL determinations are recorded;
 5. NULL determinations are escalated for individual human review, not

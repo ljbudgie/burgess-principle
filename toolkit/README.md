@@ -13,7 +13,7 @@ implementation help; they do not restrict the free toolkit.
 
 The Burgess Principle asks one question of every institution that makes a decision affecting you:
 
-> *"Was a human member of the team able to personally review the specific facts of my situation?"*
+> *"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"*
 
 If the answer is no — or if they can't tell you — this toolkit gives you the tools to document that, escalate it, and build a record that matters.
 

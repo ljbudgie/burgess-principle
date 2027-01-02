@@ -20,7 +20,7 @@ It is not a probabilistic confidence score.
 
 It is a fact-bound, timestamped, cryptographically bound evidence artefact that answers one question only:
 
-> Was a named human being able to apply their mind to the specific facts of this case before the action was taken?
+> Was a named human being's mind applied to the specific facts of this case before institutional power was exercised?
 
 **SOVEREIGN** — yes.  
 **NULL** — no.

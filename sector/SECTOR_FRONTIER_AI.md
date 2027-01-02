@@ -116,7 +116,7 @@ Use this template where a frontier AI deployment, autonomous cybersecurity tool,
 >
 > Specifically:
 >
-> 1. Was a named human member of your team able to personally review the specific facts of my specific situation before this [deployment/decision/action] was carried out?
+> 1. Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?
 > 2. If yes, please provide the name and role of the individual who conducted this review, and confirm what specific facts were reviewed.
 > 3. If no, please confirm that no individual human review took place, in which case I assert that this [deployment/decision/action] fails to meet the statutory standard of meaningful human involvement.
 >

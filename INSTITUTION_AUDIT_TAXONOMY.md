@@ -13,8 +13,8 @@ UK Certification Mark: UK00004343685
 
 Every institution on the register is asked one question first:
 
-> **"Was a human member of the team able to personally review the specific
-> facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?"**
 
 The binary test produces the headline finding: SOVEREIGN or NULL.
 The taxonomy then scores *how* the institution responded across five

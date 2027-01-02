@@ -12,7 +12,7 @@ I am writing as a resident / taxpayer regarding a public spending decision that 
 
 I respectfully ask for written confirmation on this single binary question in line with the Burgess Principle:
 
-**“Was a human member of the team able to personally review the specific facts, costs, and competing priorities of this spending decision before it was approved?”**
+**“Was a named human being's mind applied to the specific facts, costs, and competing priorities of this spending decision before institutional power was exercised?”**
 
 The specific facts of this case are:
 

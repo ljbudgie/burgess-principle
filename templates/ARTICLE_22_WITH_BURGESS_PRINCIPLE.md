@@ -15,7 +15,7 @@ Under **Article 22 of the UK GDPR** I am exercising my right not to be subject t
 
 In line with the Burgess Principle I’d also like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* situation before this decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 Please confirm in writing:
 1. Whether any automated decision was involved,  

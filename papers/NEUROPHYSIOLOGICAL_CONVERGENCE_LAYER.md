@@ -15,8 +15,8 @@ doctrinal foundation remains the Burgess Principle's core test and the
 scriptural arc set out in the papers. The scientific layer is useful only where
 it sharpens the same practical question:
 
-> **"Was a human member of the team able to personally review the specific
-> facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?"**
 
 If it does not make that question clearer, it does not belong in the framework.
 
@@ -138,8 +138,8 @@ for accountable governance was absent.
 ### 2.3 SOVEREIGN as evidenced cognitive contact
 
 SOVEREIGN requires more than a human being somewhere in the organisation. It
-requires evidence that a named human was able to review the specific facts of
-the specific situation before the relevant act.
+requires evidence that a named human being's mind was applied to the specific facts of
+a specific person's case before institutional power was exercised.
 
 The administrative signature should answer:
 

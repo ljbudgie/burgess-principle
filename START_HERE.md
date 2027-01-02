@@ -1,6 +1,6 @@
 # Start Here — Path 1: You received a decision or a letter
 
-> “Was a human member of the team able to personally review the specific facts of this specific person's case?”
+> “Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”
 
 - **SOVEREIGN** — a named human personally reviewed the specific facts before the decision.
 - **NULL** — no individual human review took place.
@@ -31,8 +31,7 @@ address on its letter or official website.
 >
 > I am writing about [decision or letter] dated [date], reference [reference].
 >
-> Please confirm whether a human member of your team was able to personally
-> review the specific facts of my case before this decision was made.
+> Please confirm whether a named human being's mind was applied to the specific facts of my case before institutional power was exercised.
 >
 > Please provide:
 > 1. The reviewer's name.

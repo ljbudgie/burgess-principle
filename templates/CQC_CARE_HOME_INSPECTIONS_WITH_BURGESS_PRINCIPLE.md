@@ -12,7 +12,7 @@ For clarity, this request is directed at the inspection and oversight process. I
 
 Following the Burgess Principle, I also ask:
 
-**Was a human inspector able to personally review the specific facts and conditions of each care home when determining inspection schedules, prioritising complaints, or assessing risk?**
+**Was a named human being's mind applied to the specific facts and conditions of each care home before institutional power was exercised?**
 
 Please provide a direct **YES** or **NO** answer.  
 - If **YES**, please identify the role of the human reviewer involved in final decisions.  

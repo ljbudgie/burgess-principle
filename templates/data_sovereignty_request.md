@@ -13,7 +13,7 @@ I’m writing about the handling of my personal data in relation to [briefly des
 
 Following the simple guidance in the Burgess Principle, I’d like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* situation before my data was processed or the decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did look at my individual circumstances, I’d really appreciate a short written note with their name (or reference) so I know my case received proper human care.
 

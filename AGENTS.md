@@ -85,7 +85,8 @@ Every PR description must include a filled-in version of this block:
   evasion patterns, anti-monetisation guardrails — these require @ljbudgie review>
 - **Risk and mitigation:** <licensing, overclaim, or scope risk — and how it is mitigated>
 - **Burgess test applied to this change:** <SOVEREIGN / NULL, was a
-  named human able to personally review the specific facts of this change?>
+  named human being's mind applied to the specific facts of this change
+  before institutional power was exercised?>
 ```
 
 If you cannot honestly fill in every field, the change is not ready for review.

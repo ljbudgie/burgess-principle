@@ -25,7 +25,7 @@ Show everyday visuals: a letter, a phone screen, a person pausing before replyin
 Voiceover:  
 "The Burgess Principle is one calm question you can ask any institution:
 
-'Was a human member of the team able to personally review the specific facts of my specific situation?'
+'Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?'
 
 It is simple, respectful, and surprisingly hard to dodge."
 

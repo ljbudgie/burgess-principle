@@ -183,7 +183,7 @@ class TestScrutinyAssessmentEndpoint:
         body = resp.json()
         assert body["status"] == "SOVEREIGN"
         assert body["code"] == 1
-        assert "Was a human member of the team" in body["question"]
+        assert "Was a named human being's mind applied" in body["question"]
         assert "Proceed only" in body["required_action"]
 
     def test_confirmed_no_review_returns_null(self, client):

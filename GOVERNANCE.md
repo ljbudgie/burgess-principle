@@ -1,8 +1,8 @@
 # Governance
 
 The Burgess Principle is an open public framework for one accountability
-question: **"Was a human member of the team able to personally review the
-specific facts of my specific situation?"** This governance model keeps the work
+question: **"Was a named human being's mind applied to the specific facts of a specific
+person's case before institutional power was exercised?"** This governance model keeps the work
 open, practical, and human-first while protecting the integrity of the official
 standard and UK Certification Mark **UK00004343685**.
 

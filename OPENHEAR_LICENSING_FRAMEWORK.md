@@ -18,8 +18,8 @@ quality-controlled certification signal tied to real individual human review.
 
 The governing question remains:
 
-> **"Was a human member of the team able to personally review the specific facts
-> of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?"**
 
 ---
 

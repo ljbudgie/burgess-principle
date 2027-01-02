@@ -20,6 +20,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This pr
 
 ### Changed
 
+- Published on 2 January 2027 under authority delegated by Lewis James Burgess:
+  where the repository states the current binary test, the older wording
+  ("Was a human member of the team able to personally review the specific
+  facts of my specific situation?" and its variants) is replaced with the
+  wording in section 3 of the Certification Regulations v3.0: "Was a named
+  human being's mind applied to the specific facts of a specific person's case
+  before institutional power was exercised?" First-person letter templates use
+  "...the specific facts of my case...". Published papers, dated release notes,
+  test sample text and the original wording in `FIRST_SIGNAL.md` are unchanged.
+
 - Descriptions of Lewis James Burgess now use "bilateral sensorineural
   hearing loss". General references to deaf readers, accessibility guidance
   and earlier changelog entries are unchanged.

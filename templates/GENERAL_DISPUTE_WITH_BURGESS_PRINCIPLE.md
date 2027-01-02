@@ -21,7 +21,7 @@ The correspondence I received was addressed only to "the occupier" / a generic r
 
 Following the simple guidance in the Burgess Principle, I'd like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before this decision or action was taken?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did look at my specific circumstances, I would really appreciate a short written note confirming who reviewed it (or their reference).
 

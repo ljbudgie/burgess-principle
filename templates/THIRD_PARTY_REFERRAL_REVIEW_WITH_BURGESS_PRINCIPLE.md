@@ -34,8 +34,8 @@ an assessment carried out by [assessor]"].
 Following the Burgess Principle, I would like to ask one question of both the
 assessment and the decision that relied on it:
 
-**Was a named human member of the team able to personally review the specific
-facts of *my* situation — first when the assessment was carried out, and again
+**Was a named human being's mind applied to the specific
+facts of *my* case — first when the assessment was carried out, and again
 before its conclusions were adopted into the decision affecting me?**
 
 To help me understand how my case was handled, please confirm in writing:

@@ -51,7 +51,7 @@ It can run as:
 Iris should treat the Burgess question as the first packet before any draft,
 claim, template, or workflow touches a person's specific facts:
 
-> **Was a human member of the team able to personally review the specific facts of my specific situation?**
+> **Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?**
 
 For an individual user, the zero-friction flow is:
 

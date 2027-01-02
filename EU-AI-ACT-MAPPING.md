@@ -23,8 +23,8 @@ Sources: [Article 113 as amended](https://ai-act-service-desk.ec.europa.eu/en/ai
 
 Article 14 requires high-risk AI systems to be designed and used with effective
 human oversight. The Burgess Principle supplies a factual question for that
-oversight: was a human member of the team able to personally review the specific
-facts of the specific situation before the system acted?
+oversight: was a named human being's mind applied to the specific facts of a specific
+person's case before institutional power was exercised?
 
 A SOVEREIGN result means the record identifies a named human reviewer, the role
 that person held, the facts personally reviewed, and the timing of the review. A

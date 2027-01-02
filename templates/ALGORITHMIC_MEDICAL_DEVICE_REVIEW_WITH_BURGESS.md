@@ -23,7 +23,7 @@ I have [briefly state your relevant condition, e.g. bilateral sensorineural hear
 
 The device is making automated adjustments and decisions based on its internal algorithms (e.g. environment classification and gain changes / rate response and therapy delivery). Before any further algorithmic actions, firmware updates, or remote interventions are applied, I respectfully request confirmation that:
 
-**“Was a human clinician or qualified member of the clinical team able to personally review the specific facts of my specific case?”**
+**“Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?”**
 
 This review should include:
 - My exact audiogram / cardiac profile and how it differs from population averages.

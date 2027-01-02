@@ -12,7 +12,7 @@ For clarity, this request is directed at the administration and oversight proces
 
 Following the Burgess Principle, I also ask:
 
-**Was a human member of the FSA team able to personally review the specific facts of the oversight and welfare assessment processes for facilities operating under this exemption?**
+**Was a named human being's mind applied to the specific facts of the oversight and welfare assessment processes for facilities operating under this exemption before institutional power was exercised?**
 
 Please provide a direct **YES** or **NO** answer.  
 - If **YES**, please identify the human reviewer(s) by name and role where possible.  

@@ -40,7 +40,7 @@ This definition is:
 
 ### Applying the Binary Test
 
-The Burgess Principle binary test — *"Was a human member of the team able to personally review the specific facts of this person's situation?"* — is applied to the defendant's process at the *common issue* stage (Part 2), not at the class-membership stage. The class is fixed first; the binary question is then asked of the process that constituted it:
+The Burgess Principle binary test — *"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"* — is applied to the defendant's process at the *common issue* stage (Part 2), not at the class-membership stage. The class is fixed first; the binary question is then asked of the process that constituted it:
 
 1. Identify the defendant's automated mechanism (from published policies, SAR disclosures, FOI responses, regulator correspondence)
 2. Define the class as everyone touched by that mechanism in the period
@@ -180,7 +180,7 @@ Each is a Stage 1 admission eliminating the defendant's ability to claim meaning
 
 **The Binary Test**
 
-10. The Burgess Principle binary test — *"Was a human member of the team able to personally review the specific facts of this person's situation?"* — applied to the Defendant's mechanism returns NULL. No such human review was structurally possible within the mechanism as designed and operated.
+10. The Burgess Principle binary test — *"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"* — applied to the Defendant's mechanism returns NULL. No such human review was structurally possible within the mechanism as designed and operated.
 
 11. This NULL result is uniform across the entire class. It derives from the mechanism's architecture, not from the individual circumstances of any class member.
 

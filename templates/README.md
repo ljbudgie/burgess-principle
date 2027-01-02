@@ -7,7 +7,7 @@ named human personally reviewed the specific facts before the institution acted.
 
 Every template is built around one calm question:
 
-> **"Was a human member of the team able to personally review the specific facts of my situation?"**
+> **"Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?"**
 
 If you are unsure, start with one of the default templates below and personalise it.
 

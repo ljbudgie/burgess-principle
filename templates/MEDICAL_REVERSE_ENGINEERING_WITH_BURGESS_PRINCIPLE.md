@@ -66,7 +66,7 @@ I am applying the Burgess Principle binary test to this decision.
 
 The Burgess Principle (UK Certification Mark UK00004343685) asks one question of any institution that makes a decision affecting an individual:
 
-**"Was a named human being able to personally review the specific facts of my specific situation before this decision was made?"**
+**"Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?"**
 
 The answer is either yes or no. There is no middle ground.
 
@@ -121,7 +121,7 @@ Thank you for your response dated [date].
 
 I note that your response does not directly answer the Burgess Principle question I asked.
 
-The question was: **was a named human being able to personally review the specific facts of my specific situation before the decision was made?**
+The question was: **was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 Your response describes a general process or policy. It does not confirm that a named individual personally reviewed my specific facts.
 

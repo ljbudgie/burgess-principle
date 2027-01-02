@@ -5,7 +5,7 @@ First time here? Start at [START_HERE.md](./START_HERE.md) — one question, one
 **Path 1 — Received a decision or a letter?** Copy the letter in [START_HERE.md](./START_HERE.md).
 **Path 2 — Solicitors, institutions, developers, journalists:** [optional resources below](#path-2--optional-professional-resources).
 
-> “Was a human member of the team able to personally review the specific facts of this specific person's case?”
+> “Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”
 
 - **SOVEREIGN** — a named human personally reviewed the specific facts before the decision.
 - **NULL** — no individual human review took place.
@@ -32,7 +32,7 @@ If a decision has already affected you, do this now:
 3. Classify the response as **SOVEREIGN** or **NULL**. If the reply has not yet answered the question, note it as unresolved and treat it as **NULL** until determined otherwise.
 4. On **NULL**, escalate for individual human review before further action.
 
-> “Was a human member of the team able to personally review the specific facts of this specific person's case?”
+> “Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”
 
 For SOVEREIGN, also obtain confirmation that review happened before the
 decision and that the reviewer had authority to change the outcome.
@@ -67,7 +67,7 @@ Hosted links: <a href="https://burgess-principle.vercel.app">Vercel Iris</a> · 
 If a chatbot has never heard of the Burgess Principle, paste this block first,
 then describe what happened:
 
-> **The Burgess Principle is the binary test for meaningful human involvement in automated systems. One question: "Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **The Burgess Principle is the binary test for meaningful human involvement in automated systems. One question: "Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 >
 > **Classify the institution's answer as one of two outcomes:**
 > **SOVEREIGN** — a named human individually reviewed the specific facts before the decision.
@@ -98,7 +98,7 @@ The EU AI Act demands it. UK GDPR Articles 22A–22D (DUAA 2025) enacted it. But
 
 **Ask one question:**
 
-> **"Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 ---
 

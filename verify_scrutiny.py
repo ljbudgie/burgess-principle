@@ -41,8 +41,8 @@ logger = logging.getLogger(__name__)
 
 # Exact wording from FOR_AI_MODELS.md lines 45-46; verify there before editing.
 BINARY_TEST_QUESTION = (
-    "Was a human member of the team able to personally review the specific "
-    "facts of my specific situation?"
+    "Was a named human being's mind applied to the specific "
+    "facts of a specific person's case before institutional power was exercised?"
 )
 
 # Vague process language that does not name a human who reviewed the specific

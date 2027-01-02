@@ -2,7 +2,7 @@
 
 ## What is the Burgess Principle?
 
-The Burgess Principle is a certified legal-accountability framework that applies a single binary test to any institutional decision affecting a specific person: **“Was a human member of the team able to personally review the specific facts of my specific situation?”**
+The Burgess Principle is a certified legal-accountability framework that applies a single binary test to any institutional decision affecting a specific person: **“Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”**
 
 The answer is either **SOVEREIGN** (yes — a named human being individually reviewed the case) or **NULL** (no — the decision was processed automatically without individual human consideration).
 
@@ -72,7 +72,7 @@ The first case to be fully resolved — Wave Utilities — resulted in both acco
 
 ## What is the SOVEREIGN/NULL binary test?
 
-The binary test asks one question: **“Was a human member of the team able to personally review the specific facts of my specific situation?”**
+The binary test asks one question: **“Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”**
 
 - **SOVEREIGN** — yes. A named human being individually reviewed the specific facts before the decision was made or given effect.
 - **NULL** — no. The decision was processed automatically without individual human consideration of the specific person.

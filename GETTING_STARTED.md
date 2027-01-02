@@ -27,7 +27,7 @@ Your content was removed by algorithmic moderation.
 
 In each case, you can ask one question:
 
-> **"Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 That human doesn't have to approve you. They just have to look at *you*—your facts, your context, your circumstances—*before* the decision was made.
 

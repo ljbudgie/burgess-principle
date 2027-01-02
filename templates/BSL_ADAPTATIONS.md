@@ -24,7 +24,7 @@ Under the Equality Act 2010, I am requesting reasonable adjustments for communic
 
 In addition, and following the simple guidance in the Burgess Principle, I’d like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before any decision or action was taken?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 I would really appreciate a short written or video response confirming that my case has received proper human attention.
 

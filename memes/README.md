@@ -30,7 +30,7 @@ The idea is simple: sometimes a gentle, light-hearted graphic can explain the pr
 They gently remind people (and institutions) that real human attention matters.  
 Every meme is built around the same warm, respectful question at the heart of the project:
 
-**"Was a human member of the team able to personally review the specific facts of *my* situation?"**
+**"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 No sarcasm, no anger — just friendly, shareable reminders that we're all individuals, not rows in a database.
 

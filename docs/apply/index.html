@@ -274,6 +274,25 @@
     border-bottom: 1px solid var(--red);
   }
 
+  .bp-field label.bp-check {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    text-transform: none;
+    letter-spacing: 0;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+  }
+
+  .bp-field .bp-check input {
+    margin-top: 0.25rem;
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+  }
+
   .bp-hint {
     font-size: 12px;
     color: var(--mid);
@@ -436,6 +455,9 @@
     applications have no application or reassessment fee.
   </p>
   <p class="bp-body">
+    Any organisation or individual may apply for certification under section 6.1 of the Certification Regulations. The recurring yearly subscription is for business, organisational and professional buyers: a business, a public body, a charity or another organisation, or an individual buying in the course of their own trade, business or profession. A private individual applying for personal or private purposes pays once for each certification period, at the same fee, with no automatic renewal. If you need help with a decision that has affected you personally, our help for individuals is free.
+  </p>
+  <p class="bp-body">
     If a decision has already affected you, you do not need certification.
     See <a href="https://www.theburgessprinciple.com/the-test">Who decided my case?</a>
     to ask whether a named human reviewed the specific facts of your case, or start with the free
@@ -468,7 +490,7 @@
 
     <div class="bp-field">
       <label for="bp-org">Organisation or trading name</label>
-      <p class="bp-hint" id="bp-org-hint">Leave blank if certifying as an individual.</p>
+      <p class="bp-hint" id="bp-org-hint">Enter your organisation's name or your trading name. If you are a sole trader and trade under your own name, enter your own name. If you are applying as a private individual, you can leave this blank.</p>
       <input type="text" id="bp-org" name="Organisation" autocomplete="organization"
              aria-describedby="bp-org-hint">
     </div>
@@ -483,6 +505,16 @@
         <option data-short="Tier 4 Litigation Support" value="Tier 4: Litigation Support (by negotiation)">Tier 4: Litigation Support (by negotiation)</option>
         <option data-short="Practitioner (discretionary)" value="Discretionary practitioner offer (fee confirmed in writing; not a registered tier)">Practitioner: discretionary offer (fee confirmed in writing; not a registered tier)</option>
         <option data-short="Charity or social housing (discretionary)" value="Discretionary charity or social housing offer (nil cost; not registered Tier 3)">Registered charity or social housing: discretionary offer (nil cost; not registered Tier 3)</option>
+      </select>
+    </div>
+
+    <div class="bp-field">
+      <label for="bp-purpose">Purpose of certification <span class="bp-required" aria-hidden="true">*</span></label>
+      <select id="bp-purpose" name="Purpose of certification" required>
+        <option value="">Select one</option>
+        <option value="I am applying for a business or another organisation and am authorised to do so">I am applying for a business or another organisation and am authorised to do so</option>
+        <option value="I am applying in the course of my own trade, business or profession">I am applying in the course of my own trade, business or profession</option>
+        <option value="I am applying as a private individual for personal or private purposes">I am applying as a private individual for personal or private purposes</option>
       </select>
     </div>
 
@@ -515,6 +547,14 @@
     <div class="bp-hp" aria-hidden="true">
       <label for="bp-company-website">Do not fill this in</label>
       <input type="text" id="bp-company-website" name="_gotcha" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="bp-field" id="bp-confirm-purpose-field">
+      <label class="bp-check" for="bp-confirm-purpose">
+        <input type="checkbox" id="bp-confirm-purpose" name="Payment route confirmation" value="Confirmed">
+        <span>I confirm that I am applying for business, organisational or professional purposes, or, if I am applying as a private individual, that I understand I will pay once for each certification period with no automatic renewal.</span>
+      </label>
+      <p class="bp-hint" id="bp-confirm-purpose-hint">Required for paid tiers only.</p>
     </div>
 
     <p class="bp-error" id="bp-form-error" hidden role="alert"></p>
@@ -613,12 +653,32 @@
     }
   }
 
+  var confirmBox2 = document.getElementById('bp-confirm-purpose');
+
+  function isFreeRoute() {
+    var v = tierSelect.value || '';
+    return v.indexOf('Tier 3') === 0 || v.indexOf('Discretionary charity') === 0;
+  }
+
+  function confirmationRequired() {
+    return !!tierSelect.value && !isFreeRoute();
+  }
+
+  function syncConfirmation() {
+    confirmBox2.required = confirmationRequired();
+  }
+
+  tierSelect.addEventListener('change', syncConfirmation);
+  syncConfirmation();
+
   function fields() {
     return [
       ['Full name', document.getElementById('bp-name').value.trim()],
       ['Email address', document.getElementById('bp-email').value.trim()],
-      ['Organisation or trading name', document.getElementById('bp-org').value.trim() || 'Individual'],
+      ['Organisation or trading name', document.getElementById('bp-org').value.trim() || 'Not stated'],
       ['Certification tier', tierSelect.value],
+      ['Purpose of certification', document.getElementById('bp-purpose').value],
+      ['Payment route confirmation', confirmationRequired() ? (document.getElementById('bp-confirm-purpose').checked ? 'Confirmed' : 'Not confirmed') : 'Not required for this free route'],
       ['Description of services', document.getElementById('bp-services').value.trim()],
       ['How they found us', document.getElementById('bp-source').value || 'Not stated']
     ].concat(referralCode ? [['Referral code', referralCode]] : []);

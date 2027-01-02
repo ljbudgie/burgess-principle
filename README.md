@@ -121,15 +121,19 @@ This is the single question the framework applies. It is the operational definit
 
 ## Why NULL Has Legal Weight
 
-A NULL finding is not a moral critique. It has a statutory basis and a Supreme Court-documented consequence.
+A NULL finding is not a moral critique. It is an evidential finding under the Standard, not a legal ruling. Under the registered Certification Regulations v3.0, section 3, SOVEREIGN requires a named, identifiable human being who applied their mind to the specific facts of a specific individual's case before institutional power was exercised, and a record of that consideration available for inspection. NULL is the starting point, not a final determination.
 
-**Statute:** The Data (Use and Access) Act 2025, s.80 (in force 5 February 2026) defines an unlawful automated decision as one made without "meaningful human involvement." A NULL decision fails that statutory threshold. The affected person has a statutory right to representations, to a named human reviewer with authority to change the outcome, and to contest the decision.
+A NULL finding does not by itself cancel a debt, a warrant or a decision, or pause a deadline. A court order must be obeyed unless and until it is set aside, and an unlawful administrative act that is not successfully challenged remains in effect (*R (Majera) v Secretary of State for the Home Department* [2021] UKSC 46).
 
-**Administrative law:** Where an exercise of institutional power required individual human review and that review did not occur, the resulting act may be **void ab initio** — without legal effect from the moment it was made. *HM Treasury v Ahmed (No. 2)* [2010] UKSC 5 confirms that acts taken without required authority are void, not merely voidable. *R (Majera) v SSHD* [2021] UKSC 46 adds the operative nuance: the consequence matters more than the label — an unlawful act cannot found enforceable rights against the individual.
+**Where the law overlaps:** Articles 22A to 22D of the UK GDPR (Data (Use and Access) Act 2025, s.80, in force from 5 February 2026) treat a decision as based solely on automated processing where there is no meaningful human involvement. For a significant decision taken that way, the controller must provide safeguards, including measures letting the person make representations, obtain human intervention and contest the decision. The statute does not require a named reviewer, and human intervention comes after the decision.
 
-In practice: a debt demand, a warrant, an enforcement instruction, or a credit entry founded on a NULL process has no lawful basis for the downstream action it purports to authorise.
+**Where the Standard goes further:** it asks for a named person, the specific facts, consideration beforehand, and a record open to inspection.
 
-**Full legal foundations:** [LEGAL_FOUNDATIONS.md](./LEGAL_FOUNDATIONS.md) — Ahmed, Majera, Sussex Justices, DUAA 2025 s.80, EA 2010 ss.149/20/21 in one document.
+*HM Treasury v Ahmed (No 2)* [2010] UKSC 5 held that Orders made without Parliament's authority were void from the moment they were made. It concerned delegated legislation, not individual review of a case.
+
+Where the law requires individual consideration before power is exercised, evidence that none took place can support a challenge. Whether it succeeds is for the court, tribunal or regulator deciding it.
+
+**Full legal foundations:** [LEGAL_FOUNDATIONS.md](./LEGAL_FOUNDATIONS.md): Ahmed, Majera, Sussex Justices, DUAA 2025 s.80 and EA 2010 ss.149, 20 and 21 in one document.
 
 ## Start Here — By Reader Profile
 

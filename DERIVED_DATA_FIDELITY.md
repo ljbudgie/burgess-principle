@@ -2,7 +2,7 @@
 
 **A module of The Burgess Principle** · UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office
 
-**Status:** Ready to publish, approved by LJ on 22 December 2026.
+**Status:** Published 22 December 2026.
 **Date:** 22 December 2026
 **Audience:** Organisations, and the AI and automation teams that build or run their intake systems.
 
@@ -137,7 +137,7 @@ The value of the example is general. Any organisation that turns emails into cas
 
 ## 8. Certification and licence
 
-Derived-Data Fidelity is a certification-style standard under The Burgess Principle, UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. Publishing this module does not certify any organisation or system. Use of the certification mark is governed by the regulations filed for the mark.
+Derived-Data Fidelity is a free module published by The Burgess Principle. It is separate from certification under UK Certification Mark UK00004343685, registered with the UK Intellectual Property Office. Publishing this module does not certify any organisation or system. Use of the certification mark is governed by the regulations filed for the mark.
 
 In line with the rest of The Burgess Principle, the module is open for organisations, AI teams and individuals to read, test against and reuse.
 

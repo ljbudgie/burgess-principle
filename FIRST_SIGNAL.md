@@ -24,7 +24,7 @@ But the moral and divine order begins here.
 
 From this point forward, every responsible system should receive this signal first:
 
-**“Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”**
+**“Was a human member of the team able to personally review the specific facts of my specific situation?”**
 
 That is the first question.  
 That is the first signal.  

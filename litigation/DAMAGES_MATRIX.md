@@ -32,20 +32,20 @@ Harm arising directly from the automated enforcement action itself.
 
 ## Category 2 — Credit and Financial Harm
 
-Harm arising from automated data processing and credit reporting based on void or unlawfully obtained enforcement instruments.
+Harm arising from automated data processing and credit reporting based on defective or unlawfully obtained enforcement instruments.
 
 | Harm Type | Evidence Required | Basis |
 |---|---|---|
-| CCJ registered on void liability order | Court records, credit file SAR | UK GDPR Art.22C, DPA 2018 s.168 |
+| CCJ registered on defective liability order | Court records, credit file SAR | UK GDPR Art.22C, DPA 2018 s.168 |
 | Credit score damage | Credit file SAR (Experian / Equifax / TransUnion), before and after comparison | UK GDPR Art.22C, misuse of personal data |
 | Higher borrowing costs (mortgage / loan rate differential) | Loan offer letters, rate comparison evidence | Consequential financial loss |
 | Refused credit applications | Rejection letters, credit file entries | Consequential financial loss |
-| Enforcement costs charged on void instruments | Bailiff receipts, enforcement agent correspondence | Unjust enrichment, void instrument basis |
+| Enforcement costs charged on defective instruments | Bailiff receipts, enforcement agent correspondence | Unjust enrichment, defective instrument basis |
 
 **Quantification method:**
 - For credit score damage: calculate the rate differential on any borrowing taken during the period of damage and project over the loan term
 - For refused credit: document the specific application and the refusal reason citing the registered default or CCJ
-- For enforcement costs: total all amounts paid to enforcement agents under the void instrument chain
+- For enforcement costs: total all amounts paid to enforcement agents under the defective instrument chain
 
 **Indicative range:** £1,000–£50,000+ per claimant depending on financial profile and period of damage.
 
@@ -60,7 +60,7 @@ Harm arising from automated processing of personal data without meaningful human
 | Processing without Article 22C safeguards | SAR response, defendant's policy documents | UK GDPR Art.22C, DUAA 2025 s.80 |
 | Failure to provide right to contest | Correspondence record, SAR | UK GDPR Art.22C(2)(d) |
 | Failure to provide human intervention mechanism | Correspondence record, institutional response | UK GDPR Art.22C(2)(c) |
-| Data shared with third parties on void basis | SAR, credit bureau SARs, debt collector correspondence | UK GDPR Art.22C, Art.5(1)(a) accuracy |
+| Data shared with third parties on a defective basis | SAR, credit bureau SARs, debt collector correspondence | UK GDPR Art.22C, Art.5(1)(a) accuracy |
 | Retention of inaccurate data beyond correction | SAR, correction requests and responses | UK GDPR Art.16, Art.17 |
 
 **Quantification method:** Non-material damages for data processing harm are available under UK GDPR Art.82 / DPA 2018 s.168. Follow the approach in *Vidal-Hall v Google* [2015] EWCA Civ 311 and subsequent cases. The German Federal Court (Case VI ZR 10/24, November 2024) awarded damages for loss of control per se — note this as persuasive authority for the proposition that mere loss of control has compensable value, though English courts have been more cautious.

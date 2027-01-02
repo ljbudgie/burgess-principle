@@ -11,7 +11,7 @@ For the binary test itself, start with [README.md](./README.md) or [START_HERE.m
 
 ## The Short Answer
 
-A decision made without the required individual human review is not merely poor practice — in UK administrative law it may be **void ab initio**: without legal effect from the moment it was made, not merely voidable on challenge. NULL is not a moral critique. It is a legal classification with a documented consequence in Supreme Court authority and statute.
+A NULL finding is an evidential finding under the Standard, not a legal ruling. It records that no named, identifiable human being is evidenced to have applied their mind to the specific facts of a specific individual's case before institutional power was exercised, or that no record of that consideration is available for inspection (Certification Regulations v3.0, section 3). NULL is the starting point, not a final determination. A NULL finding does not by itself cancel a debt, a warrant or a decision, or pause a deadline. Where the law requires individual consideration before power is exercised, evidence that none took place can support a challenge, and whether it succeeds is for the court, tribunal or regulator deciding it.
 
 ---
 
@@ -33,10 +33,10 @@ The operative statutory definition:
 | Statutory concept | Binary classification | Consequence |
 |---|---|---|
 | Meaningful human involvement present | **SOVEREIGN** | Lawful automated decision — individual rights protected |
-| No meaningful human involvement | **NULL** | Unlawful automated decision — basis for challenge, complaint, and potential nullity |
+| No meaningful human involvement | **NULL** | Where the decision is significant, the Article 22C safeguards apply; a failure to provide them can support a complaint or challenge |
 | Ambiguous process language without individual confirmation | **AMBIGUOUS** | Escalate — institution has not confirmed compliance |
 
-The binary test operationalises this statutory threshold. It does not add to the law — it makes the law's requirement measurable and recordable.
+The binary test overlaps with this statutory threshold but is not the same as it. The Standard asks for more: a named person, the specific facts, consideration before power is exercised, and a record that can be inspected. It makes that question measurable and recordable.
 
 **The two limbs — do not conflate:**
 
@@ -57,7 +57,7 @@ The distinction is not semantic. It matters in practice and in proceedings.
 
 ### The statutory floor — "meaningful human involvement"
 
-DUAA 2025 s.80 defines the unlawful automated decision as one made with *no* meaningful human involvement. The statute sets a minimum threshold: some form of human engagement must be present. It does not specify the quality, depth, or individual focus of that engagement.
+Article 22A, inserted by DUAA 2025 s.80, provides that a decision is based solely on automated processing if there is *no* meaningful human involvement in the taking of the decision. The statute sets a minimum threshold: some form of human engagement must be present. It does not specify the quality, depth, or individual focus of that engagement.
 
 Left undefined, institutions fill the gap with process language: "reviewed by our team," "subject to human oversight," "considered in line with policy." Each of these is capable of satisfying a weak reading of "meaningful human involvement" without any named individual having applied their mind to the specific facts of the specific person's case.
 
@@ -101,35 +101,35 @@ When an institution responds with process language — "we have human review," "
 
 ---
 
-## 2. The Administrative Law Consequence — Void Ab Initio
+## 2. The Administrative Law Position
 
 ### The principle
 
-In UK administrative law, an act done without the legal authority required to do it is not merely voidable — it may be **void ab initio**: a nullity from the outset, incapable of producing legal effects and incapable of founding enforceable obligations against the person it purports to affect.
+In UK administrative law, an act done without the legal authority required to do it can be challenged. Whether it is unlawful, and what follows, is decided by a court.
 
-The Burgess Principle applies this doctrine as follows: where an exercise of institutional power required individual human review before it was taken, and that review did not occur, the resulting act — the warrant, the debt demand, the enforcement instruction, the credit entry — did not have the legal foundation required to exist. It is not merely challengeable. It may be void.
+The Burgess Principle does not decide that question. A NULL finding records that named individual human consideration of the specific case is not evidenced. It does not by itself make a warrant, a debt demand, an enforcement instruction or a credit entry void or of no lawful effect, and it does not pause any deadline. It can support a challenge where the law required individual consideration.
 
 ### The Supreme Court authority
 
 **HM Treasury v Ahmed (No. 2) [2010] UKSC 5**
 
-The Supreme Court confirmed that acts taken without the required legal authority are void, not voidable. An executive act that exceeds the power Parliament granted cannot be cured by acquiescence, subsequent ratification, or passage of time. The person against whom the unlawful act is directed is not bound by it.
+In *HM Treasury v Ahmed (No 2)* [2010] UKSC 5, the Supreme Court held that the Terrorism (United Nations Measures) Order 2006 and article 3(1)(b) of the Al-Qaida and Taliban (United Nations Measures) Order 2006 were ultra vires, so that the restrictions imposed under them were imposed without authority and were of no effect in law. It held that those Orders were "ultra vires and void from the moment that the Orders were made", and it declined to suspend its orders.
 
-*Relevance to the binary test:* Where statute requires individual human involvement in a decision (DUAA 2025 s.80, Rights of Entry Act 1954, EA 2010 s.149 PSED) and that requirement is not met, the decision is made without the required authority. Ahmed establishes that such an act is void, not merely irregular.
+*Relevance to the binary test:* Ahmed concerned delegated legislation made without the authority Parliament had given. It does not decide that a decision is void because no named person reviewed the specific facts.
 
 **R (Majera) v SSHD [2021] UKSC 46**
 
-The Supreme Court added a significant nuance. Courts will not always characterise an unlawful act as void — the void/voidable distinction is often less useful than asking: *what is the legal consequence of the specific defect in the specific context?* But the core principle survives: an unlawful administrative act cannot found enforceable rights or obligations against an individual where the defect is fundamental.
+In *R (Majera) v Secretary of State for the Home Department* [2021] UKSC 46, the Supreme Court held that a court order must be obeyed unless and until it has been set aside or varied by the court, even where it is said to be a nullity (paragraphs 44 and 45). It also held that an unlawful administrative act or decision that is not challenged before a court of competent jurisdiction, or on which the court declines relief, will remain in effect, and "cannot therefore be described as void independently of, or prior to, the court's intervention" (paragraph 29).
 
-*Relevance to the binary test:* Majera counsels against over-relying on the void/voidable label. The Burgess Principle does not assert that every NULL decision is automatically void in all legal consequences. It asserts the precise and narrower proposition that Majera confirms: a decision made without the required individual human review cannot be the lawful basis for enforcement action, debt collection, credit recording, or entry against the person it purports to affect. The label matters less than the consequence.
+*Relevance to the binary test:* Majera confirms that a NULL finding is not itself a ruling that an act is void. A warrant, order or decision stands unless and until it is set aside through the proper route.
 
 **Practical application:**
 
-| NULL finding | Legal position (applying Ahmed and Majera) |
+| NULL finding | Position |
 |---|---|
-| Energy warrant granted without individual JP review | Warrant may be void; entry is trespass; damage is criminal damage (Rights of Entry Act 1954) |
-| Debt demand based on automated processing without individual human review | Demand has no lawful basis where DUAA 2025 s.80 requires individual review; enforcement action founded on it is challengeable |
-| Credit entry based on disputed automated decision | Entry may be factually incorrect and lacks the lawful basis of an individually reviewed decision; subject access and rectification rights engaged |
+| Energy warrant granted without individual JP review | The warrant must be obeyed unless and until it is set aside. Missing individual consideration can support an application or challenge, which the court decides (Rights of Entry Act 1954) |
+| Debt demand based on automated processing without individual human review | The demand stands unless successfully challenged. Where Articles 22A to 22D apply, the person can seek the safeguards, including human intervention |
+| Credit entry based on disputed automated decision | Entry may be inaccurate; subject access and rectification rights are engaged |
 | Enforcement instruction issued after TPT adjudication without named human review | Post-win enforcement without individual reconsideration cannot be founded on the original (overturned) automated determination |
 
 ---
@@ -145,7 +145,7 @@ The foundational principle: justice must not only be done but must manifestly an
 A warrant under the 1954 Act requires the issuing justice to be *satisfied, on oath, that admission to the premises is reasonably required* in that specific case. This is an individual judicial function. It cannot be performed in bulk.
 
 **The bulk-grant defect (documented — HMCTS 80553951):**  
-536,139 warrants were processed via CSV batch; 5% dip sample; en bloc grant. If 500 warrants are signed in 15 minutes, the time available per warrant is 1.8 seconds — insufficient to read the address, let alone consider the evidence. The individual judicial mind requirement is mathematically incapable of being satisfied. The resulting warrants are void ab initio.
+536,139 warrants were processed via CSV batch; 5% dip sample; en bloc grant. If 500 warrants are signed in 15 minutes, the time available per warrant is 1.8 seconds — insufficient to read the address, let alone consider the evidence. The individual judicial mind requirement is mathematically incapable of being satisfied. Such warrants are open to challenge, but they remain effective unless and until a court sets them aside.
 
 For the full warrant defect analysis: [litigation/WARRANT_DEFECT_IDENTIFIER.md](./litigation/WARRANT_DEFECT_IDENTIFIER.md).
 
@@ -235,11 +235,11 @@ Even decisions characterised as final are susceptible to judicial review where t
 
 | Legal basis | What it requires | NULL consequence |
 |---|---|---|
-| **Burgess Standard** | Meaningful human *review* — named, role, specific facts, before decision, authority | AMBIGUOUS until all five confirmed; NULL if institution confirms none took place |
-| DUAA 2025 s.80 / Arts 22A–22D | Meaningful human involvement (statutory floor) | Unlawful automated decision — statutory right to challenge, representations, and named human intervention |
-| Ahmed [2010] UKSC 5 | Authority for the act | Act without required authority is void — not merely voidable |
-| Majera [2021] UKSC 46 | Lawful basis for enforcement | Unlawful act cannot found enforceable rights against the individual |
-| Rights of Entry Act 1954 | Individual JP judicial mind | Bulk-granted warrant is void; entry is trespass |
+| **Burgess Standard** | Named, identifiable human; specific facts of a specific individual's case; before institutional power was exercised; record available for inspection (Regulations v3.0, section 3.2) | NULL: the starting point, not a final determination or a legal ruling |
+| DUAA 2025 s.80 / Arts 22A–22D | Meaningful human involvement decides whether a decision is solely automated | For a significant solely automated decision, safeguards: information, representations, human intervention, contest |
+| Ahmed (No 2) [2010] UKSC 5 | Delegated legislation within Parliament's authority | Orders made without that authority were ultra vires and void from the moment they were made |
+| Majera [2021] UKSC 46 | Court orders and administrative acts | A court order must be obeyed until set aside; an unchallenged unlawful administrative act remains in effect |
+| Rights of Entry Act 1954 | Individual JP judicial mind | Bulk grant can support a challenge; the warrant stands until set aside |
 | EA 2010 s.149 PSED | Individual consideration of protected characteristics | Failure is unlawful; judicial review and complaint routes open |
 | EA 2010 ss.20–21 | Anticipatory reasonable adjustment | Breach before individual complaint — structural liability |
 | EA 2010 ss.109–110 | Employer liability (s.109) and personal liability of named individuals (s.110) | Claim follows the hierarchy — named director personally liable where they directed or permitted the discriminatory process |
@@ -256,7 +256,7 @@ Even decisions characterised as final are susceptible to judicial review where t
 |---|---|
 | [LEGAL_MAPPING.md](./LEGAL_MAPPING.md) | Full statutory cross-reference index |
 | [ADM_HUMAN_REVIEW.md](./ADM_HUMAN_REVIEW.md) | DUAA 2025 s.80 two-limb analysis in full |
-| [litigation/WARRANT_DEFECT_IDENTIFIER.md](./litigation/WARRANT_DEFECT_IDENTIFIER.md) | Warrant nullity — identification and challenge |
+| [litigation/WARRANT_DEFECT_IDENTIFIER.md](./litigation/WARRANT_DEFECT_IDENTIFIER.md) | Warrant defects: identification and challenge |
 | [litigation/README.md](./litigation/README.md) | CPR 19.8 representative action starter pack |
 | [papers/LEGAL_DOCTRINE.md](./papers/LEGAL_DOCTRINE.md) | The citizen's legal doctrine — foundational paper |
 | [papers/PAPER_1_CORE_LEGAL_PAPER.md](./papers/PAPER_1_CORE_LEGAL_PAPER.md) | Core legal paper — binary test in full |

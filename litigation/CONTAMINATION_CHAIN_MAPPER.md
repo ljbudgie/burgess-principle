@@ -6,18 +6,18 @@
 
 ## Purpose
 
-This tool traces the downstream contamination chain from a void or unlawfully obtained enforcement instrument. Every institution that acted on the void instrument — processed data based on it, reported it to credit bureaus, instructed bailiffs under it, or registered a CCJ from it — is part of the chain. Each link is a potential defendant or regulatory complaint target.
+This tool traces the downstream contamination chain from a defective or unlawfully obtained enforcement instrument. Every institution that acted on the defective instrument — processed data based on it, reported it to credit bureaus, instructed bailiffs under it, or registered a CCJ from it — is part of the chain. Each link is a potential defendant or regulatory complaint target.
 
 ---
 
 ## How Contamination Works
 
-When an enforcement instrument (warrant, liability order, CCJ) is void ab initio, it never existed in law. But institutions act on it as if it were valid. Each institution that does so inherits the nullity:
+A NULL finding about an enforcement instrument (warrant, liability order, CCJ) is an evidential finding, not a ruling that the instrument is void. A court order must be obeyed unless and until it is set aside (*R (Majera) v Secretary of State for the Home Department* [2021] UKSC 46). If a court sets the instrument aside, the downstream effects can be challenged. Questions to map:
 
-- Data processed on the basis of a void instrument is processed without lawful basis
-- Credit data reported on the basis of a void instrument is inaccurate
-- Enforcement costs charged under a void instrument are unjustly enriched
-- A CCJ registered on a void liability order is itself void
+- Data processed on the basis of a defective instrument may have been processed without a lawful basis
+- Credit data reported on the basis of a defective instrument may be inaccurate
+- Enforcement costs charged under a defective instrument may be recoverable
+- A CCJ registered on a defective liability order may be open to an application to set it aside
 
 The contamination travels downstream silently. The claimant may not know how far it has reached until SAR responses are returned from every institution in the chain.
 
@@ -47,7 +47,7 @@ For each institution in the chain, complete the following:
 |---|---|
 | Name | |
 | Role | Obtained the warrant / instructed enforcement |
-| Actions taken under void instrument | Forced entry / Meter change / Equipment installation |
+| Actions taken under defective instrument | Forced entry / Meter change / Equipment installation |
 | Data shared with third parties | Yes / No — identify recipients |
 | Credit bureau data reported | Yes / No |
 | PSR status acknowledged | Yes / No |
@@ -63,7 +63,7 @@ For each institution in the chain, complete the following:
 | Field | Detail |
 |---|---|
 | Name | |
-| Role | Executed entry under void warrant |
+| Role | Executed entry under defective warrant |
 | Actions taken | Entry / Goods removed / Costs charged |
 | Fees charged | Amount |
 | Bodycam footage held | Yes / No / Requested |
@@ -102,7 +102,7 @@ For each adverse entry found:
 | Amount claimed | |
 | Basis of debt | Original liability order / CCJ |
 | SAR filed | Yes / No / Date |
-| Notice of void instrument served | Yes / No / Date |
+| Notice of defective instrument served | Yes / No / Date |
 | Response received | Yes / No |
 
 ---
@@ -116,7 +116,7 @@ For each adverse entry found:
 | Date registered | |
 | Basis | Liability order reference |
 | Set aside application filed | Yes / No / Date |
-| Grounds | Void underlying instrument — no individual judicial review |
+| Grounds | Defective underlying instrument, no individual judicial review |
 
 ---
 
@@ -144,7 +144,7 @@ BINARY TEST RESULT: NULL
 
 CONTAMINATION CHAIN:
 
-[Energy Company] ──→ Obtained void warrant
+[Energy Company] ──→ Obtained defective warrant
        │
        ├──→ Instructed [Enforcement Agent] → Forced entry on [Date]
        │         │
@@ -156,7 +156,7 @@ CONTAMINATION CHAIN:
        │
        ├──→ Debt sold to [Debt Purchaser] on [Date] for [Amount]
        │         │
-       │         └──→ Notice of void instrument served: [Yes / No / Date]
+       │         └──→ Notice of defective instrument served: [Yes / No / Date]
        │
        └──→ CCJ registered at [Court] on [Date]
                  │
@@ -181,7 +181,7 @@ ESTIMATED AGGREGATE HARM: [See Damages Matrix]
 | Energy company | Pre-action protocol letter | 14 days from notice | |
 | All credit bureaus | Art.16 correction request | Simultaneous | |
 | ICO | Complaint (data accuracy) | As soon as possible | |
-| Debt collector | Notice of void instrument | Before any payment | |
+| Debt collector | Notice of defective instrument | Before any payment | |
 | Court | CCJ set aside application | As soon as possible | |
 | Ofgem / FCA | Regulatory complaint | As soon as possible | |
 
@@ -193,7 +193,7 @@ Do not settle with the energy company alone. Settlement with the originating ins
 
 - Withdrawal of all adverse credit data from all three bureaus
 - Written confirmation to all debt purchasers that the debt is extinguished
-- Written confirmation to the court that the CCJ basis is void
+- Application to the court to set aside the CCJ, or written confirmation of the outcome
 - Data deletion obligations under Art.17 UK GDPR
 - Confirmation of compliance within a specified period
 

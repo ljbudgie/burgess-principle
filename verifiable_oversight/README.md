@@ -143,7 +143,7 @@ only. The signed example additionally requires PyNaCl (`pip install PyNaCl`).
 | `NULL` | One or more elements absent. No evidence of meaningful human review meeting the Burgess standard. |
 | `NULL` (unresolved) | Element status unknown, institution has not yet answered the direct question. A working note, classed as NULL until determined otherwise. |
 
-`NULL` ≠ illegal in all cases, but it is the prerequisite question before any legal challenge. A `NULL` process is a defective process. Under *Ahmed [2010] UKSC 5* and *Majera [2021] UKSC 46*, an unlawful institutional act cannot found enforceable rights against an individual regardless of what label is applied to it.
+`NULL` ≠ illegal in all cases, but it is the prerequisite question before any legal challenge. A `NULL` process is a defective process. A NULL finding is not a legal ruling and does not by itself cancel a debt, warrant or decision. Under *R (Majera) v Secretary of State for the Home Department* [2021] UKSC 46, a court order must be obeyed unless and until it is set aside, and an unlawful administrative act that is not successfully challenged remains in effect.
 
 ---
 

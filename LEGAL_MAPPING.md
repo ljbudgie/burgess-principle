@@ -44,7 +44,7 @@ The Data (Use and Access) Act 2025 enacted the statutory definition the binary t
 | **General processing** | Art 22A–22D (UK GDPR, as amended) | Administrative decisions — asylum determination, benefits, credit, clinical settings | Legal effect / similarly significant effect |
 | **Law enforcement processing** | ss.50A–50D (DPA 2018, as substituted) | Enforcement decisions — detention, removal, deportation prioritisation | Adverse legal effect / similarly significant adverse effect |
 
-**Safeguards (both limbs):** transparency about automated logic; right to make representations; right to named human intervention with authority to change outcome; right to contest.
+**Safeguards (both limbs):** transparency about automated logic; right to make representations; right to human intervention on the part of the controller; right to contest. The statute does not require the reviewer to be named.
 
 **Full analysis:** [`ADM_HUMAN_REVIEW.md`](./ADM_HUMAN_REVIEW.md)  
 **Primary source:** [legislation.gov.uk/ukpga/2025/18/section/80](https://www.legislation.gov.uk/ukpga/2025/18/section/80)

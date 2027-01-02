@@ -1,8 +1,9 @@
 # 🔍 TRACER PROTOCOL: DEFECT SCHEMA LIBRARY
 #
-# This library defines the specific "Facial Defects" that render a corporate
-# warrant or contract Void Ab Initio under the Burgess Principle.  The tracer
-# module uses these definitions to hunt for evidence of administrative taint.
+# This library defines the specific "Facial Defects" that can support a NULL
+# finding under the Burgess Principle.  A NULL finding is evidential and does
+# not by itself make a warrant or contract void.  The tracer module uses these
+# definitions to hunt for evidence of administrative taint.
 
 """TRACER — defect schema definitions for the Burgess Principle."""
 

@@ -563,7 +563,7 @@ If you are deaf or hard of hearing and want to build your own OpenHear hearing d
 | What you want | Where to go |
 |---|---|
 | Understand why NULL has legal weight | [LEGAL_FOUNDATIONS.md](./LEGAL_FOUNDATIONS.md) — Ahmed, Majera, DUAA 2025 s.80, EA 2010 in one document |
-| See the full statutory and regulatory mapping | [LEGAL_MAPPING.md](./LEGAL_MAPPING.md) — DUAA 2025, EA 2010, EU AI Act Arts. 14/26/50/86, CRA 2015, warrant nullity |
+| See the full statutory and regulatory mapping | [LEGAL_MAPPING.md](./LEGAL_MAPPING.md) — DUAA 2025, EA 2010, EU AI Act Arts. 14/26/50/86, CRA 2015, warrant defects |
 | EU AI Act Article 50 — chatbot disclosure stack | [EU-AI-ACT-MAPPING.md](./EU-AI-ACT-MAPPING.md) — obligation in force 2 August 2026; two-question test; three-obligation stack |
 | Understand where the principle comes from | [ORIGIN.md](./ORIGIN.md) — the statutory, historical, and personal chain |
 | See it work in a real case | [case-studies](./case-studies/README.md) — Wave Utilities was the first fully resolved case: enforcement stopped and the accounts were corrected after a named review |

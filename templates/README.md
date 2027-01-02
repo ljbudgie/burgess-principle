@@ -145,7 +145,7 @@ These are more specialised, technical, or context-specific. If in doubt, start w
 | [`AMERICAN_CONSTITUTIONAL_WITH_BURGESS.md`](./AMERICAN_CONSTITUTIONAL_WITH_BURGESS.md) | US constitutional framing |
 | [`DEI_WITH_BURGESS.md`](./DEI_WITH_BURGESS.md) | DEI-specific framing |
 | [`institutional_scrutiny_template.md`](./institutional_scrutiny_template.md) | Broader institutional scrutiny wording |
-| [`NOTICE_OF_NULLITY_ADVANCED.md`](./NOTICE_OF_NULLITY_ADVANCED.md) | More technical nullity framing |
+| [`NOTICE_OF_NULLITY_ADVANCED.md`](./NOTICE_OF_NULLITY_ADVANCED.md) | Notice of a NULL finding and request for named human review |
 | [`POLITICIAN_CONTRADICTION_WITH_BURGESS.md`](./POLITICIAN_CONTRADICTION_WITH_BURGESS.md) | Political contradiction or accountability cases |
 | [`PUBLIC_SPENDING_PRIORITY_WITH_BURGESS.md`](./PUBLIC_SPENDING_PRIORITY_WITH_BURGESS.md) | Public-spending challenge framing |
 | [Paper XII — Burgess Notice](../papers/PAPER_XII_BURGESS_NOTICE_AND_MASS_TARIFF_PROCESSING.md) | US tariff refund denials bulk-processed without individual review; categorical retaliatory tariffs on UK businesses; any mass trade decision where no named human individually reviewed your specific circumstances — use alongside [`GENERAL_DISPUTE_WITH_BURGESS_PRINCIPLE.md`](./GENERAL_DISPUTE_WITH_BURGESS_PRINCIPLE.md) |

@@ -62,7 +62,7 @@ Involvement without review = AMBIGUOUS or NULL depending on what the institution
 All five elements are satisfied and documented. The record is sealed with a SHA-256 fingerprint. A SOVEREIGN record does not mean the decision was correct — it means the process meets the minimum standard for accountable institutional decision-making.
 
 ### NULL
-One or more elements are absent, or the institution has confirmed (by silence following a direct question, by templated response, or by admission) that no named individual reviewed the specific facts. A NULL decision is unlawful where legislation requires human review. Under Ahmed [2010] UKSC 5 and Majera [2021] UKSC 46, an unlawful act cannot found enforceable rights against an individual regardless of the label used.
+One or more elements are absent, or the institution has confirmed (by silence following a direct question, by templated response, or by admission) that no named individual reviewed the specific facts. A NULL finding is an evidential finding, not a legal ruling, and does not by itself cancel a debt, warrant or decision or pause a deadline. Where the law requires individual consideration, missing review can support a challenge, which the court, tribunal or regulator decides. Under R (Majera) v SSHD [2021] UKSC 46, a court order must be obeyed unless and until it is set aside.
 
 ### Unresolved working note (AMBIGUOUS in older wording)
 The element's status is genuinely unknown because the institution has not yet responded to a direct question. The verdict is NULL, marked unresolved. It stays NULL once the institution confirms no named review occurred, and becomes SOVEREIGN only once they provide a named individual and the remaining elements.
@@ -135,8 +135,8 @@ This is intentionally not implemented in Phase 1. The data model is designed to 
 | EA 2010 s.136 | Evidential burden shift in discrimination proceedings |
 | EA 2010 s.149 | Public Sector Equality Duty — anticipatory, not reactive |
 | DUAA 2025 s.80 | Statutory definition of automated processing; meaningful human involvement floor |
-| Ahmed [2010] UKSC 5 | Unlawful act cannot found enforceable rights against individual |
-| Majera [2021] UKSC 46 | Confirms Ahmed — void ab initio regardless of label |
+| Ahmed (No 2) [2010] UKSC 5 | Delegated legislation made without Parliament's authority was ultra vires and void from the moment it was made |
+| Majera [2021] UKSC 46 | A court order must be obeyed until set aside; an unchallenged unlawful administrative act remains in effect |
 | ZH (Tanzania) [2011] UKSC 4 | Individual circumstances must be considered, not category |
 | FirstGroup v Paulley [2017] UKSC 4 | Policy compliance insufficient; individual adjustment required |
 | Durant v FSA [2003] EWCA Civ 1746 | Personal data scope — decision about individual = their data |

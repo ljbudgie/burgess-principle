@@ -39,7 +39,7 @@ Section 80 contains two distinct limbs. Applying the wrong limb to a given decis
 
 1. Transparency — the data subject must be informed that automated processing is being used and the logic involved.
 2. Right to make representations — before or after the decision.
-3. Right to human intervention — a named human with authority to review and change the outcome.
+3. Right to human intervention on the part of the controller. The statute does not require the reviewer to be named.
 4. Right to contest the decision.
 5. Secretary of State regulation-making power over what constitutes "meaningful human involvement" — this power remains unexercised as of 17 June 2026.
 

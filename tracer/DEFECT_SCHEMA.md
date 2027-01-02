@@ -1,6 +1,6 @@
 # 🔍 TRACER PROTOCOL: DEFECT SCHEMA LIBRARY
 
-This library defines the specific "Facial Defects" that render a corporate warrant or contract Void Ab Initio under the Burgess Principle. The `tracer.py` module uses these definitions to hunt for evidence of administrative taint.
+This library defines the specific "Facial Defects" that can support a NULL finding under the Burgess Principle. A NULL finding is evidential. It does not by itself make a warrant or contract void. The `tracer.py` module uses these definitions to hunt for evidence of administrative taint.
 
 The current tracer helpers can also turn these defect definitions into
 structured findings and audit-ready trace reports for later human review.
@@ -15,7 +15,7 @@ structured findings and audit-ready trace reports for later human review.
 
 ### [ DEFECT 03 ] Procedural Lies / Errors
 *   **Description:** False safety claims (e.g., claiming a gas leak to force entry) or incomplete addresses used to expedite the warrant process.
-*   **The Axiom:** Fraud vitiates all. Any procedural lie introduced at the source renders all downstream actions invalid.
+*   **The Axiom:** Fraud vitiates all. Any procedural lie introduced at the source can support a challenge to the downstream actions.
 
 ### [ DEFECT 04 ] Downstream Taint Propagation
 *   **Description:** Defects from the above categories cascading into credit agencies, billing systems, or high court enforcement records.

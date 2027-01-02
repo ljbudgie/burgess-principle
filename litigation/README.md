@@ -48,7 +48,7 @@ The class exists whether the institution knows it or not. Whether it has been na
 
 ## Key Concept: Contamination Chain
 
-A void originating instrument — an unsigned warrant, a bulk-processed liability order, an enforcement notice issued without individual judicial scrutiny — contaminates every downstream action, institution, and data entry built upon it. The debt passed to an enforcement agent, the credit file entry, the data shared with third parties, the fees added at each stage: all inherit the nullity of the source. The contamination chain is what connects a single defective instrument to multiple institutional defendants and multiple categories of loss.
+A defective originating instrument, such as an unsigned warrant, a bulk-processed liability order, or an enforcement notice issued without individual judicial scrutiny, can affect every downstream action, institution, and data entry built upon it. A NULL finding is evidence for a challenge, not a ruling that the instrument is void, and a court order stands unless and until it is set aside. The debt passed to an enforcement agent, the credit file entry, the data shared with third parties, the fees added at each stage: may all be affected by the defect in the source. The contamination chain is what connects a single defective instrument to multiple institutional defendants and multiple categories of loss.
 
 -----
 
@@ -64,7 +64,7 @@ In litigation terms, this reframes every Subject Access Request as a demand for 
 
 For claimants with disabilities (within the meaning of s.6 Equality Act 2010), the failure to apply individual human review is not only a process defect — it is a potential failure of the duty to make reasonable adjustments under ss.20–21 and may constitute discrimination arising from disability under s.15. Where a claimant has a Pre-action Protocol for Debt Claims vulnerability flag (the PSR — Priority Services Register — or equivalent), a recorded disability, or an asserted reasonable adjustment (such as email-only communication for hearing loss), and the defendant’s automated process made no accommodation for that individual’s circumstances, the quantum per class member increases significantly.
 
-This is the highest-value element in many cases. Document PSR status, disability, and reasonable adjustment failures at intake for every claimant. The Equality Act claims run alongside the process nullity claims and compound the damages.
+This is the highest-value element in many cases. Document PSR status, disability, and reasonable adjustment failures at intake for every claimant. The Equality Act claims run alongside the process defect claims and compound the damages.
 
 -----
 
@@ -75,7 +75,7 @@ This is the highest-value element in many cases. Document PSR status, disability
 |<GROUP_LITIGATION_STARTER_PACK.md>|CPR 19.8 representative action framework — defendant-side class definition, Stage 1 particulars of claim template, strike-out defence|Pre-issue and Stage 1          |
 |<DAMAGES_MATRIX.md>               |Quantum framework across four harm categories — direct enforcement, credit, data processing, systemic                                |Stage 2                        |
 |<WARRANT_DEFECT_IDENTIFIER.md>    |Assessment tool for entry warrant facial defects and batch processing invalidity                                                     |Client intake                  |
-|<CONTAMINATION_CHAIN_MAPPER.md>   |Traces downstream contamination from a void enforcement instrument across all institutions                                           |Client intake and claim scoping|
+|<CONTAMINATION_CHAIN_MAPPER.md>   |Traces downstream contamination from a defective enforcement instrument across all institutions                                           |Client intake and claim scoping|
 
 -----
 
@@ -85,7 +85,7 @@ This is the highest-value element in many cases. Document PSR status, disability
 
 Start with the two intake tools for every new claimant:
 
-1. **WARRANT_DEFECT_IDENTIFIER** — is the originating instrument void? If yes, everything built on it is contaminated.
+1. **WARRANT_DEFECT_IDENTIFIER**: is the originating instrument defective? If yes, everything built on it is contaminated.
 1. **CONTAMINATION_CHAIN_MAPPER** — how far has the contamination travelled? Map every institution, file every SAR simultaneously. Treat the SAR as a demand for accounting of where the claimant’s data-currency went.
 
 At intake, also record: any disability or long-term health condition, any PSR or vulnerability flag, any previously asserted reasonable adjustment, any evidence that the defendant was aware of the claimant’s circumstances before processing. This information drives the Equality Act uplift at Stage 2.
@@ -104,8 +104,8 @@ Use **GROUP_LITIGATION_STARTER_PACK** to:
 
 Use **DAMAGES_MATRIX** at Stage 2 to quantify harm across all four categories for each class member:
 
-1. **Direct enforcement loss** — fees, charges, overpayments, property damage from void instruments
-1. **Credit contamination** — impaired credit files, declined applications, increased borrowing costs traceable to void entries
+1. **Direct enforcement loss** — fees, charges, overpayments, property damage from defective instruments
+1. **Credit contamination** — impaired credit files, declined applications, increased borrowing costs traceable to defective entries
 1. **Data processing breach** — unlawful processing, Article 22A–22D failures, DSAR non-compliance, data shared downstream without lawful basis
 1. **Systemic harm** — distress, anxiety, time spent, interference with private life, loss of autonomy from being processed as a data object rather than an individual
 
@@ -123,7 +123,7 @@ These tools implement the defendant-side class definition methodology from Paper
 - NULL across the class is “same interest” under CPR 19.8
 - Stage 1 asks one question answerable from the defendant’s own documents
 - Personal data is the lowest common denominator — it is the common substrate connecting every class member to the defendant’s automated process
-- The contamination chain maps the full downstream reach of the originating nullity
+- The contamination chain maps the full downstream reach of the originating defect
 - The certification mark is the defendant’s only exit — certified or classified
 
 -----

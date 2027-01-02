@@ -1,8 +1,9 @@
 # 🔍 Tracer — Defect Schema Library
 
 The `tracer/` directory contains the **Tracer Protocol**, a library of
-predefined "Facial Defects" that can render a corporate warrant or contract
-**Void Ab Initio** under the Burgess Principle.
+predefined "Facial Defects" that can support a NULL finding
+under the Burgess Principle. A NULL finding is evidential. It does not by itself
+make a warrant or contract void.
 
 It now also includes lightweight helpers for building **audit-ready trace
 findings** and **structured trace reports**, which fits the repository's

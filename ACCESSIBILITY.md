@@ -13,8 +13,8 @@ you and ignore the rest.
 
 ## The one question
 
-> **"Was a human member of the team able to personally review the specific
-> facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?"**
 
 - Yes, and they can name the person — **SOVEREIGN**.
 - No human looked at your case — **NULL**.

@@ -65,8 +65,8 @@ The certification mark (**UK00004343685**) exists to protect the meaning of the
 standard. It is not a paywall around the repository. It is a public trust signal
 that the certified process has been checked against the core governance question:
 
-> Was a human member of the team able to personally review the specific facts of
-> my specific situation?
+> Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?
 
 A process may not be presented as **Burgess Certified**, **official**,
 **approved**, or **certified compliant** unless the proprietor has authorised that

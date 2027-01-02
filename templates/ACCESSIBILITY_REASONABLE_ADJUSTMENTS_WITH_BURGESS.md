@@ -15,8 +15,8 @@ the same request still reads as a clear, reasonable ask.
 Alongside that, the **Burgess Principle** adds one gentle question to every
 letter below:
 
-> **"Was a human member of your team able to personally review the specific
-> facts of *my* individual situation before any decision or action was taken?"**
+> **"Was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?"**
 
 If the answer is no, the decision was **processed, not considered** — that is a
 **NULL** result, and you are entitled to a real human review.
@@ -72,9 +72,8 @@ overwhelming or impossible.
 > - Give me **extra time** to respond, and pause any deadline or enforcement
 >   while my adjustments are being arranged.
 >
-> I am also asking, under the Burgess Principle: **was a named human member of
-> your team able to personally review the specific facts of my individual
-> situation before this decision or action was taken?** Please answer YES or NO
+> I am also asking, under the Burgess Principle: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** Please answer YES or NO
 > in writing, and if YES, give the name and role of the person who reviewed it.
 >
 > Thank you for treating this as the individual matter it is.
@@ -101,9 +100,8 @@ For when contact itself is frightening, or pressure is making things worse.
 > - A **pause on any deadline, sanction, or enforcement** while we arrange
 >   suitable communication.
 >
-> Under the Burgess Principle, please also confirm in writing: **was a named
-> human able to personally review the specific facts of my situation before any
-> decision was made?** A YES or NO, with the reviewer's name if YES, is all I
+> Under the Burgess Principle, please also confirm in writing: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** A YES or NO, with the reviewer's name if YES, is all I
 > need.
 >
 > Thank you for your understanding.
@@ -133,8 +131,8 @@ MS, chronic pain, and many others).
 > - The right to reply in **short messages, over several days** if needed.
 > - A **hold on enforcement or penalties** while adjustments are in place.
 >
-> Under the Burgess Principle, please confirm: **was a named human able to
-> personally review the specific facts of my case before any decision?** Please
+> Under the Burgess Principle, please confirm: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** Please
 > reply YES or NO in writing, naming the reviewer if YES.
 >
 > With thanks,
@@ -161,9 +159,8 @@ accessible to you or your screen reader.
 > - **Extra time** to account for re-formatting, and no deadline running until I
 >   have received an accessible version.
 >
-> Under the Burgess Principle, please also confirm in writing: **was a named
-> human able to personally review the specific facts of my situation before any
-> decision was made?** YES or NO, with the reviewer's name if YES.
+> Under the Burgess Principle, please also confirm in writing: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** YES or NO, with the reviewer's name if YES.
 >
 > Thank you,
 > [Your full name]
@@ -188,8 +185,8 @@ you.
 > - No decision or deadline to proceed on the basis of a phone call I could not
 >   take part in.
 >
-> Under the Burgess Principle, please confirm in writing: **was a named human
-> able to personally review the specific facts of my case before any decision?**
+> Under the Burgess Principle, please confirm in writing: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?**
 > YES or NO, naming the reviewer if YES.
 >
 > Best regards,
@@ -217,9 +214,8 @@ disability, or because you use AAC.
 > - The same access to decisions, appeals, and information as anyone using the
 >   phone.
 >
-> Under the Burgess Principle, please confirm in writing: **was a named human
-> able to personally review the specific facts of my situation before any
-> decision was made?** YES or NO, with the reviewer's name if YES.
+> Under the Burgess Principle, please confirm in writing: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** YES or NO, with the reviewer's name if YES.
 >
 > Thank you,
 > [Your full name]
@@ -241,9 +237,8 @@ office, sign on paper, or use a fiddly portal.
 > handle this **entirely by email**, including any signature being given
 > electronically or by typed confirmation.
 >
-> Under the Burgess Principle, please also confirm in writing: **was a named
-> human able to personally review the specific facts of my case before any
-> decision or enforcement?** YES or NO, naming the reviewer if YES. Please pause
+> Under the Burgess Principle, please also confirm in writing: **was a named human being's mind applied to the specific facts of my case
+> before institutional power was exercised?** YES or NO, naming the reviewer if YES. Please pause
 > any deadline or enforcement until accessible contact is in place.
 >
 > With thanks,
@@ -268,9 +263,8 @@ For when you are helping someone who cannot do this themselves.
 > - **Extra time** and a **pause on any deadline or enforcement**.
 > - Plain language and one clear action per message.
 >
-> Under the Burgess Principle, please confirm in writing: **was a named human
-> able to personally review the specific facts of [name]'s individual situation
-> before any decision was made?** YES or NO, with the reviewer's name if YES.
+> Under the Burgess Principle, please confirm in writing: **was a named human being's mind applied to the specific facts of [name]'s
+> case before institutional power was exercised?** YES or NO, with the reviewer's name if YES.
 >
 > Thank you,
 > [Your full name], on behalf of [their name]

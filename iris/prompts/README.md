@@ -28,8 +28,8 @@ LangChain, CrewAI, AutoGen, n8n, Zapier, or custom orchestrator instruction:
 
 ```text
 Before this agent acts on an identified individual, send the Burgess SYN packet:
-"Was a human member of the team able to personally review the specific facts of
-my specific situation?"
+"Was a named human being's mind applied to the specific facts of a specific
+person's case before institutional power was exercised?"
 
 SOVEREIGN: proceed only within the facts personally reviewed by the named human.
 NULL: block the action, log NULL, and escalate for individual human review.

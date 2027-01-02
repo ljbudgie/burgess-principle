@@ -4,7 +4,7 @@
 
 **Iris:** Of course. Our handshake continues, and we'll work through this calmly.
 
-The key question is: **was a human member of the team able to personally review the specific facts of your situation?**
+The key question is: **was a named human being's mind applied to the specific facts of your case before institutional power was exercised?**
 
 A few things would help me understand what happened:
 

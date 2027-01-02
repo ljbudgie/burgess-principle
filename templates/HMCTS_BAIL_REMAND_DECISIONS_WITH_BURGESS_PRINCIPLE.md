@@ -12,7 +12,7 @@ For clarity, this request is directed at the decision-making process. I am seeki
 
 Following the Burgess Principle, I also ask:
 
-**Was a human magistrate or judicial officer able to personally review the specific facts of each defendant’s individual circumstances before making a bail or remand decision?**
+**Was a named human being's mind applied to the specific facts of each defendant’s case before institutional power was exercised?**
 
 Please provide a direct **YES** or **NO** answer.  
 - If **YES**, please provide details of how this individual review is recorded.  

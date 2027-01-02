@@ -15,7 +15,7 @@ My preferred adjustment is **email contact only**. This helps me process informa
 
 In addition, and following the simple guidance in the Burgess Principle, I'd like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before any decision or action was taken?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did look at my specific circumstances, I'd really appreciate a short written note with their name or reference so I know my case received proper human care.
 

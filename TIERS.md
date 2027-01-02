@@ -2,7 +2,7 @@
 
 The Burgess Principle is one question:
 
-> **"Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 Everything else in this repository exists to make that question askable,
 answerable, and recordable. This document draws the boundary between the parts

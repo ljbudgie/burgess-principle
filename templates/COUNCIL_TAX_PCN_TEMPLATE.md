@@ -19,7 +19,7 @@ The correspondence appears to have been sent to "the occupier" or contains detai
 
 Following the simple guidance in the Burgess Principle, I'd like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before this demand or enforcement action was issued?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did look at my specific circumstances, I would really appreciate a short written note confirming who reviewed it (or their reference).
 

@@ -12,7 +12,7 @@ For clarity, this request arises from concerns about client asset protection and
 
 Following the Burgess Principle, I also ask:
 
-**Was a human member of the FCA team able to personally review the specific facts and risks associated with fractional share dealing practices by regulated brokers?**
+**Was a named human being's mind applied to the specific facts and risks associated with fractional share dealing practices by regulated brokers before institutional power was exercised?**
 
 Please provide a direct **YES** or **NO** answer.  
 - If **YES**, please identify the reviewer(s) or team involved where possible.  

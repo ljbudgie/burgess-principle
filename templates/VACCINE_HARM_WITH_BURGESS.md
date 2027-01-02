@@ -12,7 +12,7 @@ I am writing regarding my personal experience following [vaccine name / batch if
 
 I respectfully ask for written confirmation on this single binary question in line with the Burgess Principle:
 
-**“Was a human member of the team able to personally review the specific facts of my specific case before any decision was reached?”**
+**“Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?”**
 
 The specific facts of my case are:
 

@@ -21,7 +21,7 @@ I believe the decision may not have fully taken into account my specific circums
 
 Following the simple guidance in the Burgess Principle, I'd like to kindly ask:
 
-**Was a human member of the decision-making team able to personally review the specific facts of *my* individual situation before this decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If someone did look at my case personally, I would really appreciate a short written note confirming who reviewed it.
 

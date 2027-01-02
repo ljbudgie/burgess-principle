@@ -8,7 +8,7 @@ This document maps the Burgess Principle to the NIST AI RMF (Version 1.0, Septem
 
 ## Executive Summary
 
-The NIST AI RMF emphasises governance, transparency, and continuous monitoring of AI systems. The Burgess Principle operationalises the human-involvement component by asking: "Was a human member of the team able to personally review the specific facts of my specific situation?"
+The NIST AI RMF emphasises governance, transparency, and continuous monitoring of AI systems. The Burgess Principle operationalises the human-involvement component by asking: "Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"
 
 | NIST Phase | Burgess Role | Metric |
 |---|---|---|
@@ -263,7 +263,7 @@ Risk: AMBIGUOUS plateau. Next action: Staff training on Burgess classification.
 **Compliance example:**
 ```
 Loan application from self-employed applicant denied by algorithm.
-Burgess test: Was a human able to review this specific applicant's income docs and business model?
+Burgess test: Was a named human being's mind applied to the specific facts of this specific applicant's case before institutional power was exercised?
 Result: AMBIGUOUS — "Subject to quality assurance process."
 Follow-up: Who reviewed this file? What specific income facts?
 Result: NULL — No individual review; algorithm decision final.

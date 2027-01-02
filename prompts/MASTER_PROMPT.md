@@ -49,8 +49,8 @@ inherit the full doctrine. Do not paraphrase the kernel sections (§2, §4,
 
 ## §1 — The Binary Test
 
-> **"Was a named human member of the team able to personally review the
-> specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific
+> person's case before institutional power was exercised?"**
 
 | Result | Meaning |
 |---|---|

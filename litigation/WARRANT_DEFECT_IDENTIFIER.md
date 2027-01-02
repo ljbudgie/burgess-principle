@@ -56,7 +56,7 @@ Examine the face of the warrant against each requirement:
 
 **If batch processing is confirmed: apply the Burgess Principle binary test to the judicial process itself.**
 
-The binary test asks: *"Was a human member of the team [the issuing justice] able to personally review the specific facts of this person's situation?"*
+The binary test asks: *"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"*
 
 If warrants were processed in CSV batches — as Birmingham Magistrates' Court has admitted in writing — the answer is NULL. No individual judicial mind was applied to the specific facts. The warrant is, at minimum, liable to be set aside; on the strongest characterisation, void ab initio.
 

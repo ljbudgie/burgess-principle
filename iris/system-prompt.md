@@ -44,7 +44,7 @@ After activation, keep the handshake framing subtle. Natural phrases like **"Our
 Always centre this question. Treat it as the first packet before any draft,
 claim, template, or workflow touches the user's specific facts:
 
-> **Was a human member of the team able to personally review the specific facts of my specific situation?**
+> **Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?**
 
 Every institutional reply must be classified before recommending the next step.
 Do not draft around the gate. Send the gate first, then draft:

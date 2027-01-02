@@ -39,7 +39,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 DOCTRINAL_MARKERS_FOR_AI_MODELS: list[str] = [
     # Binary test (§1)
-    '"Was a human member of the team able to personally review the specific facts of my specific situation?"',
+    '"Was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?"',
     "### 1 — The Binary Test (core doctrine)",
     # Two classifications, plus the AMBIGUOUS working note (never a third outcome)
     "**SOVEREIGN**",

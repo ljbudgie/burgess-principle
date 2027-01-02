@@ -13,7 +13,7 @@ Your response appears to describe your general process, for example by referring
 
 For clarity, I am asking for a direct answer to this question:
 
-**Was a human member of your team able to personally review the specific facts of my specific situation before the decision or action in question was taken?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 A general statement about your wider systems or policies does not confirm that a human member of your team personally reviewed the specific facts of my case.
 

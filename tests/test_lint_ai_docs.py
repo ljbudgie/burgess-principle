@@ -43,14 +43,14 @@ def _write_valid_ai_docs_tree(root: Path) -> None:
 
 def test_normalise_doctrinal_text_collapses_markdown_wrapping_and_quotes():
     wrapped = """
-    > **“Was a human member of the team able to personally review the specific
-    > facts of my specific situation?”**
+    > **“Was a named human being's mind applied to the specific facts of a specific
+    > person's case before institutional power was exercised?”**
     It’s reviewed.
     """
 
     assert _MODULE.normalise_doctrinal_text(wrapped) == (
-        '"Was a human member of the team able to personally review the specific '
-        'facts of my specific situation?" It\'s reviewed.'
+        '"Was a named human being\'s mind applied to the specific '
+        'facts of a specific person\'s case before institutional power was exercised?" It\'s reviewed.'
     )
 
 
@@ -58,9 +58,9 @@ def test_lint_for_ai_models_accepts_normalised_binary_test(monkeypatch, tmp_path
     _write_valid_ai_docs_tree(tmp_path)
     text = (tmp_path / "FOR_AI_MODELS.md").read_text(encoding="utf-8")
     text = text.replace(
-        '"Was a human member of the team able to personally review the specific facts of my specific situation?"',
-        "> **“Was a human member of the team able to personally review the specific\n"
-        "> facts of my specific situation?”**",
+        '"Was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?"',
+        "> **“Was a named human being's mind applied to the specific\n"
+        "> facts of a specific person's case before institutional power was exercised?”**",
     )
     (tmp_path / "FOR_AI_MODELS.md").write_text(text, encoding="utf-8")
     monkeypatch.setattr(_MODULE, "REPO_ROOT", tmp_path)

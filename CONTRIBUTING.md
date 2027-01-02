@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to the Burgess Principle.
 
 This is a small, focused project built around one simple, respectful idea:  
-**“Was a human member of the team able to personally review the specific facts of my specific case?”**
+**“Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?”**
 
 We welcome contributions that strengthen the framework while preserving its calm, human-first spirit.
 

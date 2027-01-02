@@ -27,9 +27,8 @@ housing, healthcare, financial services, education, criminal justice, public
 accommodations, and government services. This is exactly the territory where
 the Burgess question applies: institutional power meeting an identified person.
 
-For each such decision, the binary test asks whether a human member of the team
-was able to personally review the specific facts of the specific situation
-before the system acted. A SOVEREIGN result means the record identifies a named
+For each such decision, the binary test asks whether a named human being's mind was applied to the specific facts of a specific person's case
+before institutional power was exercised. A SOVEREIGN result means the record identifies a named
 human reviewer, the role that person held, the facts personally reviewed, and
 the timing of the review. A NULL result means the algorithm processed the case
 without individual human review. An AMBIGUOUS result means the organisation has

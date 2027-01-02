@@ -12,7 +12,7 @@ I am writing as a constituent / affected individual regarding a clear contradict
 
 I respectfully ask for written confirmation on this single binary question in line with the Burgess Principle:
 
-**“Was a human member of the team able to personally review the specific facts of my specific case before any decision or policy implementation was reached?”**
+**“Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?”**
 
 The specific facts of my case are:
 

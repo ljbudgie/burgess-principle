@@ -12,7 +12,7 @@ For clarity, this request is directed at the decision-making process. I am seeki
 
 Following the Burgess Principle, I also ask:
 
-**Was a human Decision Maker able to personally review the specific facts of each claimant’s individual situation before a Universal Credit sanction was applied?**
+**Was a named human being's mind applied to the specific facts of each claimant’s case before institutional power was exercised?**
 
 Please provide a direct **YES** or **NO** answer.  
 - If **YES**, please confirm the average time spent per decision and, where possible, the role of the reviewer.  

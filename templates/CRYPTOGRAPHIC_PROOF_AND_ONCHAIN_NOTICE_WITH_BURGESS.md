@@ -13,7 +13,7 @@ I am writing about [briefly describe the dispute, complaint, moderation action, 
 
 Following the guidance in the Burgess Principle, I would like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* situation before this decision or response was issued?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 To preserve privacy while maintaining verifiable evidence, I have recorded the facts of my case using cryptographic proof.
 

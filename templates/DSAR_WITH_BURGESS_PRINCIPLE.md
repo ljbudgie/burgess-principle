@@ -13,7 +13,7 @@ I am writing to make a formal **Subject Access Request** under Article 15 of the
 
 In addition, and following the simple guidance in the Burgess Principle, I’d like to kindly ask:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual situation before any automated processing or decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If you can confirm that a real person looked at my circumstances and took responsibility for the outcome, I’d really appreciate a short written note with their name or reference.
 

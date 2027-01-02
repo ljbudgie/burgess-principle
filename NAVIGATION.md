@@ -2,7 +2,7 @@
 
 This repository holds one question and everything built to support it:
 
-> **"Was a human member of the team able to personally review the specific facts of my specific situation?"**
+> **"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"**
 
 There are a lot of files here. You do not need most of them. Find your row
 below, read the one or two documents it names, and ignore the rest until you

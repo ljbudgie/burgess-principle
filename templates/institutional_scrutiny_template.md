@@ -14,7 +14,7 @@ I’m writing about the decision or action taken on [briefly describe in one sen
 
 To help me understand how my specific situation was handled, I’d like to kindly ask the Burgess Principle question:
 
-**Was a human member of your team able to personally review the specific facts of *my* individual case before this decision was made?**
+**Was a named human being's mind applied to the specific facts of my case before institutional power was exercised?**
 
 If yes, I’d really appreciate a short confirmation with the name or reference of the person who looked at it.
 

@@ -32,7 +32,7 @@ Think of `/papers` as the project's deep background layer:
 
 Some papers deliberately preserve earlier language such as "human judicial mind" or publication-specific claims. The repo's current front-door wording is more user-facing and operational:
 
-> *"Was a human member of the team able to personally review the specific facts of my specific situation?"*
+> *"Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"*
 
 ---
 

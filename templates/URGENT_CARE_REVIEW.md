@@ -30,7 +30,7 @@ I am writing because I [or my loved one] is currently experiencing a serious med
 
 I respectfully ask for written confirmation on this single binary question:
 
-**"Was a qualified clinician able to personally review the specific facts of this specific case before any decision on prioritisation or next steps was reached?"**
+**"Was a named human being's mind applied to the specific facts of this specific case before institutional power was exercised?"**
 
 The specific facts of this case are:
 

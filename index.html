@@ -1859,7 +1859,7 @@
                 </div>
 
                 <div class="sidebar-question">
-                    "Was a human member of the team able to personally review the specific facts of <em>my</em> situation?"
+                    "Was a named human being's mind applied to the specific facts of a specific person's case before institutional power was exercised?"
                 </div>
 
                 <div class="sidebar-privacy">
@@ -2391,7 +2391,7 @@
             'crypto-exchange': 'My crypto exchange just froze my account and blocked withdrawals. Please generate the right Burgess claim.',
             'direct-debit': 'A direct debit refund issue needs a human review. Please generate the right Burgess claim.',
             'benefits': 'My benefits decision needs a human review. Please generate the right Burgess claim.',
-            'burgess-check': 'I need to run a Burgess check on a decision that affects me. Was a human member of the team able to personally review the specific facts of my specific situation?',
+            'burgess-check': 'I need to run a Burgess check on a decision that affects me. Was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?',
         };
         const sovereignCore = window.IrisSovereignCore || {};
         const sovereignCoreUtils = sovereignCore.utils || {};
@@ -3016,7 +3016,7 @@
             const lower = String(text || '').toLowerCase();
             let score = 0.18 + Math.min(0.32, matchedKeywords.length * 0.12);
             const weightMap = [
-                { pattern: /(benefit|dwp|universal credit|sanction)/, add: 0.18, question: 'Was a named human able to review the benefits facts personally?' },
+                { pattern: /(benefit|dwp|universal credit|sanction)/, add: 0.18, question: 'Was a named human being\'s mind applied to the specific facts of this person\'s benefits case before institutional power was exercised?' },
                 { pattern: /(reasonable adjustment|disability|accessibility)/, add: 0.2, question: 'Who personally considered the requested adjustment and the specific barriers?' },
                 { pattern: /(starlink|fiber|ethernet|hardwired|ont|wi-?fi off|bypass mode|fixed wireless|dsl|cable|cellular fallback|environmental)/, add: 0.1, question: 'What human-reviewed accessibility or personal environmental preference does this connectivity setup support?' },
                 { pattern: /(urgent|deadline|court|enforcement|bailiff|fraud)/, add: 0.16, question: 'Is there an urgent decision or enforcement step that needs a documented human review?' },
@@ -3040,7 +3040,7 @@
                 risk_level: bounded >= 0.72 ? 'high' : bounded >= 0.45 ? 'medium' : 'low',
                 confidence: Number(bounded.toFixed(2)),
                 suggested_questions: suggested_questions.length > 0 ? suggested_questions : [
-                    'Was a human member of the team able to review the specific facts personally?',
+                    'Was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?',
                     'What named person, team, or role can confirm the review?'
                 ],
                 rationale: `Local advisory score only for ${trigger.label || 'trigger'}: ${TRIGGER_ADVISORY_NOTE}`
@@ -4544,7 +4544,7 @@
             }
             if (triggerId) {
                 // A trigger notification brought the user here: show a Burgess check prompt
-                startNewClaimFlow('A local trigger fired on this device. I need to run a Burgess check: was a human member of the team able to personally review the specific facts of my specific situation?');
+                startNewClaimFlow('A local trigger fired on this device. I need to run a Burgess check: was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?');
             }
             applyTriggerReceiptFromLocation().catch(() => undefined);
         }
@@ -5072,7 +5072,7 @@
                 `A Living Trigger fired on this device for "${trigger.label}".`,
                 evidence && evidence.text_excerpt ? `Context: ${evidence.text_excerpt}` : '',
                 trigger.description ? `Why it matters: ${trigger.description}` : '',
-                questions.length > 0 ? `Please guide a Burgess review using these questions: ${questions.join(' ')}` : 'Please help me run a Burgess review: was a human member of the team able to review the specific facts personally?'
+                questions.length > 0 ? `Please guide a Burgess review using these questions: ${questions.join(' ')}` : 'Please help me run a Burgess review: was a named human being\'s mind applied to the specific facts of a specific person\'s case before institutional power was exercised?'
             ].filter(Boolean).join(' ');
         }
 

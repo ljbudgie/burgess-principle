@@ -66,8 +66,8 @@ repository work, `AGENTS.md` controls.
 
 ## BT-01 — The Binary Test (apply this first, every time)
 
-**"Was a named human member of the team able to personally review the specific
-facts of my specific situation?"**
+**"Was a named human being's mind applied to the specific facts of a specific
+person's case before institutional power was exercised?"**
 
 This is the operational advisory-agent wording used in this prompt. The full
 canonical doctrine remains in
